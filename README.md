@@ -5,7 +5,6 @@
 - [\#16198](https://github.com/AliceO2Group/AliceO2/pull/16198) 2026-11-26: DPL Analysis: add CompactTHnSparse, a THnSparse with compact bin storage by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Common
 - [\#15318](https://github.com/AliceO2Group/AliceO2/pull/15318) 2026-11-21: Tracking Developments: Phase 2 fully implemented and Extrapolation of Phase 3 by [@davidrohr](https://github.com/davidrohr)
-- [\#16149](https://github.com/AliceO2Group/AliceO2/pull/16149) 2026-11-19: GPU: Unify usage of half precision float into half_t typedef in GPUCommonMath.h by [@davidrohr](https://github.com/davidrohr)
 - [\#16165](https://github.com/AliceO2Group/AliceO2/pull/16165) 2026-11-23: o2-sim: Lean crossing locate for VecGeom navigation, and fixes by [@sawenzel](https://github.com/sawenzel)
 - [\#16166](https://github.com/AliceO2Group/AliceO2/pull/16166) 2026-11-23: o2-sim: Make the lean crossing locate the VecGeom default by [@sawenzel](https://github.com/sawenzel)
 - [\#16172](https://github.com/AliceO2Group/AliceO2/pull/16172) 2026-11-23: CTF: fill an existing branch from the object passed now, not the first one by [@ktf](https://github.com/ktf)
@@ -14,7 +13,6 @@
 - [\#16203](https://github.com/AliceO2Group/AliceO2/pull/16203) 2026-11-26: Another batch of GPU TODOs by [@davidrohr](https://github.com/davidrohr)
 - [\#16220](https://github.com/AliceO2Group/AliceO2/pull/16220) 2026-11-27: Follow-up of tracking developments for sync mode + debug improvements by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - DataFormats
-- [\#16138](https://github.com/AliceO2Group/AliceO2/pull/16138) 2026-11-17: adjustments for TF shifts for productions done with MC-prod-2026-v13 by [@altsybee](https://github.com/altsybee)
 - [\#16154](https://github.com/AliceO2Group/AliceO2/pull/16154) 2026-11-19: Align MC timeframes using FirstOrbitMC from MCProdInfo by [@sawenzel](https://github.com/sawenzel)
 - [\#16158](https://github.com/AliceO2Group/AliceO2/pull/16158) 2026-11-21: fix BC jump offset for NonUniformMuInteractionSampler by [@ehellbar](https://github.com/ehellbar)
 - [\#16160](https://github.com/AliceO2Group/AliceO2/pull/16160) 2026-11-23: Do not transport Angantyr nucleus remnants, and give them a mass by [@jackal1-66](https://github.com/jackal1-66)
@@ -60,6 +58,7 @@
 - [\#16219](https://github.com/AliceO2Group/AliceO2/pull/16219) 2026-11-27: Take TRD hit local coordinates from the current volume by [@sawenzel](https://github.com/sawenzel)
 - [\#16222](https://github.com/AliceO2Group/AliceO2/pull/16222) 2026-11-27: [ALICE3] TF3: cluster times at the TDC bin centre, exact multi-digit mean by [@mpuccio](https://github.com/mpuccio)
 - [\#16227](https://github.com/AliceO2Group/AliceO2/pull/16227) 2026-11-27: SVertexer: fix V0 index of cascades when the V0 is cloned for other PVs by [@matthias-kleiner](https://github.com/matthias-kleiner)
+- [\#16231](https://github.com/AliceO2Group/AliceO2/pull/16231) 2026-11-29: MCH: add the gas volumes to the parallel world by [@sawenzel](https://github.com/sawenzel)
 ## Recent developments in O2 - Framework
 - [\#16157](https://github.com/AliceO2Group/AliceO2/pull/16157) 2026-11-24: DPL: First step in making inputs/outputs optional by [@aalkin](https://github.com/aalkin)
 - [\#16176](https://github.com/AliceO2Group/AliceO2/pull/16176) 2026-11-23: AODNative: read the directory records and key lists of the next DFs ahead by [@ktf](https://github.com/ktf)
