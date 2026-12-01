@@ -1,5 +1,7 @@
 ## Recent AliPhysics releases
 ## Recent O2 releases
+## Recent developments in O2 - Algorithm
+- [\#16246](https://github.com/AliceO2Group/AliceO2/pull/16246) 2026-12-01: GPU: Make OpenCL work with pocl by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - Analysis
 - [\#16086](https://github.com/AliceO2Group/AliceO2/pull/16086) 2026-11-30: DPL Analysis: refactor origin level mapping (reworked) by [@aalkin](https://github.com/aalkin)
 - [\#16176](https://github.com/AliceO2Group/AliceO2/pull/16176) 2026-11-23: AODNative: read the directory records and key lists of the next DFs ahead by [@ktf](https://github.com/ktf)
@@ -7,15 +9,14 @@
 ## Recent developments in O2 - Common
 - [\#16165](https://github.com/AliceO2Group/AliceO2/pull/16165) 2026-11-23: o2-sim: Lean crossing locate for VecGeom navigation, and fixes by [@sawenzel](https://github.com/sawenzel)
 - [\#16166](https://github.com/AliceO2Group/AliceO2/pull/16166) 2026-11-23: o2-sim: Make the lean crossing locate the VecGeom default by [@sawenzel](https://github.com/sawenzel)
-- [\#16172](https://github.com/AliceO2Group/AliceO2/pull/16172) 2026-11-23: CTF: fill an existing branch from the object passed now, not the first one by [@ktf](https://github.com/ktf)
 - [\#16181](https://github.com/AliceO2Group/AliceO2/pull/16181) 2026-11-24: GPU: provide the layout type traits on all device backends, numeric_limits for Metal by [@ktf](https://github.com/ktf)
 - [\#16184](https://github.com/AliceO2Group/AliceO2/pull/16184) 2026-11-25: GPU: Solve plenty of TODOs and FIXMEs in the code by [@davidrohr](https://github.com/davidrohr)
 - [\#16203](https://github.com/AliceO2Group/AliceO2/pull/16203) 2026-11-26: Another batch of GPU TODOs by [@davidrohr](https://github.com/davidrohr)
 - [\#16220](https://github.com/AliceO2Group/AliceO2/pull/16220) 2026-11-27: Follow-up of tracking developments for sync mode + debug improvements by [@davidrohr](https://github.com/davidrohr)
 - [\#16241](https://github.com/AliceO2Group/AliceO2/pull/16241) 2026-11-30: CommonConstants: add PDG codes and masses for Lc+2595,2625 by [@dsekihat](https://github.com/dsekihat)
+- [\#16246](https://github.com/AliceO2Group/AliceO2/pull/16246) 2026-12-01: GPU: Make OpenCL work with pocl by [@davidrohr](https://github.com/davidrohr)
+- [\#16247](https://github.com/AliceO2Group/AliceO2/pull/16247) 2026-12-01: GPU: Drop some OpenCL features that are obsolete or will never work for us by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - DataFormats
-- [\#16160](https://github.com/AliceO2Group/AliceO2/pull/16160) 2026-11-23: Do not transport Angantyr nucleus remnants, and give them a mass by [@jackal1-66](https://github.com/jackal1-66)
-- [\#16172](https://github.com/AliceO2Group/AliceO2/pull/16172) 2026-11-23: CTF: fill an existing branch from the object passed now, not the first one by [@ktf](https://github.com/ktf)
 - [\#16182](https://github.com/AliceO2Group/AliceO2/pull/16182) 2026-11-25: ITS: let the tracklet-finding device headers compile as Metal code by [@ktf](https://github.com/ktf)
 - [\#16184](https://github.com/AliceO2Group/AliceO2/pull/16184) 2026-11-25: GPU: Solve plenty of TODOs and FIXMEs in the code by [@davidrohr](https://github.com/davidrohr)
 - [\#16189](https://github.com/AliceO2Group/AliceO2/pull/16189) 2026-11-30: Draw InteractionSampler random numbers directly instead of from fixed rings by [@sawenzel](https://github.com/sawenzel)
@@ -24,14 +25,12 @@
 - [\#16206](https://github.com/AliceO2Group/AliceO2/pull/16206) 2026-11-27: Complete dictionary rootmaps with all public headers to fix generator macro crashes by [@jackal1-66](https://github.com/jackal1-66)
 - [\#16218](https://github.com/AliceO2Group/AliceO2/pull/16218) 2026-11-27: SVertexer records pools entry rejections (currently #ifdef-ed) by [@shahor02](https://github.com/shahor02)
 ## Recent developments in O2 - Detectors
-- [\#16070](https://github.com/AliceO2Group/AliceO2/pull/16070) 2026-11-23: TPC SC: faster and more robust space-charge distortion calculation by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16131](https://github.com/AliceO2Group/AliceO2/pull/16131) 2026-11-23: TPC: take the charge of a stopping step from the energy deposit by [@sawenzel](https://github.com/sawenzel)
+- [\#16152](https://github.com/AliceO2Group/AliceO2/pull/16152) 2026-11-18: MCH: Carry the slat geometry in double by [@sawenzel](https://github.com/sawenzel)
 - [\#16159](https://github.com/AliceO2Group/AliceO2/pull/16159) 2026-11-23: TPC: add option to load a dedicated MC gain map in the digitizer by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16163](https://github.com/AliceO2Group/AliceO2/pull/16163) 2026-11-25: [ALICE3] Open, partially open modes for VD by [@plariono](https://github.com/plariono)
 - [\#16165](https://github.com/AliceO2Group/AliceO2/pull/16165) 2026-11-23: o2-sim: Lean crossing locate for VecGeom navigation, and fixes by [@sawenzel](https://github.com/sawenzel)
 - [\#16166](https://github.com/AliceO2Group/AliceO2/pull/16166) 2026-11-23: o2-sim: Make the lean crossing locate the VecGeom default by [@sawenzel](https://github.com/sawenzel)
-- [\#16172](https://github.com/AliceO2Group/AliceO2/pull/16172) 2026-11-23: CTF: fill an existing branch from the object passed now, not the first one by [@ktf](https://github.com/ktf)
-- [\#16174](https://github.com/AliceO2Group/AliceO2/pull/16174) 2026-11-23: Allow pipelinining in readers by [@shahor02](https://github.com/shahor02)
 - [\#16177](https://github.com/AliceO2Group/AliceO2/pull/16177) 2026-11-23: Fix in ITS/MFT/ITS3 predigits labeling by [@shahor02](https://github.com/shahor02)
 - [\#16180](https://github.com/AliceO2Group/AliceO2/pull/16180) 2026-11-23: TOF: initialise the compressor's summary counters by [@ktf](https://github.com/ktf)
 - [\#16182](https://github.com/AliceO2Group/AliceO2/pull/16182) 2026-11-25: ITS: let the tracklet-finding device headers compile as Metal code by [@ktf](https://github.com/ktf)
@@ -54,7 +53,13 @@
 - [\#16219](https://github.com/AliceO2Group/AliceO2/pull/16219) 2026-11-27: Take TRD hit local coordinates from the current volume by [@sawenzel](https://github.com/sawenzel)
 - [\#16222](https://github.com/AliceO2Group/AliceO2/pull/16222) 2026-11-27: [ALICE3] TF3: cluster times at the TDC bin centre, exact multi-digit mean by [@mpuccio](https://github.com/mpuccio)
 - [\#16227](https://github.com/AliceO2Group/AliceO2/pull/16227) 2026-11-27: SVertexer: fix V0 index of cascades when the V0 is cloned for other PVs by [@matthias-kleiner](https://github.com/matthias-kleiner)
+- [\#16229](https://github.com/AliceO2Group/AliceO2/pull/16229) 2026-12-01: [ALICE3] TRK/FT3 digitizer: implementation of the signal edge detection + add TW and ToT parametrization and their influence in timestamping by [@atriolo](https://github.com/atriolo)
 - [\#16231](https://github.com/AliceO2Group/AliceO2/pull/16231) 2026-11-29: MCH: add the gas volumes to the parallel world by [@sawenzel](https://github.com/sawenzel)
+- [\#16243](https://github.com/AliceO2Group/AliceO2/pull/16243) 2026-12-01: Integration of standalone O2Align as new Detectors/Align module by [@shahor02](https://github.com/shahor02)
+- [\#16246](https://github.com/AliceO2Group/AliceO2/pull/16246) 2026-12-01: GPU: Make OpenCL work with pocl by [@davidrohr](https://github.com/davidrohr)
+- [\#16249](https://github.com/AliceO2Group/AliceO2/pull/16249) 2026-12-01: Base: accept the same GRP/geometry request again by [@ktf](https://github.com/ktf)
+- [\#16250](https://github.com/AliceO2Group/AliceO2/pull/16250) 2026-12-01: AOD: initialise each instance of the producer, not only the first by [@ktf](https://github.com/ktf)
+- [\#16252](https://github.com/AliceO2Group/AliceO2/pull/16252) 2026-12-01: TrackMCStudy: support cascades, allow multiple rec. tracks of the same type in TrackFamily by [@shahor02](https://github.com/shahor02)
 ## Recent developments in O2 - Framework
 - [\#16086](https://github.com/AliceO2Group/AliceO2/pull/16086) 2026-11-30: DPL Analysis: refactor origin level mapping (reworked) by [@aalkin](https://github.com/aalkin)
 - [\#16157](https://github.com/AliceO2Group/AliceO2/pull/16157) 2026-11-24: DPL: First step in making inputs/outputs optional by [@aalkin](https://github.com/aalkin)
@@ -66,14 +71,12 @@
 - [\#16204](https://github.com/AliceO2Group/AliceO2/pull/16204) 2026-11-26: Default constructor for ASoA by [@ktf](https://github.com/ktf)
 - [\#16221](https://github.com/AliceO2Group/AliceO2/pull/16221) 2026-11-27: AOD: report a lost storage connection as unreadable in o2-aod-validator by [@ktf](https://github.com/ktf)
 - [\#16245](https://github.com/AliceO2Group/AliceO2/pull/16245) 2026-11-30: DPL: Fix codechecker violations by [@davidrohr](https://github.com/davidrohr)
+- [\#16248](https://github.com/AliceO2Group/AliceO2/pull/16248) 2026-12-01: DPL: make the stats command queue safe for concurrent updates and flushes by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Generators
-- [\#16160](https://github.com/AliceO2Group/AliceO2/pull/16160) 2026-11-23: Do not transport Angantyr nucleus remnants, and give them a mass by [@jackal1-66](https://github.com/jackal1-66)
-- [\#16164](https://github.com/AliceO2Group/AliceO2/pull/16164) 2026-11-23: Set hybrid expansion to num_workers in HY by [@jackal1-66](https://github.com/jackal1-66)
-- [\#16171](https://github.com/AliceO2Group/AliceO2/pull/16171) 2026-11-23: Cap hybrid workers to configured generators by [@jackal1-66](https://github.com/jackal1-66)
 - [\#16179](https://github.com/AliceO2Group/AliceO2/pull/16179) 2026-11-26: Apply the -t trigger to the Hyperloop hybrid expansion by [@sawenzel](https://github.com/sawenzel)
 - [\#16206](https://github.com/AliceO2Group/AliceO2/pull/16206) 2026-11-27: Complete dictionary rootmaps with all public headers to fix generator macro crashes by [@jackal1-66](https://github.com/jackal1-66)
 ## Recent developments in O2 - Steer
-- [\#16070](https://github.com/AliceO2Group/AliceO2/pull/16070) 2026-11-23: TPC SC: faster and more robust space-charge distortion calculation by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16159](https://github.com/AliceO2Group/AliceO2/pull/16159) 2026-11-23: TPC: add option to load a dedicated MC gain map in the digitizer by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16183](https://github.com/AliceO2Group/AliceO2/pull/16183) 2026-11-23: Give every Geant4 worker thread its own VecGeom navigator by [@sawenzel](https://github.com/sawenzel)
 - [\#16191](https://github.com/AliceO2Group/AliceO2/pull/16191) 2026-11-30: Sim: add light ions and hypernuclei by [@f3sch](https://github.com/f3sch)
+- [\#16229](https://github.com/AliceO2Group/AliceO2/pull/16229) 2026-12-01: [ALICE3] TRK/FT3 digitizer: implementation of the signal edge detection + add TW and ToT parametrization and their influence in timestamping by [@atriolo](https://github.com/atriolo)
