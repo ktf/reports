@@ -54,7 +54,6 @@
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - Framework
 - [\#16086](https://github.com/AliceO2Group/AliceO2/pull/16086) 2026-11-30: DPL Analysis: refactor origin level mapping (reworked) by [@aalkin](https://github.com/aalkin)
-- [\#16200](https://github.com/AliceO2Group/AliceO2/pull/16200) 2026-11-26: AOD: add o2-aod-validator to find what interrupted writes leave behind by [@ktf](https://github.com/ktf)
 - [\#16201](https://github.com/AliceO2Group/AliceO2/pull/16201) 2026-11-30: DPL: dispatch only what is ready now, not the last call's actions too by [@ktf](https://github.com/ktf)
 - [\#16204](https://github.com/AliceO2Group/AliceO2/pull/16204) 2026-11-26: Default constructor for ASoA by [@ktf](https://github.com/ktf)
 - [\#16221](https://github.com/AliceO2Group/AliceO2/pull/16221) 2026-11-27: AOD: report a lost storage connection as unreadable in o2-aod-validator by [@ktf](https://github.com/ktf)
@@ -65,6 +64,7 @@
 - [\#16261](https://github.com/AliceO2Group/AliceO2/pull/16261) 2026-12-02: DPL: add dpl-tune, a tuner of the runtime configuration of a workflow by [@ktf](https://github.com/ktf)
 - [\#16269](https://github.com/AliceO2Group/AliceO2/pull/16269) 2026-12-03: DPL: let dpl-tune infer a binding TF rate limit without in-flight metrics by [@ktf](https://github.com/ktf)
 - [\#16273](https://github.com/AliceO2Group/AliceO2/pull/16273) 2026-12-03: DPL: Parse verbosity at startup and silence messages before we run the full parameter parsing by [@davidrohr](https://github.com/davidrohr)
+- [\#16275](https://github.com/AliceO2Group/AliceO2/pull/16275) 2026-12-03: DPL: do not handle a SIGCHLD before any device is spawned by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Generators
 - [\#16179](https://github.com/AliceO2Group/AliceO2/pull/16179) 2026-11-26: Apply the -t trigger to the Hyperloop hybrid expansion by [@sawenzel](https://github.com/sawenzel)
 - [\#16206](https://github.com/AliceO2Group/AliceO2/pull/16206) 2026-11-27: Complete dictionary rootmaps with all public headers to fix generator macro crashes by [@jackal1-66](https://github.com/jackal1-66)
