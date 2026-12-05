@@ -22,6 +22,7 @@
 - [\#16265](https://github.com/AliceO2Group/AliceO2/pull/16265) 2026-12-02: MCTrackStudy output documentation+SV rejections vector->map by [@shahor02](https://github.com/shahor02)
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
 - [\#16276](https://github.com/AliceO2Group/AliceO2/pull/16276) 2026-12-04: SVertexer: optionally record track pool and V0 pair rejections by [@shahor02](https://github.com/shahor02)
+- [\#16287](https://github.com/AliceO2Group/AliceO2/pull/16287) 2026-12-05: GPU TPC: Possibility to run CTF skimming filtering inside GPU Tracking during decoding of input by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - Detectors
 - [\#16147](https://github.com/AliceO2Group/AliceO2/pull/16147) 2026-12-02: ZDC: replace legacy fast simulation with an ONNX channel-response model by [@Fuligno](https://github.com/Fuligno)
 - [\#16152](https://github.com/AliceO2Group/AliceO2/pull/16152) 2026-11-18: MCH: Carry the slat geometry in double by [@sawenzel](https://github.com/sawenzel)
@@ -30,10 +31,8 @@
 - [\#16193](https://github.com/AliceO2Group/AliceO2/pull/16193) 2026-11-30: ITS GPU: move the tracklet kernel body into a header shared by the GPU backends by [@ktf](https://github.com/ktf)
 - [\#16196](https://github.com/AliceO2Group/AliceO2/pull/16196) 2026-11-27: SVertexer: fix V0 causality check for prongs without ITS by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16206](https://github.com/AliceO2Group/AliceO2/pull/16206) 2026-11-27: Complete dictionary rootmaps with all public headers to fix generator macro crashes by [@jackal1-66](https://github.com/jackal1-66)
-- [\#16212](https://github.com/AliceO2Group/AliceO2/pull/16212) 2026-11-27: FT0: Restore previous digitizer pulse shape by [@spulawsk](https://github.com/spulawsk)
 - [\#16216](https://github.com/AliceO2Group/AliceO2/pull/16216) 2026-11-28: Allow alternative alignment objects in the simulation geometry by [@sawenzel](https://github.com/sawenzel)
 - [\#16218](https://github.com/AliceO2Group/AliceO2/pull/16218) 2026-11-27: SVertexer records pools entry rejections (currently #ifdef-ed) by [@shahor02](https://github.com/shahor02)
-- [\#16219](https://github.com/AliceO2Group/AliceO2/pull/16219) 2026-11-27: Take TRD hit local coordinates from the current volume by [@sawenzel](https://github.com/sawenzel)
 - [\#16222](https://github.com/AliceO2Group/AliceO2/pull/16222) 2026-11-27: [ALICE3] TF3: cluster times at the TDC bin centre, exact multi-digit mean by [@mpuccio](https://github.com/mpuccio)
 - [\#16223](https://github.com/AliceO2Group/AliceO2/pull/16223) 2026-12-03: Make the RB24 B1 bellow field-free like its mothers by [@sawenzel](https://github.com/sawenzel)
 - [\#16227](https://github.com/AliceO2Group/AliceO2/pull/16227) 2026-11-27: SVertexer: fix V0 index of cascades when the V0 is cloned for other PVs by [@matthias-kleiner](https://github.com/matthias-kleiner)
@@ -51,6 +50,7 @@
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
 - [\#16276](https://github.com/AliceO2Group/AliceO2/pull/16276) 2026-12-04: SVertexer: optionally record track pool and V0 pair rejections by [@shahor02](https://github.com/shahor02)
 - [\#16278](https://github.com/AliceO2Group/AliceO2/pull/16278) 2026-12-04: Remove the propagating VecGeom navigator from o2-sim by [@sawenzel](https://github.com/sawenzel)
+- [\#16287](https://github.com/AliceO2Group/AliceO2/pull/16287) 2026-12-05: GPU TPC: Possibility to run CTF skimming filtering inside GPU Tracking during decoding of input by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - Framework
 - [\#16086](https://github.com/AliceO2Group/AliceO2/pull/16086) 2026-11-30: DPL Analysis: refactor origin level mapping (reworked) by [@aalkin](https://github.com/aalkin)
 - [\#16201](https://github.com/AliceO2Group/AliceO2/pull/16201) 2026-11-30: DPL: dispatch only what is ready now, not the last call's actions too by [@ktf](https://github.com/ktf)
