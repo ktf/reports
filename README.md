@@ -13,6 +13,7 @@
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
 - [\#16278](https://github.com/AliceO2Group/AliceO2/pull/16278) 2026-12-04: Remove the propagating VecGeom navigator from o2-sim by [@sawenzel](https://github.com/sawenzel)
 - [\#16280](https://github.com/AliceO2Group/AliceO2/pull/16280) 2026-12-05: Rename isMainThread to isGlobalContext by [@ktf](https://github.com/ktf)
+- [\#16289](https://github.com/AliceO2Group/AliceO2/pull/16289) 2026-12-06: GPU: Speed up compilation, and fix a lot of includes by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - DataFormats
 - [\#16189](https://github.com/AliceO2Group/AliceO2/pull/16189) 2026-11-30: Draw InteractionSampler random numbers directly instead of from fixed rings by [@sawenzel](https://github.com/sawenzel)
 - [\#16191](https://github.com/AliceO2Group/AliceO2/pull/16191) 2026-11-30: Sim: add light ions and hypernuclei by [@f3sch](https://github.com/f3sch)
@@ -33,7 +34,6 @@
 - [\#16206](https://github.com/AliceO2Group/AliceO2/pull/16206) 2026-11-27: Complete dictionary rootmaps with all public headers to fix generator macro crashes by [@jackal1-66](https://github.com/jackal1-66)
 - [\#16216](https://github.com/AliceO2Group/AliceO2/pull/16216) 2026-11-28: Allow alternative alignment objects in the simulation geometry by [@sawenzel](https://github.com/sawenzel)
 - [\#16218](https://github.com/AliceO2Group/AliceO2/pull/16218) 2026-11-27: SVertexer records pools entry rejections (currently #ifdef-ed) by [@shahor02](https://github.com/shahor02)
-- [\#16222](https://github.com/AliceO2Group/AliceO2/pull/16222) 2026-11-27: [ALICE3] TF3: cluster times at the TDC bin centre, exact multi-digit mean by [@mpuccio](https://github.com/mpuccio)
 - [\#16223](https://github.com/AliceO2Group/AliceO2/pull/16223) 2026-12-03: Make the RB24 B1 bellow field-free like its mothers by [@sawenzel](https://github.com/sawenzel)
 - [\#16227](https://github.com/AliceO2Group/AliceO2/pull/16227) 2026-11-27: SVertexer: fix V0 index of cascades when the V0 is cloned for other PVs by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16228](https://github.com/AliceO2Group/AliceO2/pull/16228) 2026-12-02: TPC painter: SCD y/x grid edge from the pad plane by [@matthias-kleiner](https://github.com/matthias-kleiner)
