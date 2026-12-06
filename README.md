@@ -4,6 +4,8 @@
 - [\#16246](https://github.com/AliceO2Group/AliceO2/pull/16246) 2026-12-01: GPU: Make OpenCL work with pocl by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - Analysis
 - [\#16086](https://github.com/AliceO2Group/AliceO2/pull/16086) 2026-11-30: DPL Analysis: refactor origin level mapping (reworked) by [@aalkin](https://github.com/aalkin)
+- [\#16268](https://github.com/AliceO2Group/AliceO2/pull/16268) 2026-12-06: DPL: look up AliEn replicas without starting cling by [@ktf](https://github.com/ktf)
+- [\#16283](https://github.com/AliceO2Group/AliceO2/pull/16283) 2026-12-06: DPL: discover AOD metadata with the reader's backend by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Common
 - [\#16241](https://github.com/AliceO2Group/AliceO2/pull/16241) 2026-11-30: CommonConstants: add PDG codes and masses for Lc+2595,2625 by [@dsekihat](https://github.com/dsekihat)
 - [\#16246](https://github.com/AliceO2Group/AliceO2/pull/16246) 2026-12-01: GPU: Make OpenCL work with pocl by [@davidrohr](https://github.com/davidrohr)
@@ -54,16 +56,17 @@
 ## Recent developments in O2 - Framework
 - [\#16086](https://github.com/AliceO2Group/AliceO2/pull/16086) 2026-11-30: DPL Analysis: refactor origin level mapping (reworked) by [@aalkin](https://github.com/aalkin)
 - [\#16201](https://github.com/AliceO2Group/AliceO2/pull/16201) 2026-11-30: DPL: dispatch only what is ready now, not the last call's actions too by [@ktf](https://github.com/ktf)
-- [\#16221](https://github.com/AliceO2Group/AliceO2/pull/16221) 2026-11-27: AOD: report a lost storage connection as unreadable in o2-aod-validator by [@ktf](https://github.com/ktf)
 - [\#16245](https://github.com/AliceO2Group/AliceO2/pull/16245) 2026-11-30: DPL: Fix codechecker violations by [@davidrohr](https://github.com/davidrohr)
 - [\#16248](https://github.com/AliceO2Group/AliceO2/pull/16248) 2026-12-01: DPL: make the stats command queue safe for concurrent updates and flushes by [@ktf](https://github.com/ktf)
 - [\#16256](https://github.com/AliceO2Group/AliceO2/pull/16256) 2026-12-02: DPL: process the stats commands in the order of their timestamps by [@ktf](https://github.com/ktf)
 - [\#16259](https://github.com/AliceO2Group/AliceO2/pull/16259) 2026-12-03: DPL: make ServiceRegistryRef's constructor explicit by [@ktf](https://github.com/ktf)
 - [\#16261](https://github.com/AliceO2Group/AliceO2/pull/16261) 2026-12-02: DPL: add dpl-tune, a tuner of the runtime configuration of a workflow by [@ktf](https://github.com/ktf)
+- [\#16268](https://github.com/AliceO2Group/AliceO2/pull/16268) 2026-12-06: DPL: look up AliEn replicas without starting cling by [@ktf](https://github.com/ktf)
 - [\#16269](https://github.com/AliceO2Group/AliceO2/pull/16269) 2026-12-03: DPL: let dpl-tune infer a binding TF rate limit without in-flight metrics by [@ktf](https://github.com/ktf)
 - [\#16273](https://github.com/AliceO2Group/AliceO2/pull/16273) 2026-12-03: DPL: Parse verbosity at startup and silence messages before we run the full parameter parsing by [@davidrohr](https://github.com/davidrohr)
 - [\#16275](https://github.com/AliceO2Group/AliceO2/pull/16275) 2026-12-03: DPL: do not handle a SIGCHLD before any device is spawned by [@ktf](https://github.com/ktf)
 - [\#16280](https://github.com/AliceO2Group/AliceO2/pull/16280) 2026-12-05: Rename isMainThread to isGlobalContext by [@ktf](https://github.com/ktf)
+- [\#16283](https://github.com/AliceO2Group/AliceO2/pull/16283) 2026-12-06: DPL: discover AOD metadata with the reader's backend by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Generators
 - [\#16206](https://github.com/AliceO2Group/AliceO2/pull/16206) 2026-11-27: Complete dictionary rootmaps with all public headers to fix generator macro crashes by [@jackal1-66](https://github.com/jackal1-66)
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
