@@ -5,7 +5,6 @@
 ## Recent developments in O2 - Analysis
 - [\#16086](https://github.com/AliceO2Group/AliceO2/pull/16086) 2026-11-30: DPL Analysis: refactor origin level mapping (reworked) by [@aalkin](https://github.com/aalkin)
 ## Recent developments in O2 - Common
-- [\#16220](https://github.com/AliceO2Group/AliceO2/pull/16220) 2026-11-27: Follow-up of tracking developments for sync mode + debug improvements by [@davidrohr](https://github.com/davidrohr)
 - [\#16241](https://github.com/AliceO2Group/AliceO2/pull/16241) 2026-11-30: CommonConstants: add PDG codes and masses for Lc+2595,2625 by [@dsekihat](https://github.com/dsekihat)
 - [\#16246](https://github.com/AliceO2Group/AliceO2/pull/16246) 2026-12-01: GPU: Make OpenCL work with pocl by [@davidrohr](https://github.com/davidrohr)
 - [\#16247](https://github.com/AliceO2Group/AliceO2/pull/16247) 2026-12-01: GPU: Drop some OpenCL features that are obsolete or will never work for us by [@davidrohr](https://github.com/davidrohr)
@@ -13,6 +12,7 @@
 - [\#16259](https://github.com/AliceO2Group/AliceO2/pull/16259) 2026-12-03: DPL: make ServiceRegistryRef's constructor explicit by [@ktf](https://github.com/ktf)
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
 - [\#16278](https://github.com/AliceO2Group/AliceO2/pull/16278) 2026-12-04: Remove the propagating VecGeom navigator from o2-sim by [@sawenzel](https://github.com/sawenzel)
+- [\#16280](https://github.com/AliceO2Group/AliceO2/pull/16280) 2026-12-05: Rename isMainThread to isGlobalContext by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - DataFormats
 - [\#16189](https://github.com/AliceO2Group/AliceO2/pull/16189) 2026-11-30: Draw InteractionSampler random numbers directly instead of from fixed rings by [@sawenzel](https://github.com/sawenzel)
 - [\#16191](https://github.com/AliceO2Group/AliceO2/pull/16191) 2026-11-30: Sim: add light ions and hypernuclei by [@f3sch](https://github.com/f3sch)
@@ -63,6 +63,7 @@
 - [\#16269](https://github.com/AliceO2Group/AliceO2/pull/16269) 2026-12-03: DPL: let dpl-tune infer a binding TF rate limit without in-flight metrics by [@ktf](https://github.com/ktf)
 - [\#16273](https://github.com/AliceO2Group/AliceO2/pull/16273) 2026-12-03: DPL: Parse verbosity at startup and silence messages before we run the full parameter parsing by [@davidrohr](https://github.com/davidrohr)
 - [\#16275](https://github.com/AliceO2Group/AliceO2/pull/16275) 2026-12-03: DPL: do not handle a SIGCHLD before any device is spawned by [@ktf](https://github.com/ktf)
+- [\#16280](https://github.com/AliceO2Group/AliceO2/pull/16280) 2026-12-05: Rename isMainThread to isGlobalContext by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Generators
 - [\#16206](https://github.com/AliceO2Group/AliceO2/pull/16206) 2026-11-27: Complete dictionary rootmaps with all public headers to fix generator macro crashes by [@jackal1-66](https://github.com/jackal1-66)
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
