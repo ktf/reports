@@ -16,6 +16,7 @@
 - [\#16278](https://github.com/AliceO2Group/AliceO2/pull/16278) 2026-12-04: Remove the propagating VecGeom navigator from o2-sim by [@sawenzel](https://github.com/sawenzel)
 - [\#16280](https://github.com/AliceO2Group/AliceO2/pull/16280) 2026-12-05: Rename isMainThread to isGlobalContext by [@ktf](https://github.com/ktf)
 - [\#16289](https://github.com/AliceO2Group/AliceO2/pull/16289) 2026-12-06: GPU: Speed up compilation, and fix a lot of includes by [@davidrohr](https://github.com/davidrohr)
+- [\#16296](https://github.com/AliceO2Group/AliceO2/pull/16296) 2026-12-06: GPU: Some general improvements and trying to get OpenCL running with Mesa rusticl by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - DataFormats
 - [\#16189](https://github.com/AliceO2Group/AliceO2/pull/16189) 2026-11-30: Draw InteractionSampler random numbers directly instead of from fixed rings by [@sawenzel](https://github.com/sawenzel)
 - [\#16191](https://github.com/AliceO2Group/AliceO2/pull/16191) 2026-11-30: Sim: add light ions and hypernuclei by [@f3sch](https://github.com/f3sch)
