@@ -16,11 +16,11 @@
 - [\#16278](https://github.com/AliceO2Group/AliceO2/pull/16278) 2026-12-04: Remove the propagating VecGeom navigator from o2-sim by [@sawenzel](https://github.com/sawenzel)
 - [\#16280](https://github.com/AliceO2Group/AliceO2/pull/16280) 2026-12-05: Rename isMainThread to isGlobalContext by [@ktf](https://github.com/ktf)
 - [\#16289](https://github.com/AliceO2Group/AliceO2/pull/16289) 2026-12-06: GPU: Speed up compilation, and fix a lot of includes by [@davidrohr](https://github.com/davidrohr)
+- [\#16292](https://github.com/AliceO2Group/AliceO2/pull/16292) 2026-12-07: Common: use function pointers in ConfigurableParam container handlers by [@ktf](https://github.com/ktf)
 - [\#16296](https://github.com/AliceO2Group/AliceO2/pull/16296) 2026-12-06: GPU: Some general improvements and trying to get OpenCL running with Mesa rusticl by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - DataFormats
 - [\#16189](https://github.com/AliceO2Group/AliceO2/pull/16189) 2026-11-30: Draw InteractionSampler random numbers directly instead of from fixed rings by [@sawenzel](https://github.com/sawenzel)
 - [\#16191](https://github.com/AliceO2Group/AliceO2/pull/16191) 2026-11-30: Sim: add light ions and hypernuclei by [@f3sch](https://github.com/f3sch)
-- [\#16206](https://github.com/AliceO2Group/AliceO2/pull/16206) 2026-11-27: Complete dictionary rootmaps with all public headers to fix generator macro crashes by [@jackal1-66](https://github.com/jackal1-66)
 - [\#16238](https://github.com/AliceO2Group/AliceO2/pull/16238) 2026-12-03: Fix charges and baryon numbers of several special particles by [@sawenzel](https://github.com/sawenzel)
 - [\#16265](https://github.com/AliceO2Group/AliceO2/pull/16265) 2026-12-02: MCTrackStudy output documentation+SV rejections vector->map by [@shahor02](https://github.com/shahor02)
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
@@ -32,9 +32,6 @@
 - [\#16173](https://github.com/AliceO2Group/AliceO2/pull/16173) 2026-12-02: [ALICE3] Extend TRK test with reconstruction by [@njacazio](https://github.com/njacazio)
 - [\#16191](https://github.com/AliceO2Group/AliceO2/pull/16191) 2026-11-30: Sim: add light ions and hypernuclei by [@f3sch](https://github.com/f3sch)
 - [\#16193](https://github.com/AliceO2Group/AliceO2/pull/16193) 2026-11-30: ITS GPU: move the tracklet kernel body into a header shared by the GPU backends by [@ktf](https://github.com/ktf)
-- [\#16196](https://github.com/AliceO2Group/AliceO2/pull/16196) 2026-11-27: SVertexer: fix V0 causality check for prongs without ITS by [@matthias-kleiner](https://github.com/matthias-kleiner)
-- [\#16206](https://github.com/AliceO2Group/AliceO2/pull/16206) 2026-11-27: Complete dictionary rootmaps with all public headers to fix generator macro crashes by [@jackal1-66](https://github.com/jackal1-66)
-- [\#16216](https://github.com/AliceO2Group/AliceO2/pull/16216) 2026-11-28: Allow alternative alignment objects in the simulation geometry by [@sawenzel](https://github.com/sawenzel)
 - [\#16223](https://github.com/AliceO2Group/AliceO2/pull/16223) 2026-12-03: Make the RB24 B1 bellow field-free like its mothers by [@sawenzel](https://github.com/sawenzel)
 - [\#16228](https://github.com/AliceO2Group/AliceO2/pull/16228) 2026-12-02: TPC painter: SCD y/x grid edge from the pad plane by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16229](https://github.com/AliceO2Group/AliceO2/pull/16229) 2026-12-01: [ALICE3] TRK/FT3 digitizer: implementation of the signal edge detection + add TW and ToT parametrization and their influence in timestamping by [@atriolo](https://github.com/atriolo)
@@ -52,6 +49,7 @@
 - [\#16278](https://github.com/AliceO2Group/AliceO2/pull/16278) 2026-12-04: Remove the propagating VecGeom navigator from o2-sim by [@sawenzel](https://github.com/sawenzel)
 - [\#16287](https://github.com/AliceO2Group/AliceO2/pull/16287) 2026-12-05: GPU TPC: Possibility to run CTF skimming filtering inside GPU Tracking during decoding of input by [@davidrohr](https://github.com/davidrohr)
 - [\#16294](https://github.com/AliceO2Group/AliceO2/pull/16294) 2026-12-06: Complete documentation of 2025 alignment by [@shahor02](https://github.com/shahor02)
+- [\#16299](https://github.com/AliceO2Group/AliceO2/pull/16299) 2026-12-07: [ALICE 3 OT] Updates to the OT barrel geometry by [@bulukutlu](https://github.com/bulukutlu)
 ## Recent developments in O2 - Framework
 - [\#16086](https://github.com/AliceO2Group/AliceO2/pull/16086) 2026-11-30: DPL Analysis: refactor origin level mapping (reworked) by [@aalkin](https://github.com/aalkin)
 - [\#16201](https://github.com/AliceO2Group/AliceO2/pull/16201) 2026-11-30: DPL: dispatch only what is ready now, not the last call's actions too by [@ktf](https://github.com/ktf)
@@ -67,7 +65,6 @@
 - [\#16280](https://github.com/AliceO2Group/AliceO2/pull/16280) 2026-12-05: Rename isMainThread to isGlobalContext by [@ktf](https://github.com/ktf)
 - [\#16283](https://github.com/AliceO2Group/AliceO2/pull/16283) 2026-12-06: DPL: discover AOD metadata with the reader's backend by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Generators
-- [\#16206](https://github.com/AliceO2Group/AliceO2/pull/16206) 2026-11-27: Complete dictionary rootmaps with all public headers to fix generator macro crashes by [@jackal1-66](https://github.com/jackal1-66)
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - Steer
 - [\#16147](https://github.com/AliceO2Group/AliceO2/pull/16147) 2026-12-02: ZDC: replace legacy fast simulation with an ONNX channel-response model by [@Fuligno](https://github.com/Fuligno)

@@ -4,386 +4,6 @@
       "edges": [
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGDQ] Added support for MFT-MUON ML matching using two matching planes",
-            "number": 19063,
-            "author": {
-              "login": "CJ-de-V"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGDQ/Core/MuonMatchingMlResponse.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/qaMatching.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-01T09:28:21Z",
-            "title": "[PWGJE] Add multiple-b-jet definition tables",
-            "number": 18992,
-            "author": {
-              "login": "choich08365"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGJE/Core/JetTaggingUtilities.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/DataModel/JetTagging.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/TableProducer/heavyFlavourDefinition.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/TableProducer/jetGnnDefinition.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/TableProducer/jetGnnInference.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/bjetTaggingGnn.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/bjetTreeCreator.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-03T16:07:02Z",
-            "title": "[PWGDQ] Fix missing covariance in prefilter",
-            "number": 19089,
-            "author": {
-              "login": "axti98"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/tableReader_withAssoc.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/tableReader_withAssoc_direct.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-03T16:44:20Z",
-            "title": "[PWGHF] ML TISC: batch inference",
-            "number": 19093,
-            "author": {
-              "login": "fchinu"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGHF/D2H/TableProducer/mlBasedTrackSelector.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-03T16:46:29Z",
-            "title": "[PWGHF] Small fixes to B reduced code",
-            "number": 19096,
-            "author": {
-              "login": "fgrosa"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGHF/D2H/TableProducer/dataCreatorCharmHadPiReduced.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGHF/D2H/Tasks/taskB0ToJpsiK0StarReduced.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-03T16:55:59Z",
-            "title": "[PWGDQ] Include process with mult in dq-efficiencies event-selection",
-            "number": 19074,
-            "author": {
-              "login": "JonathanWitte"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/dqEfficiency_withAssoc.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-03T17:02:49Z",
-            "title": "[PWGLF] Accept TPC-only and ITS-only tracks in the workflow",
-            "number": 19095,
-            "author": {
-              "login": "GiorgioAlbertoLucia"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/DataModel/LFDoubleOmegaTables.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/DataModel/LFDoubleOmegaTrackTables.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/TableProducer/Nuspex/doubleOmegaBuilder.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/TableProducer/Nuspex/doubleOmegaTrackIndexSkimCreator.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/TableProducer/Nuspex/doubleOmegaTreeCreator.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/Utils/doubleOmegaBuilderHelper.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-03T17:04:24Z",
-            "title": "[PWGCF] FU D0 task: adding LS and ULS pairs; trk cuts for systematic",
-            "number": 19076,
-            "author": {
-              "login": "kgwizdzi"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/FemtoUniverse/Tasks/femtoUniversePairTaskTrackD0.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-03T17:07:19Z",
-            "title": "[PWGHF] correlatorFlowCharmHadronsReduced.cxx: Add info for single-track selection systematics",
-            "number": 19087,
-            "author": {
-              "login": "Marcellocosti"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGHF/HFC/TableProducer/correlatorFlowCharmHadronsReduced.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-03T17:28:11Z",
-            "title": "[PWGCF] Split pair hist manager into sub managers for different analysis in femto framework",
-            "number": 19084,
-            "author": {
-              "login": "ariedel-cern"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/cascadeHistManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/dndetaHistManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/femtoMath.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/pairAngularHistManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/pairBuilder.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/pairHelicityHistManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/pairHistManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/pairHistManagerDirs.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/pairKstarHistManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/pairProcessHelpers.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/pairResonanceHistManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/pairShHistManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/pairThreeDHistManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/trackHistManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/tripletHistManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Core/v0HistManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Tasks/femtoPairTrackCascade.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Tasks/femtoPairTrackTrack.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Femto/Tasks/femtoPairTrackV0.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-03T18:40:30Z",
-            "title": "[PWGLF] chargedParticles: both ZN in Run 3 Pb-Pb data, ITS-only tracks in the measured multiplicity",
-            "number": 19100,
-            "author": {
-              "login": "mario-krueger"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Nuspex/chargedParticles.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "MERGED",
             "mergedAt": "2026-12-03T19:43:33Z",
             "title": "[ALICE3] Add qa for secondary track efficiencies to oft tracker",
@@ -421,26 +41,6 @@
                 {
                   "node": {
                     "path": "DPG/Tasks/TPC/tpcSkimsTableCreator.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGDQ] Fix QA matching AO2D indices after output filtering",
-            "number": 19102,
-            "author": {
-              "login": "nivram-phy"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/qaMatching.cxx"
                   }
                 }
               ]
@@ -511,26 +111,6 @@
                 {
                   "node": {
                     "path": "PWGDQ/Tasks/tableReader_withAssoc.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[Common] pidTPCModule.h: calculate NN prediction on demand only",
-            "number": 19104,
-            "author": {
-              "login": "lubynets"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Common/Tools/PID/pidTPCModule.h"
                   }
                 }
               ]
@@ -646,31 +226,6 @@
                 {
                   "node": {
                     "path": "PWGHF/DataModel/CandidateReconstructionTables.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGJE] emcEventSelectionQA: compare EMCal trigger aliases with CTP c…",
-            "number": 19109,
-            "author": {
-              "login": "mhemmer-cern"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/emcEventSelectionQA.cxx"
                   }
                 }
               ]
@@ -866,56 +421,6 @@
                 {
                   "node": {
                     "path": "PWGCF/Femto/Tasks/femtoTripletTrackTrackSigma0.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGJE] HadronPhotonCorrelation: Add derived data and correction capabilities, and simplify task",
-            "number": 19112,
-            "author": {
-              "login": "jkinner2"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGJE/DataModel/HadronPhotonCorrelation.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/DataModel/PhotonChargedTriggerCorrelation.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/hadronPhotonAngularCorrelation.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/hadronPhotonProducer.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/photonChargedTriggerCorrelation.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/photonChargedTriggerProducer.cxx"
                   }
                 }
               ]
@@ -1219,26 +724,6 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGJE] jetHadronsPid.cxx task: Adding underlying event implementation in processMatchJets",
-            "number": 19115,
-            "author": {
-              "login": "llorenc-11"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/jetHadronsPid.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "MERGED",
             "mergedAt": "2026-12-04T17:39:15Z",
             "title": "[ALICE3] Restore LUT version type",
@@ -1425,26 +910,6 @@
         {
           "node": {
             "state": "MERGED",
-            "mergedAt": "2025-01-07T13:09:33Z",
-            "title": "[PWGLF] Update PWGLF/Tasks/Nuspex/spectraTOF.cxx",
-            "number": 9200,
-            "author": {
-              "login": "RD0407"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Nuspex/spectraTOF.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
             "mergedAt": "2026-12-05T07:21:41Z",
             "title": "[PWGCF] lambdaSpinPolarization: add charged-particle multiplicity N_ch and efficiency-corrected N_ch to loose derived collisions",
             "number": 19111,
@@ -1461,26 +926,6 @@
                 {
                   "node": {
                     "path": "PWGCF/TwoParticleCorrelations/TableProducer/lambdaSpinPolarizationLooseProducer.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-05T08:49:33Z",
-            "title": "[PWGLF] Use daughter four-momentum sums for MC truth rapidity and energy in the resonance framework",
-            "number": 19123,
-            "author": {
-              "login": "mjkim525"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx"
                   }
                 }
               ]
@@ -1596,36 +1041,6 @@
                 {
                   "node": {
                     "path": "PWGCF/GenericFramework/Core/FlowPtContainer.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGJE] Fix Clang-Tidy errors",
-            "number": 19025,
-            "author": {
-              "login": "vkucera"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/jetFinderQA.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/jetHadronRecoil.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/jetTaggerHFQA.cxx"
                   }
                 }
               ]
@@ -1866,61 +1281,6 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGJE] Add GNN-based double-b-jet analysis task",
-            "number": 19141,
-            "author": {
-              "login": "choich08365"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGJE/Core/BJetPartialReco.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Core/JetTaggingUtilities.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/DataModel/JetTagging.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/TableProducer/heavyFlavourDefinition.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/TableProducer/jetGnnInference.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/bjetTaggingGnn.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/doubleBJetGnn.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
             "title": "[PWGLF] Updated Xi1820 Task with labeling conflicts and MC feeddown rejection",
             "number": 19078,
             "author": {
@@ -1960,26 +1320,6 @@
         {
           "node": {
             "state": "MERGED",
-            "mergedAt": "2026-11-24T21:45:37Z",
-            "title": "[Common] Refactor vertex-Z equalization and centrality calculations",
-            "number": 18812,
-            "author": {
-              "login": "romainschotter"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Common/Tools/Multiplicity/MultModule.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
             "mergedAt": "2026-12-06T02:53:42Z",
             "title": "[PWGCF] radialFlowSpeciesCov: add v0(pT) of pi, K, p and species covariance",
             "number": 19140,
@@ -1996,36 +1336,6 @@
                 {
                   "node": {
                     "path": "PWGCF/EbyEFluctuations/Tasks/radialFlowSpeciesCov.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-06T15:43:16Z",
-            "title": "[PWGLF] The update of the spin correlation analysis code",
-            "number": 19133,
-            "author": {
-              "login": "15071832337"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/DataModel/LFSpincorrelationTables.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/TableProducer/Strangeness/lambdaspincorrelation.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx"
                   }
                 }
               ]
@@ -2921,291 +2231,6 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[DPG] Apply Clang-Tidy fixes for initialization errors",
-            "number": 19147,
-            "author": {
-              "login": "vkucera"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTEvent/dEdxVsOccupancyWithTrackQAinfo.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTEvent/detectorOccupancyQa.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTEvent/eventSelectionQa.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTEvent/lightIonsEvSelQa.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTEvent/lumiQa.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTEvent/matchingQa.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTEvent/mcEventValidation.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTEvent/rofBorderQa.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTEvent/rofOccupancyQa.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTEvent/timeDependentQa.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFDynamic.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/V0Cascades/perfK0sResolution.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/V0Cascades/qaLamMomResolution.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/derivedDataCreatorD0Calibration.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/qaDcaMC.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/qaEfficiency.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/qaEventTrack.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/qaEventTrackLiteProducer.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/qaImpPar.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/qaMatchEff.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/qaPrimVtxVsTime.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/qaSignChargeMC.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/FDD/qaFDD.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/ITS/itsImpParStudies.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/MFT/aQCMFTTracks.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/TPC/utilsTpcSkimsTableCreator.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[Trigger,PWGCF,PWGEM,PWGHF,PWGJE,PWGLF,PWGMM,PWGUD] Apply Clang-Tidy fixes for initialization errors",
-            "number": 19148,
-            "author": {
-              "login": "vkucera"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGCF/CFFilterAll.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGEM/EMPhotonFilter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGEM/HeavyNeutralMesonFilter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGEM/globalDimuonFilter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGHF/H2fromLbFilter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGHF/HFFilter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGHF/HFFilterCharmHadronSignals.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGHF/HFFilterHelpers.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGHF/HFFilterPrepareMLSamples.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGJE/fullJetFilter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGJE/jetFilter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGLF/filterdoublephi.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGLF/filterf1proton.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGLF/nucleiFilter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGLF/strangenessFilter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGMM/multFilter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGUD/diffractionBCFilter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/PWGUD/diffractionFilter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/macros/cefpOutputChecker.C"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/macros/checkBCRange.C"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/macros/checkBCrangesSkimming.C"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/macros/checkSkimming.C"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/macros/selectivityPlot.C"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "EventFiltering/macros/uploadOTSobjects.C"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
             "title": "[PWGCF] Apply Clang-Tidy fixes for initialization errors",
             "number": 19149,
             "author": {
@@ -3721,236 +2746,6 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGDQ] Apply Clang-Tidy fixes for initialization errors",
-            "number": 19150,
-            "author": {
-              "login": "vkucera"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGDQ/Core/AnalysisCompositeCut.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Core/AnalysisCut.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Core/AnalysisCut.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Core/CutsLibrary.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Core/MCProng.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Core/MixingHandler.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Core/MixingHandler.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Core/MuonMatchingMlResponse.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Core/VarManager.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Core/VarManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Macros/dqFlowAccWeights.C"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Macros/fit_library/CB2Pdf.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Macros/fit_library/CB2Pdf.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Macros/fit_library/ExpPdf.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Macros/fit_library/ExpPdf.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Macros/fit_library/GausPdf.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Macros/fit_library/GausPdf.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Macros/fit_library/Pol4ExpPdf.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Macros/fit_library/Pol4ExpPdf.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Macros/fit_library/VWGPdf.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Macros/fit_library/VWGPdf.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/TableProducer/globalTrackEstimator.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/TableProducer/tableMaker.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/TableProducer/tableMakerMC.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/TableProducer/tableMakerMuonMchTrkEfficiency.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/TagAndProbe.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/dqCorrelation.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/dqEfficiency.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/dqFlow.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/filterPP.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/filterPPwithAssociation.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/filterPbPb.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/mchAlignRecord.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/muonDCA.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/qaMatching.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/quarkoniaToHyperons.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/tableReader.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/tableReader_withAssoc.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/tableReader_withAssoc_direct.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/taskFwdTrackPid.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/v0selector.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
             "title": "[PWGEM] Apply Clang-Tidy fixes for initialization errors",
             "number": 19151,
             "author": {
@@ -4291,71 +3086,6 @@
                 {
                   "node": {
                     "path": "PWGEM/Tasks/phosTrigQA.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGHF] Apply Clang-Tidy fixes for initialization errors",
-            "number": 19152,
-            "author": {
-              "login": "vkucera"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGHF/D2H/Tasks/taskBplusReduced.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGHF/D2H/Tasks/taskNetCharmFluctuations.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGHF/HFC/Macros/DhCorrelationExtraction.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGHF/HFC/Macros/DhCorrelationFitter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGHF/HFC/TableProducer/correlatorDplusDplusReduced.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGHF/HFL/Tasks/taskSingleMuonMultMc.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGHF/HFL/Tasks/taskSingleMuonSource.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGHF/TableProducer/candidateCreatorXic0Omegac0.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGHF/TableProducer/candidateSelectorToXiPi.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGHF/TableProducer/trackIndexSkimCreator.cxx"
                   }
                 }
               ]
@@ -5121,146 +3851,6 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGLF,PWGMM] Apply Clang-Tidy fixes for initialization errors",
-            "number": 19155,
-            "author": {
-              "login": "vkucera"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGMM/Lumi/Tasks/LumiFDDFT0.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Lumi/Tasks/fitLumi.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Lumi/Tasks/lumi.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Lumi/Tasks/lumiStability.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Lumi/Tasks/lumiStabilityLightIons.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Lumi/Tasks/lumiStabilityPP.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Lumi/macros/merger.C"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/TableProducer/ambiguousTrackPropagation.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/TableProducer/percentiles.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/Tasks/dndeta-hi.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/Tasks/dndeta-mft.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/Tasks/dndeta.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/Tasks/effpt-mft.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/Tasks/flattenicty-chrg.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/Tasks/heavy-ion-mult.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/Tasks/mcdata_split_test.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/Tasks/mftReassociationValidation.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/Tasks/multiplicityPbPb.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/Tasks/pseudoEffMFT.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/Tasks/puremc-dndeta.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/Tasks/run2dndeta.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/Mult/Tasks/vertexing-fwd.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/UE/Tasks/dedxAnalysis.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/UE/Tasks/flattenicityTask.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGMM/UE/Tasks/uecharged.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
             "title": "[PWGUD] Apply Clang-Tidy fixes for initialization errors",
             "number": 19156,
             "author": {
@@ -5564,245 +4154,10 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[Tools] Apply Clang-Tidy fixes for initialization errors",
-            "number": 19157,
-            "author": {
-              "login": "vkucera"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Tools/KFparticle/qaKFEventTrack.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tools/KFparticle/qaKFParticle.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tools/KFparticle/qaKFParticleLc.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[Tutorial,PWGCF,PWGHF,PWGLF,PWGUD] Apply Clang-Tidy fixes for initialization errors",
-            "number": 19158,
-            "author": {
-              "login": "vkucera"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Tutorials/ML/applyMlSelection.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/OpenData/flowAnalysis.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/PWGCF/EventPlane/src/spectatorPlaneTutorial.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/PWGCF/FlowGenericFramework/src/flowGFWTutorial.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/PWGHF/skimCreatorMini.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/PWGHF/taskMini.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/PWGLF/Resonance/resonancesCombine.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/PWGLF/Resonance/resonances_step1.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/PWGLF/Resonance/resonances_step2.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/PWGLF/Resonance/resonances_step6.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/PWGUD/UDTutorial_02b.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/PWGUD/UDTutorial_08.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/src/ccdbaccess.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/src/efficiencyGlobal.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/src/efficiencyPerRun.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/src/mcHistograms.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/src/tableIOout.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/src/usingPDGService.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "CLOSED",
             "mergedAt": null,
             "title": "[ALICE3] Apply Clang-Tidy fixes for initialization errors",
             "number": 19144,
-            "author": {
-              "login": "vkucera"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "ALICE3/Core/ConfigurationParser.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/Core/DetLayer.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/Core/FastTracker.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/Core/GeometryContainer.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/TableProducer/OTF/onTheFlyDetectorGeometryProvider.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/TableProducer/OTF/onTheFlyMidPid.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/TableProducer/alice3-decayfinder.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/TableProducer/alice3-dileptonsmearing.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/TableProducer/alice3Centrality.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/TableProducer/alice3Multiplicity.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/TableProducer/alice3TrackingTranslator.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/Tasks/alice3-dilepton.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/Tasks/alice3-prefilterdilepton.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/Tasks/alice3-prefilterdimuon.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/Tasks/alice3DqEfficiency.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/Tasks/alice3HfTask3Prong.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/Tasks/alice3PidEvaluation.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[ALICE3] Apply Clang-Tidy fixes for initialization errors",
-            "number": 19145,
             "author": {
               "login": "vkucera"
             },
@@ -6111,6 +4466,1571 @@
                 {
                   "node": {
                     "path": "PWGLF/Tasks/Resonances/dstar2380analysis.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-07T06:05:39Z",
+            "title": "[ALICE3] Apply Clang-Tidy fixes for initialization errors",
+            "number": 19145,
+            "author": {
+              "login": "vkucera"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "ALICE3/Core/ConfigurationParser.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/Core/DetLayer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/Core/FastTracker.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/Core/GeometryContainer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/TableProducer/OTF/onTheFlyDetectorGeometryProvider.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/TableProducer/OTF/onTheFlyMidPid.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/TableProducer/alice3-decayfinder.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/TableProducer/alice3-dileptonsmearing.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/TableProducer/alice3Centrality.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/TableProducer/alice3Multiplicity.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/TableProducer/alice3TrackingTranslator.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/Tasks/alice3-dilepton.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/Tasks/alice3-prefilterdilepton.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/Tasks/alice3-prefilterdimuon.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/Tasks/alice3DqEfficiency.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/Tasks/alice3HfTask3Prong.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "ALICE3/Tasks/alice3PidEvaluation.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-07T09:27:48Z",
+            "title": "[PWGJE] Add GNN-based double-b-jet analysis task",
+            "number": 19141,
+            "author": {
+              "login": "choich08365"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGJE/Core/BJetPartialReco.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Core/JetTaggingUtilities.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/DataModel/JetTagging.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/TableProducer/heavyFlavourDefinition.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/TableProducer/jetGnnInference.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/bjetTaggingGnn.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/doubleBJetGnn.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-07T09:29:07Z",
+            "title": "[PWGJE] jetHadronsPid.cxx task: Adding underlying event implementation in processMatchJets",
+            "number": 19115,
+            "author": {
+              "login": "llorenc-11"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/jetHadronsPid.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-07T09:33:16Z",
+            "title": "[PWGJE] Fix Clang-Tidy errors",
+            "number": 19025,
+            "author": {
+              "login": "vkucera"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/jetFinderQA.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/jetHadronRecoil.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/jetTaggerHFQA.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGLF] Added standard process function for testing few comparison",
+            "number": 19161,
+            "author": {
+              "login": "JimunLee"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Resonances/kstarInJets.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[Trigger,PWGCF,PWGEM,PWGHF,PWGJE,PWGLF,PWGMM,PWGUD] Apply Clang-Tidy fixes for initialization errors",
+            "number": 19148,
+            "author": {
+              "login": "vkucera"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGCF/CFFilterAll.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGEM/EMPhotonFilter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGEM/HeavyNeutralMesonFilter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGEM/globalDimuonFilter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGHF/H2fromLbFilter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGHF/HFFilter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGHF/HFFilterCharmHadronSignals.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGHF/HFFilterHelpers.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGHF/HFFilterPrepareMLSamples.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGJE/fullJetFilter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGJE/jetFilter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGLF/filterdoublephi.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGLF/filterf1proton.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGLF/nucleiFilter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGLF/strangenessFilter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGMM/multFilter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGUD/diffractionBCFilter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/PWGUD/diffractionFilter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/macros/cefpOutputChecker.C"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/macros/checkBCRange.C"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/macros/checkBCrangesSkimming.C"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/macros/checkSkimming.C"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/macros/selectivityPlot.C"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "EventFiltering/macros/uploadOTSobjects.C"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[DPG] Apply Clang-Tidy fixes for initialization errors",
+            "number": 19147,
+            "author": {
+              "login": "vkucera"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTEvent/dEdxVsOccupancyWithTrackQAinfo.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTEvent/detectorOccupancyQa.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTEvent/eventSelectionQa.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTEvent/lightIonsEvSelQa.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTEvent/lumiQa.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTEvent/matchingQa.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTEvent/mcEventValidation.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTEvent/rofBorderQa.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTEvent/rofOccupancyQa.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTEvent/timeDependentQa.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/PID/TOF/qaPIDTOFDynamic.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/V0Cascades/perfK0sResolution.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/V0Cascades/qaLamMomResolution.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/derivedDataCreatorD0Calibration.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/qaDcaMC.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/qaEfficiency.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/qaEventTrack.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/qaEventTrackLiteProducer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/qaImpPar.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/qaMatchEff.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/qaPrimVtxVsTime.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/qaSignChargeMC.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/tagAndProbeDmesons.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/FDD/qaFDD.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/ITS/itsImpParStudies.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/MFT/aQCMFTTracks.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/TPC/utilsTpcSkimsTableCreator.h"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGCF] Add SETBIT for eventselectionBit and add config bool for extra C-fac…",
+            "number": 19164,
+            "author": {
+              "login": "cnkoster"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGCF/Flow/TableProducer/zdcQVectors.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[Tools] Apply Clang-Tidy fixes for initialization errors",
+            "number": 19157,
+            "author": {
+              "login": "vkucera"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "Tools/KFparticle/qaKFEventTrack.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tools/KFparticle/qaKFParticle.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tools/KFparticle/qaKFParticleLc.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGLF,PWGMM] Apply Clang-Tidy fixes for initialization errors",
+            "number": 19155,
+            "author": {
+              "login": "vkucera"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGMM/Lumi/Tasks/LumiFDDFT0.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Lumi/Tasks/fitLumi.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Lumi/Tasks/lumi.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Lumi/Tasks/lumiStability.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Lumi/Tasks/lumiStabilityLightIons.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Lumi/Tasks/lumiStabilityPP.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Lumi/macros/merger.C"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/TableProducer/ambiguousTrackPropagation.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/TableProducer/percentiles.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/Tasks/dndeta-hi.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/Tasks/dndeta-mft.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/Tasks/dndeta.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/Tasks/effpt-mft.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/Tasks/flattenicty-chrg.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/Tasks/heavy-ion-mult.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/Tasks/mcdata_split_test.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/Tasks/mftReassociationValidation.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/Tasks/multiplicityPbPb.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/Tasks/pseudoEffMFT.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/Tasks/puremc-dndeta.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/Tasks/run2dndeta.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/Mult/Tasks/vertexing-fwd.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/UE/Tasks/dedxAnalysis.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/UE/Tasks/flattenicityTask.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGMM/UE/Tasks/uecharged.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGDQ] Apply Clang-Tidy fixes for initialization errors",
+            "number": 19150,
+            "author": {
+              "login": "vkucera"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/AnalysisCompositeCut.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/AnalysisCut.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/AnalysisCut.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/CutsLibrary.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/MCProng.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/MixingHandler.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/MixingHandler.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/MuonMatchingMlResponse.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/VarManager.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/VarManager.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Macros/dqFlowAccWeights.C"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Macros/fit_library/CB2Pdf.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Macros/fit_library/CB2Pdf.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Macros/fit_library/ExpPdf.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Macros/fit_library/ExpPdf.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Macros/fit_library/GausPdf.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Macros/fit_library/GausPdf.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Macros/fit_library/Pol4ExpPdf.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Macros/fit_library/Pol4ExpPdf.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Macros/fit_library/VWGPdf.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Macros/fit_library/VWGPdf.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/TableProducer/globalTrackEstimator.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/TableProducer/tableMaker.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/TableProducer/tableMakerMC.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/TableProducer/tableMakerMuonMchTrkEfficiency.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/TagAndProbe.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/dqCorrelation.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/dqEfficiency.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/dqEnergyCorrelator_direct.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/dqFlow.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/filterPP.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/filterPPwithAssociation.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/filterPbPb.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/mchAlignRecord.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/muonDCA.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/qaMatching.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/quarkoniaToHyperons.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/tableReader.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/tableReader_withAssoc.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/tableReader_withAssoc_direct.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/taskFwdTrackPid.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/v0selector.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[Tutorial,PWGCF,PWGHF,PWGLF,PWGUD] Apply Clang-Tidy fixes for initialization errors",
+            "number": 19158,
+            "author": {
+              "login": "vkucera"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "Tutorials/ML/applyMlSelection.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/OpenData/flowAnalysis.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/PWGCF/EventPlane/src/spectatorPlaneTutorial.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/PWGCF/FlowGenericFramework/src/flowGFWTutorial.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/PWGHF/skimCreatorMini.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/PWGHF/taskMini.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/PWGLF/Resonance/resonancesCombine.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/PWGLF/Resonance/resonances_step1.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/PWGLF/Resonance/resonances_step2.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/PWGLF/Resonance/resonances_step6.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/PWGUD/UDTutorial_02b.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/PWGUD/UDTutorial_08.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/src/ccdbaccess.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/src/efficiencyGlobal.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/src/efficiencyPerRun.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/src/mcHistograms.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/src/tableIOout.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/src/usingPDGService.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-07T10:34:58Z",
+            "title": "[PWGHF] Apply Clang-Tidy fixes for initialization errors",
+            "number": 19152,
+            "author": {
+              "login": "vkucera"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGHF/D2H/Tasks/taskBplusReduced.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/D2H/Tasks/taskNetCharmFluctuations.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/HFC/Macros/DhCorrelationExtraction.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/HFC/Macros/DhCorrelationFitter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/HFC/TableProducer/correlatorDplusDplusReduced.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/HFL/Tasks/taskSingleMuonMultMc.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/HFL/Tasks/taskSingleMuonSource.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/TableProducer/candidateCreatorXic0Omegac0.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/TableProducer/candidateSelectorToXiPi.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/TableProducer/trackIndexSkimCreator.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-07T10:49:55Z",
+            "title": "[PWGCF] Add ITS RCT event selection and time-dependent QA",
+            "number": 19162,
+            "author": {
+              "login": "pykuan"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGCF/MultiparticleCorrelations/Tasks/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGCF/MultiparticleCorrelations/Tasks/multiparticleCumulants.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGJE] Add jet drift analysis task",
+            "number": 18966,
+            "author": {
+              "login": "seokhwan-npl"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/jetDrift.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGJE] Add particle ratios + add histograms for future analysis",
+            "number": 19163,
+            "author": {
+              "login": "avernanc"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/jetHadronsPid.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-05T08:49:33Z",
+            "title": "[PWGLF] Use daughter four-momentum sums for MC truth rapidity and energy in the resonance framework",
+            "number": 19123,
+            "author": {
+              "login": "mjkim525"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/TableProducer/Resonances/resonanceModuleInitializer.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-07T11:57:07Z",
+            "title": "[PWGEM] Add kaon and proton rejection to dalitz tasks",
+            "number": 19166,
+            "author": {
+              "login": "jokonig"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/Core/DalitzEECut.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/Core/DalitzEECut.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/Core/Pi0EtaToGammaGamma.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/DataModel/gammaTables.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/TableProducer/skimmerDalitzEvents.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/Tasks/Converters/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/Tasks/Converters/electronFromDalitzConverter2.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/Tasks/dalitzEEQC.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/Tasks/dalitzEEQCMC.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-07T12:10:23Z",
+            "title": "[PWGDQ] Fix QA matching AO2D indices after output filtering",
+            "number": 19102,
+            "author": {
+              "login": "nivram-phy"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/qaMatching.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[Common] pidTPCModule.h: calculate NN prediction on demand only",
+            "number": 19104,
+            "author": {
+              "login": "lubynets"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "Common/Tools/PID/pidTPCModule.h"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGEM] Add EtaPrime to the generated particles",
+            "number": 19167,
+            "author": {
+              "login": "jokonig"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/Core/Pi0EtaToGammaGammaMC.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/DataModel/gammaTables.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/Utils/NMHistograms.h"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-06T15:43:16Z",
+            "title": "[PWGLF] The update of the spin correlation analysis code",
+            "number": 19133,
+            "author": {
+              "login": "15071832337"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/DataModel/LFSpincorrelationTables.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/TableProducer/Strangeness/lambdaspincorrelation.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGJE] HadronPhotonCorrelation: Add derived data and correction capabilities, and simplify task",
+            "number": 19112,
+            "author": {
+              "login": "jkinner2"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGJE/DataModel/HadronPhotonCorrelation.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/DataModel/PhotonChargedTriggerCorrelation.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/hadronPhotonAngularCorrelation.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/hadronPhotonProducer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/photonChargedTriggerCorrelation.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/photonChargedTriggerProducer.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-07T12:47:03Z",
+            "title": "[PWGLF] corrected nan and added acceptance correction seprately for xx and yy components",
+            "number": 19165,
+            "author": {
+              "login": "prottayCMT"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Strangeness/lambdapolsp.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2025-01-07T13:09:33Z",
+            "title": "[PWGLF] Update PWGLF/Tasks/Nuspex/spectraTOF.cxx",
+            "number": 9200,
+            "author": {
+              "login": "RD0407"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Nuspex/spectraTOF.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGDQ] Added support for MFT-MUON ML matching using two matching planes",
+            "number": 19063,
+            "author": {
+              "login": "CJ-de-V"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/MuonMatchingMlResponse.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/qaMatching.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-01T20:55:09Z",
+            "title": "[PWGLF] Allow parallel processing of data and MC process functions in trackedHypertritonRecoTask.cxx",
+            "number": 19038,
+            "author": {
+              "login": "creetz16"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/TableProducer/Nuspex/trackedHypertritonRecoTask.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-07T13:49:04Z",
+            "title": "[PWGCF] isPVContributor added to v02 analysis",
+            "number": 19168,
+            "author": {
+              "login": "MaximVirta"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGCF/GenericFramework/Tasks/flowGfwV02.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-11-24T21:45:37Z",
+            "title": "[Common] Refactor vertex-Z equalization and centrality calculations",
+            "number": 18812,
+            "author": {
+              "login": "romainschotter"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "Common/Tools/Multiplicity/MultModule.h"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-07T13:52:22Z",
+            "title": "[PWGJE] emcEventSelectionQA: compare EMCal trigger aliases with CTP c…",
+            "number": 19109,
+            "author": {
+              "login": "mhemmer-cern"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/emcEventSelectionQA.cxx"
                   }
                 }
               ]
