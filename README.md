@@ -6,7 +6,6 @@
 - [\#16268](https://github.com/AliceO2Group/AliceO2/pull/16268) 2026-12-06: DPL: look up AliEn replicas without starting cling by [@ktf](https://github.com/ktf)
 - [\#16283](https://github.com/AliceO2Group/AliceO2/pull/16283) 2026-12-06: DPL: discover AOD metadata with the reader's backend by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Common
-- [\#16241](https://github.com/AliceO2Group/AliceO2/pull/16241) 2026-11-30: CommonConstants: add PDG codes and masses for Lc+2595,2625 by [@dsekihat](https://github.com/dsekihat)
 - [\#16246](https://github.com/AliceO2Group/AliceO2/pull/16246) 2026-12-01: GPU: Make OpenCL work with pocl by [@davidrohr](https://github.com/davidrohr)
 - [\#16247](https://github.com/AliceO2Group/AliceO2/pull/16247) 2026-12-01: GPU: Drop some OpenCL features that are obsolete or will never work for us by [@davidrohr](https://github.com/davidrohr)
 - [\#16258](https://github.com/AliceO2Group/AliceO2/pull/16258) 2026-12-03: CommonConstants: add pdg code and mass for SigmaC+,SigmaC*+ by [@dsekihat](https://github.com/dsekihat)
@@ -19,7 +18,6 @@
 - [\#16292](https://github.com/AliceO2Group/AliceO2/pull/16292) 2026-12-07: Common: use function pointers in ConfigurableParam container handlers by [@ktf](https://github.com/ktf)
 - [\#16296](https://github.com/AliceO2Group/AliceO2/pull/16296) 2026-12-06: GPU: Some general improvements and trying to get OpenCL running with Mesa rusticl by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - DataFormats
-- [\#16189](https://github.com/AliceO2Group/AliceO2/pull/16189) 2026-11-30: Draw InteractionSampler random numbers directly instead of from fixed rings by [@sawenzel](https://github.com/sawenzel)
 - [\#16238](https://github.com/AliceO2Group/AliceO2/pull/16238) 2026-12-03: Fix charges and baryon numbers of several special particles by [@sawenzel](https://github.com/sawenzel)
 - [\#16265](https://github.com/AliceO2Group/AliceO2/pull/16265) 2026-12-02: MCTrackStudy output documentation+SV rejections vector->map by [@shahor02](https://github.com/shahor02)
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
@@ -50,6 +48,7 @@
 - [\#16288](https://github.com/AliceO2Group/AliceO2/pull/16288) 2026-12-07: Serve CCDB headers from the local snapshot and keep the validity of redirect entries by [@sawenzel](https://github.com/sawenzel)
 - [\#16294](https://github.com/AliceO2Group/AliceO2/pull/16294) 2026-12-06: Complete documentation of 2025 alignment by [@shahor02](https://github.com/shahor02)
 - [\#16299](https://github.com/AliceO2Group/AliceO2/pull/16299) 2026-12-07: [ALICE 3 OT] Updates to the OT barrel geometry by [@bulukutlu](https://github.com/bulukutlu)
+- [\#16300](https://github.com/AliceO2Group/AliceO2/pull/16300) 2026-12-09: Align: GBL scattering with the log term of the whole trajectory; q/p as the GBL curvature parameter by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16301](https://github.com/AliceO2Group/AliceO2/pull/16301) 2026-12-07: GPU / TPC Workflow: Add option --tpc-compressed-clusters-subspec to route CompressedClustersFlat via different subspec for encoding by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - Framework
 - [\#16045](https://github.com/AliceO2Group/AliceO2/pull/16045) 2026-12-07: Framework: key HIST() names by a fixed-string template argument by [@ktf](https://github.com/ktf)
