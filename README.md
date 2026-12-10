@@ -1,16 +1,14 @@
 ## Recent AliPhysics releases
 ## Recent O2 releases
-## Recent developments in O2 - Algorithm
-- [\#16246](https://github.com/AliceO2Group/AliceO2/pull/16246) 2026-12-01: GPU: Make OpenCL work with pocl by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - Analysis
 - [\#16268](https://github.com/AliceO2Group/AliceO2/pull/16268) 2026-12-06: DPL: look up AliEn replicas without starting cling by [@ktf](https://github.com/ktf)
 - [\#16283](https://github.com/AliceO2Group/AliceO2/pull/16283) 2026-12-06: DPL: discover AOD metadata with the reader's backend by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Common
-- [\#16246](https://github.com/AliceO2Group/AliceO2/pull/16246) 2026-12-01: GPU: Make OpenCL work with pocl by [@davidrohr](https://github.com/davidrohr)
 - [\#16247](https://github.com/AliceO2Group/AliceO2/pull/16247) 2026-12-01: GPU: Drop some OpenCL features that are obsolete or will never work for us by [@davidrohr](https://github.com/davidrohr)
 - [\#16258](https://github.com/AliceO2Group/AliceO2/pull/16258) 2026-12-03: CommonConstants: add pdg code and mass for SigmaC+,SigmaC*+ by [@dsekihat](https://github.com/dsekihat)
 - [\#16259](https://github.com/AliceO2Group/AliceO2/pull/16259) 2026-12-03: DPL: make ServiceRegistryRef's constructor explicit by [@ktf](https://github.com/ktf)
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
+- [\#16274](https://github.com/AliceO2Group/AliceO2/pull/16274) 2026-12-09: DPL: do not report the timeslices of an ended source lane as dropped by [@ktf](https://github.com/ktf)
 - [\#16278](https://github.com/AliceO2Group/AliceO2/pull/16278) 2026-12-04: Remove the propagating VecGeom navigator from o2-sim by [@sawenzel](https://github.com/sawenzel)
 - [\#16280](https://github.com/AliceO2Group/AliceO2/pull/16280) 2026-12-05: Rename isMainThread to isGlobalContext by [@ktf](https://github.com/ktf)
 - [\#16289](https://github.com/AliceO2Group/AliceO2/pull/16289) 2026-12-06: GPU: Speed up compilation, and fix a lot of includes by [@davidrohr](https://github.com/davidrohr)
@@ -18,6 +16,7 @@
 - [\#16292](https://github.com/AliceO2Group/AliceO2/pull/16292) 2026-12-07: Common: use function pointers in ConfigurableParam container handlers by [@ktf](https://github.com/ktf)
 - [\#16296](https://github.com/AliceO2Group/AliceO2/pull/16296) 2026-12-06: GPU: Some general improvements and trying to get OpenCL running with Mesa rusticl by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - DataFormats
+- [\#16178](https://github.com/AliceO2Group/AliceO2/pull/16178) 2026-12-09: ITS: GPU: minor change in vertex candidate finding and fixes to deterministic output by [@cima22](https://github.com/cima22)
 - [\#16238](https://github.com/AliceO2Group/AliceO2/pull/16238) 2026-12-03: Fix charges and baryon numbers of several special particles by [@sawenzel](https://github.com/sawenzel)
 - [\#16265](https://github.com/AliceO2Group/AliceO2/pull/16265) 2026-12-02: MCTrackStudy output documentation+SV rejections vector->map by [@shahor02](https://github.com/shahor02)
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
@@ -28,11 +27,10 @@
 - [\#16147](https://github.com/AliceO2Group/AliceO2/pull/16147) 2026-12-02: ZDC: replace legacy fast simulation with an ONNX channel-response model by [@Fuligno](https://github.com/Fuligno)
 - [\#16152](https://github.com/AliceO2Group/AliceO2/pull/16152) 2026-11-18: MCH: Carry the slat geometry in double by [@sawenzel](https://github.com/sawenzel)
 - [\#16173](https://github.com/AliceO2Group/AliceO2/pull/16173) 2026-12-02: [ALICE3] Extend TRK test with reconstruction by [@njacazio](https://github.com/njacazio)
+- [\#16178](https://github.com/AliceO2Group/AliceO2/pull/16178) 2026-12-09: ITS: GPU: minor change in vertex candidate finding and fixes to deterministic output by [@cima22](https://github.com/cima22)
 - [\#16223](https://github.com/AliceO2Group/AliceO2/pull/16223) 2026-12-03: Make the RB24 B1 bellow field-free like its mothers by [@sawenzel](https://github.com/sawenzel)
 - [\#16228](https://github.com/AliceO2Group/AliceO2/pull/16228) 2026-12-02: TPC painter: SCD y/x grid edge from the pad plane by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16229](https://github.com/AliceO2Group/AliceO2/pull/16229) 2026-12-01: [ALICE3] TRK/FT3 digitizer: implementation of the signal edge detection + add TW and ToT parametrization and their influence in timestamping by [@atriolo](https://github.com/atriolo)
-- [\#16243](https://github.com/AliceO2Group/AliceO2/pull/16243) 2026-12-01: Integration of standalone O2Align as new Detectors/Align module by [@shahor02](https://github.com/shahor02)
-- [\#16246](https://github.com/AliceO2Group/AliceO2/pull/16246) 2026-12-01: GPU: Make OpenCL work with pocl by [@davidrohr](https://github.com/davidrohr)
 - [\#16249](https://github.com/AliceO2Group/AliceO2/pull/16249) 2026-12-01: Base: accept the same GRP/geometry request again by [@ktf](https://github.com/ktf)
 - [\#16250](https://github.com/AliceO2Group/AliceO2/pull/16250) 2026-12-01: AOD: initialise each instance of the producer, not only the first by [@ktf](https://github.com/ktf)
 - [\#16252](https://github.com/AliceO2Group/AliceO2/pull/16252) 2026-12-01: TrackMCStudy: support cascades, allow multiple rec. tracks of the same type in TrackFamily by [@shahor02](https://github.com/shahor02)
@@ -53,7 +51,6 @@
 - [\#16301](https://github.com/AliceO2Group/AliceO2/pull/16301) 2026-12-07: GPU / TPC Workflow: Add option --tpc-compressed-clusters-subspec to route CompressedClustersFlat via different subspec for encoding by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - Framework
 - [\#16045](https://github.com/AliceO2Group/AliceO2/pull/16045) 2026-12-07: Framework: key HIST() names by a fixed-string template argument by [@ktf](https://github.com/ktf)
-- [\#16201](https://github.com/AliceO2Group/AliceO2/pull/16201) 2026-11-30: DPL: dispatch only what is ready now, not the last call's actions too by [@ktf](https://github.com/ktf)
 - [\#16248](https://github.com/AliceO2Group/AliceO2/pull/16248) 2026-12-01: DPL: make the stats command queue safe for concurrent updates and flushes by [@ktf](https://github.com/ktf)
 - [\#16256](https://github.com/AliceO2Group/AliceO2/pull/16256) 2026-12-02: DPL: process the stats commands in the order of their timestamps by [@ktf](https://github.com/ktf)
 - [\#16259](https://github.com/AliceO2Group/AliceO2/pull/16259) 2026-12-03: DPL: make ServiceRegistryRef's constructor explicit by [@ktf](https://github.com/ktf)
@@ -61,8 +58,10 @@
 - [\#16268](https://github.com/AliceO2Group/AliceO2/pull/16268) 2026-12-06: DPL: look up AliEn replicas without starting cling by [@ktf](https://github.com/ktf)
 - [\#16269](https://github.com/AliceO2Group/AliceO2/pull/16269) 2026-12-03: DPL: let dpl-tune infer a binding TF rate limit without in-flight metrics by [@ktf](https://github.com/ktf)
 - [\#16273](https://github.com/AliceO2Group/AliceO2/pull/16273) 2026-12-03: DPL: Parse verbosity at startup and silence messages before we run the full parameter parsing by [@davidrohr](https://github.com/davidrohr)
+- [\#16274](https://github.com/AliceO2Group/AliceO2/pull/16274) 2026-12-09: DPL: do not report the timeslices of an ended source lane as dropped by [@ktf](https://github.com/ktf)
 - [\#16275](https://github.com/AliceO2Group/AliceO2/pull/16275) 2026-12-03: DPL: do not handle a SIGCHLD before any device is spawned by [@ktf](https://github.com/ktf)
 - [\#16280](https://github.com/AliceO2Group/AliceO2/pull/16280) 2026-12-05: Rename isMainThread to isGlobalContext by [@ktf](https://github.com/ktf)
+- [\#16282](https://github.com/AliceO2Group/AliceO2/pull/16282) 2026-12-09: DPL: keep the run loop going until in-flight streams finish by [@ktf](https://github.com/ktf)
 - [\#16283](https://github.com/AliceO2Group/AliceO2/pull/16283) 2026-12-06: DPL: discover AOD metadata with the reader's backend by [@ktf](https://github.com/ktf)
 - [\#16310](https://github.com/AliceO2Group/AliceO2/pull/16310) 2026-12-08: DPL MCP: add compare_trains and fix the hyperloop per-device metrics by [@ktf](https://github.com/ktf)
 - [\#16311](https://github.com/AliceO2Group/AliceO2/pull/16311) 2026-12-08: DPL MCP: optional tools over a local database of AliEn per-job data by [@ktf](https://github.com/ktf)
