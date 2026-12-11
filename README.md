@@ -68,6 +68,9 @@
 - [\#16312](https://github.com/AliceO2Group/AliceO2/pull/16312) 2026-12-10: DPL: dump the rate limiting and drop metrics to performanceMetrics.json by [@ktf](https://github.com/ktf)
 - [\#16320](https://github.com/AliceO2Group/AliceO2/pull/16320) 2026-12-10: DPL: do not relay past a message of a channel which waits by [@ktf](https://github.com/ktf)
 - [\#16321](https://github.com/AliceO2Group/AliceO2/pull/16321) 2026-12-10: DPL: lock the relayer where the loop prunes and moves the oldest input by [@ktf](https://github.com/ktf)
+- [\#16324](https://github.com/AliceO2Group/AliceO2/pull/16324) 2026-12-10: DPL: offer resources based on the metrics just received by [@autumn-mck](https://github.com/autumn-mck)
+- [\#16327](https://github.com/AliceO2Group/AliceO2/pull/16327) 2026-12-10: DPL: run only the dispatch on a worker thread by [@ktf](https://github.com/ktf)
+- [\#16328](https://github.com/AliceO2Group/AliceO2/pull/16328) 2026-12-10: DPL: add a SlotArena by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Generators
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
 - [\#16303](https://github.com/AliceO2Group/AliceO2/pull/16303) 2026-12-07: Improve CPU accounting of external generators by [@sawenzel](https://github.com/sawenzel)
