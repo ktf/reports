@@ -4,8 +4,6 @@
 - [\#16268](https://github.com/AliceO2Group/AliceO2/pull/16268) 2026-12-06: DPL: look up AliEn replicas without starting cling by [@ktf](https://github.com/ktf)
 - [\#16283](https://github.com/AliceO2Group/AliceO2/pull/16283) 2026-12-06: DPL: discover AOD metadata with the reader's backend by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Common
-- [\#16258](https://github.com/AliceO2Group/AliceO2/pull/16258) 2026-12-03: CommonConstants: add pdg code and mass for SigmaC+,SigmaC*+ by [@dsekihat](https://github.com/dsekihat)
-- [\#16259](https://github.com/AliceO2Group/AliceO2/pull/16259) 2026-12-03: DPL: make ServiceRegistryRef's constructor explicit by [@ktf](https://github.com/ktf)
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
 - [\#16274](https://github.com/AliceO2Group/AliceO2/pull/16274) 2026-12-09: DPL: do not report the timeslices of an ended source lane as dropped by [@ktf](https://github.com/ktf)
 - [\#16278](https://github.com/AliceO2Group/AliceO2/pull/16278) 2026-12-04: Remove the propagating VecGeom navigator from o2-sim by [@sawenzel](https://github.com/sawenzel)
@@ -17,7 +15,6 @@
 - [\#16296](https://github.com/AliceO2Group/AliceO2/pull/16296) 2026-12-06: GPU: Some general improvements and trying to get OpenCL running with Mesa rusticl by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - DataFormats
 - [\#16178](https://github.com/AliceO2Group/AliceO2/pull/16178) 2026-12-09: ITS: GPU: minor change in vertex candidate finding and fixes to deterministic output by [@cima22](https://github.com/cima22)
-- [\#16238](https://github.com/AliceO2Group/AliceO2/pull/16238) 2026-12-03: Fix charges and baryon numbers of several special particles by [@sawenzel](https://github.com/sawenzel)
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
 - [\#16276](https://github.com/AliceO2Group/AliceO2/pull/16276) 2026-12-04: SVertexer: optionally record track pool and V0 pair rejections by [@shahor02](https://github.com/shahor02)
 - [\#16277](https://github.com/AliceO2Group/AliceO2/pull/16277) 2026-12-07: SV study: --full-output writes V0s with the raw clusters of their prongs by [@matthias-kleiner](https://github.com/matthias-kleiner)
@@ -27,7 +24,6 @@
 ## Recent developments in O2 - Detectors
 - [\#16152](https://github.com/AliceO2Group/AliceO2/pull/16152) 2026-11-18: MCH: Carry the slat geometry in double by [@sawenzel](https://github.com/sawenzel)
 - [\#16178](https://github.com/AliceO2Group/AliceO2/pull/16178) 2026-12-09: ITS: GPU: minor change in vertex candidate finding and fixes to deterministic output by [@cima22](https://github.com/cima22)
-- [\#16223](https://github.com/AliceO2Group/AliceO2/pull/16223) 2026-12-03: Make the RB24 B1 bellow field-free like its mothers by [@sawenzel](https://github.com/sawenzel)
 - [\#16242](https://github.com/AliceO2Group/AliceO2/pull/16242) 2026-12-11: TPC_MC: dEdx transfer function correction in the simulation by [@tubagundem](https://github.com/tubagundem)
 - [\#16253](https://github.com/AliceO2Group/AliceO2/pull/16253) 2026-12-07: TPC SCD: initInverse fits the exact inverse correction by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
@@ -51,10 +47,7 @@
 ## Recent developments in O2 - Framework
 - [\#16045](https://github.com/AliceO2Group/AliceO2/pull/16045) 2026-12-07: Framework: key HIST() names by a fixed-string template argument by [@ktf](https://github.com/ktf)
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
-- [\#16259](https://github.com/AliceO2Group/AliceO2/pull/16259) 2026-12-03: DPL: make ServiceRegistryRef's constructor explicit by [@ktf](https://github.com/ktf)
 - [\#16268](https://github.com/AliceO2Group/AliceO2/pull/16268) 2026-12-06: DPL: look up AliEn replicas without starting cling by [@ktf](https://github.com/ktf)
-- [\#16269](https://github.com/AliceO2Group/AliceO2/pull/16269) 2026-12-03: DPL: let dpl-tune infer a binding TF rate limit without in-flight metrics by [@ktf](https://github.com/ktf)
-- [\#16273](https://github.com/AliceO2Group/AliceO2/pull/16273) 2026-12-03: DPL: Parse verbosity at startup and silence messages before we run the full parameter parsing by [@davidrohr](https://github.com/davidrohr)
 - [\#16274](https://github.com/AliceO2Group/AliceO2/pull/16274) 2026-12-09: DPL: do not report the timeslices of an ended source lane as dropped by [@ktf](https://github.com/ktf)
 - [\#16275](https://github.com/AliceO2Group/AliceO2/pull/16275) 2026-12-03: DPL: do not handle a SIGCHLD before any device is spawned by [@ktf](https://github.com/ktf)
 - [\#16280](https://github.com/AliceO2Group/AliceO2/pull/16280) 2026-12-05: Rename isMainThread to isGlobalContext by [@ktf](https://github.com/ktf)
@@ -70,10 +63,12 @@
 - [\#16328](https://github.com/AliceO2Group/AliceO2/pull/16328) 2026-12-10: DPL: add a SlotArena by [@ktf](https://github.com/ktf)
 - [\#16332](https://github.com/AliceO2Group/AliceO2/pull/16332) 2026-12-11: DPL Analysis: do not wrap the metadata bounds check in the native AOD reader by [@ktf](https://github.com/ktf)
 - [\#16333](https://github.com/AliceO2Group/AliceO2/pull/16333) 2026-12-11: DPL: keep every payload when consuming existing inputs by [@ktf](https://github.com/ktf)
+- [\#16334](https://github.com/AliceO2Group/AliceO2/pull/16334) 2026-12-12: DPL: do not drop the timeslices left in a disposed offer by [@autumn-mck](https://github.com/autumn-mck)
+- [\#16335](https://github.com/AliceO2Group/AliceO2/pull/16335) 2026-12-12: DPL: consume timeslice offers at reader start by [@autumn-mck](https://github.com/autumn-mck)
+- [\#16338](https://github.com/AliceO2Group/AliceO2/pull/16338) 2026-12-12: DPL: forget the user of an expired offer by [@ktf](https://github.com/ktf)
+- [\#16339](https://github.com/AliceO2Group/AliceO2/pull/16339) 2026-12-12: DPL: only negate a subspec when the '!' belongs to it by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Generators
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)
 - [\#16303](https://github.com/AliceO2Group/AliceO2/pull/16303) 2026-12-07: Improve CPU accounting of external generators by [@sawenzel](https://github.com/sawenzel)
-## Recent developments in O2 - Steer
-- [\#16238](https://github.com/AliceO2Group/AliceO2/pull/16238) 2026-12-03: Fix charges and baryon numbers of several special particles by [@sawenzel](https://github.com/sawenzel)
 ## Recent developments in O2 - Utilities
 - [\#16271](https://github.com/AliceO2Group/AliceO2/pull/16271) 2026-12-03: Fix CMake and compiler and ROOT dictionary warnings by [@davidrohr](https://github.com/davidrohr)

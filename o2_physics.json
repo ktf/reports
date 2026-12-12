@@ -5,66 +5,6 @@
         {
           "node": {
             "state": "MERGED",
-            "mergedAt": "2026-12-09T12:16:39Z",
-            "title": "[PWGLF] new event selection in derivedcascadeanalysis.cxx",
-            "number": 19198,
-            "author": {
-              "login": "lhusova"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Strangeness/derivedcascadeanalysis.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-09T12:28:06Z",
-            "title": "[Common] pidTPCModule.h: calculate NN prediction on demand only",
-            "number": 19104,
-            "author": {
-              "login": "lubynets"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Common/Tools/PID/pidTPCModule.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-09T12:27:10Z",
-            "title": "[DPG] tpcSkimsTableCreator: require consistency between global and tpc-inner momenta",
-            "number": 19183,
-            "author": {
-              "login": "lubynets"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "DPG/Tasks/TPC/tpcSkimsTableCreator.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
             "mergedAt": "2026-12-09T12:42:09Z",
             "title": "[PWGCF] flowSmallSystems: on-the-fly MC switch + Toy MC added, extra QA plots included",
             "number": 19200,
@@ -4010,31 +3950,6 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGJE] Update histograms for B pair kinematics within double-b-jets",
-            "number": 19240,
-            "author": {
-              "login": "choich08365"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGJE/TableProducer/jetGnnInference.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/doubleBJetGnn.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
             "title": "[Common,PWGLF] Add FT0MOuterA in MC centrality",
             "number": 19249,
             "author": {
@@ -5263,8 +5178,8 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
+            "state": "MERGED",
+            "mergedAt": "2026-12-12T08:30:51Z",
             "title": "[PWGCF/Femto] Add dedicated table for daughter tracks",
             "number": 19258,
             "author": {
@@ -5515,6 +5430,121 @@
                 {
                   "node": {
                     "path": "PWGCF/FemtoWorld/Tasks/femtoPairLambdaAntilambda.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-10-15T18:01:16Z",
+            "title": "[PWGCF] lambdaSpinPolarization: rename the loose derived collision table for AO2D merging",
+            "number": 18290,
+            "author": {
+              "login": "subhadee-ali"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGCF/TwoParticleCorrelations/DataModel/LambdaSpinPolarizationDerived.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGCF/TwoParticleCorrelations/TableProducer/lambdaSpinPolarizationLooseProducer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-12T10:19:53Z",
+            "title": "[Common] Add protection for tracks with collision id 0 and empty collision table in track to collision association",
+            "number": 19259,
+            "author": {
+              "login": "fgrosa"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "Common/Core/CollisionAssociation.h"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-12T12:46:11Z",
+            "title": "[PWGCF] lambdaSpinPolarization: V0 radius and daughter DCAs in the loose derived table",
+            "number": 19260,
+            "author": {
+              "login": "subhadee-ali"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGCF/TwoParticleCorrelations/DataModel/LambdaSpinPolarizationDerived.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGCF/TwoParticleCorrelations/TableProducer/lambdaSpinPolarizationLooseProducer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGCF/TwoParticleCorrelations/Tasks/lambdaSpinPolarization.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGJE] Update histograms for B pair kinematics within double-b-jets",
+            "number": 19240,
+            "author": {
+              "login": "choich08365"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGJE/Core/BJetPartialReco.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Core/JetTaggingUtilities.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/TableProducer/jetGnnInference.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/doubleBJetGnn.cxx"
                   }
                 }
               ]
