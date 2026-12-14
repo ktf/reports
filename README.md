@@ -5,7 +5,6 @@
 - [\#16283](https://github.com/AliceO2Group/AliceO2/pull/16283) 2026-12-06: DPL: discover AOD metadata with the reader's backend by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Common
 - [\#16274](https://github.com/AliceO2Group/AliceO2/pull/16274) 2026-12-09: DPL: do not report the timeslices of an ended source lane as dropped by [@ktf](https://github.com/ktf)
-- [\#16289](https://github.com/AliceO2Group/AliceO2/pull/16289) 2026-12-06: GPU: Speed up compilation, and fix a lot of includes by [@davidrohr](https://github.com/davidrohr)
 - [\#16290](https://github.com/AliceO2Group/AliceO2/pull/16290) 2026-12-08: ConfigurableParam: containers through ROOT's collection proxy by [@f3sch](https://github.com/f3sch)
 - [\#16291](https://github.com/AliceO2Group/AliceO2/pull/16291) 2026-12-10: CTF Entropy Encoders: Move pipelines out of headers and place them in a separate cxx file, to compile only once, and in parallel by [@davidrohr](https://github.com/davidrohr)
 - [\#16292](https://github.com/AliceO2Group/AliceO2/pull/16292) 2026-12-07: Common: use function pointers in ConfigurableParam container handlers by [@ktf](https://github.com/ktf)
@@ -15,6 +14,7 @@
 - [\#16277](https://github.com/AliceO2Group/AliceO2/pull/16277) 2026-12-07: SV study: --full-output writes V0s with the raw clusters of their prongs by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16291](https://github.com/AliceO2Group/AliceO2/pull/16291) 2026-12-10: CTF Entropy Encoders: Move pipelines out of headers and place them in a separate cxx file, to compile only once, and in parallel by [@davidrohr](https://github.com/davidrohr)
 - [\#16331](https://github.com/AliceO2Group/AliceO2/pull/16331) 2026-12-11: MemoryResources: drop the unused Boost.Container pmr includes by [@ktf](https://github.com/ktf)
+- [\#16349](https://github.com/AliceO2Group/AliceO2/pull/16349) 2026-12-14: ITSMFT: TimeDeadMap can return the dead chips at a given orbit by [@fchinu](https://github.com/fchinu)
 ## Recent developments in O2 - Detectors
 - [\#16178](https://github.com/AliceO2Group/AliceO2/pull/16178) 2026-12-09: ITS: GPU: minor change in vertex candidate finding and fixes to deterministic output by [@cima22](https://github.com/cima22)
 - [\#16242](https://github.com/AliceO2Group/AliceO2/pull/16242) 2026-12-11: TPC_MC: dEdx transfer function correction in the simulation by [@tubagundem](https://github.com/tubagundem)
@@ -35,6 +35,7 @@
 - [\#16322](https://github.com/AliceO2Group/AliceO2/pull/16322) 2026-12-10: ITS: GPU: fix slow CUDA compilation of TrackingKernels.cu by [@cima22](https://github.com/cima22)
 - [\#16325](https://github.com/AliceO2Group/AliceO2/pull/16325) 2026-12-13: [MFT] add new CA tracking method in reco workflow by [@aferrero2707](https://github.com/aferrero2707)
 - [\#16344](https://github.com/AliceO2Group/AliceO2/pull/16344) 2026-12-13: IOTOF: match each digit to the hit closest to its pixel by [@iulianflorinandreicovici-144](https://github.com/iulianflorinandreicovici-144)
+- [\#16349](https://github.com/AliceO2Group/AliceO2/pull/16349) 2026-12-14: ITSMFT: TimeDeadMap can return the dead chips at a given orbit by [@fchinu](https://github.com/fchinu)
 ## Recent developments in O2 - Framework
 - [\#16045](https://github.com/AliceO2Group/AliceO2/pull/16045) 2026-12-07: Framework: key HIST() names by a fixed-string template argument by [@ktf](https://github.com/ktf)
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
@@ -60,5 +61,8 @@
 - [\#16342](https://github.com/AliceO2Group/AliceO2/pull/16342) 2026-12-12: DPL: route every slot completion through one call by [@ktf](https://github.com/ktf)
 - [\#16343](https://github.com/AliceO2Group/AliceO2/pull/16343) 2026-12-13: DPL: AND the origins of a matcher, wildcards included by [@ktf](https://github.com/ktf)
 - [\#16346](https://github.com/AliceO2Group/AliceO2/pull/16346) 2026-12-13: DPL: hand out one repetition of an enumeration at a time by [@ktf](https://github.com/ktf)
+- [\#16352](https://github.com/AliceO2Group/AliceO2/pull/16352) 2026-12-13: DPL: throw on a missing header in the right child of a matcher by [@ktf](https://github.com/ktf)
+- [\#16353](https://github.com/AliceO2Group/AliceO2/pull/16353) 2026-12-14: DPL: route incoming messages with a lookup instead of a scan by [@ktf](https://github.com/ktf)
+- [\#16354](https://github.com/AliceO2Group/AliceO2/pull/16354) 2026-12-14: DPL: validate multipart layouts where they enter a device by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Generators
 - [\#16303](https://github.com/AliceO2Group/AliceO2/pull/16303) 2026-12-07: Improve CPU accounting of external generators by [@sawenzel](https://github.com/sawenzel)
