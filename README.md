@@ -5,10 +5,12 @@
 - [\#16290](https://github.com/AliceO2Group/AliceO2/pull/16290) 2026-12-08: ConfigurableParam: containers through ROOT's collection proxy by [@f3sch](https://github.com/f3sch)
 - [\#16291](https://github.com/AliceO2Group/AliceO2/pull/16291) 2026-12-10: CTF Entropy Encoders: Move pipelines out of headers and place them in a separate cxx file, to compile only once, and in parallel by [@davidrohr](https://github.com/davidrohr)
 - [\#16362](https://github.com/AliceO2Group/AliceO2/pull/16362) 2026-12-16: DCAFitter: collinear modes for massless parent decays (penalty and constrained fit) by [@shahor02](https://github.com/shahor02)
+- [\#16365](https://github.com/AliceO2Group/AliceO2/pull/16365) 2026-12-16: DPL: send what is dispatched early through the outbound queue by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - DataFormats
 - [\#16178](https://github.com/AliceO2Group/AliceO2/pull/16178) 2026-12-09: ITS: GPU: minor change in vertex candidate finding and fixes to deterministic output by [@cima22](https://github.com/cima22)
 - [\#16277](https://github.com/AliceO2Group/AliceO2/pull/16277) 2026-12-07: SV study: --full-output writes V0s with the raw clusters of their prongs by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16291](https://github.com/AliceO2Group/AliceO2/pull/16291) 2026-12-10: CTF Entropy Encoders: Move pipelines out of headers and place them in a separate cxx file, to compile only once, and in parallel by [@davidrohr](https://github.com/davidrohr)
+- [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
 - [\#16331](https://github.com/AliceO2Group/AliceO2/pull/16331) 2026-12-11: MemoryResources: drop the unused Boost.Container pmr includes by [@ktf](https://github.com/ktf)
 - [\#16349](https://github.com/AliceO2Group/AliceO2/pull/16349) 2026-12-14: ITSMFT: TimeDeadMap can return the dead chips at a given orbit by [@fchinu](https://github.com/fchinu)
 ## Recent developments in O2 - Detectors
@@ -19,10 +21,10 @@
 - [\#16288](https://github.com/AliceO2Group/AliceO2/pull/16288) 2026-12-07: Serve CCDB headers from the local snapshot and keep the validity of redirect entries by [@sawenzel](https://github.com/sawenzel)
 - [\#16291](https://github.com/AliceO2Group/AliceO2/pull/16291) 2026-12-10: CTF Entropy Encoders: Move pipelines out of headers and place them in a separate cxx file, to compile only once, and in parallel by [@davidrohr](https://github.com/davidrohr)
 - [\#16297](https://github.com/AliceO2Group/AliceO2/pull/16297) 2026-12-09: TOF: let the clusterizer process several TFs at once by [@ktf](https://github.com/ktf)
-- [\#16299](https://github.com/AliceO2Group/AliceO2/pull/16299) 2026-12-07: [ALICE 3 OT] Updates to the OT barrel geometry by [@bulukutlu](https://github.com/bulukutlu)
 - [\#16300](https://github.com/AliceO2Group/AliceO2/pull/16300) 2026-12-09: Align: GBL scattering with the log term of the whole trajectory; q/p as the GBL curvature parameter by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16301](https://github.com/AliceO2Group/AliceO2/pull/16301) 2026-12-07: GPU / TPC Workflow: Add option --tpc-compressed-clusters-subspec to route CompressedClustersFlat via different subspec for encoding by [@davidrohr](https://github.com/davidrohr)
 - [\#16302](https://github.com/AliceO2Group/AliceO2/pull/16302) 2026-12-15: [ALICE3] ACTS: Remove root dictionary target from CMakeLists.txt by [@njacazio](https://github.com/njacazio)
+- [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
 - [\#16313](https://github.com/AliceO2Group/AliceO2/pull/16313) 2026-12-11: TPC: sector edge fluctuation correction with two maps per sector by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16315](https://github.com/AliceO2Group/AliceO2/pull/16315) 2026-12-10: TPC: give each DPL stream its own entropy decoder by [@ktf](https://github.com/ktf)
 - [\#16316](https://github.com/AliceO2Group/AliceO2/pull/16316) 2026-12-10: TPC: keep the mean map when the linear lumi scale is 0 by [@matthias-kleiner](https://github.com/matthias-kleiner)
@@ -37,6 +39,7 @@
 - [\#16356](https://github.com/AliceO2Group/AliceO2/pull/16356) 2026-12-14: TPC SCD: keepClustersOnPropFail: clusters beyond the packing range stored position-only by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16357](https://github.com/AliceO2Group/AliceO2/pull/16357) 2026-12-15: TPC: avoid reading past the last cluster when storing TRD residuals by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16362](https://github.com/AliceO2Group/AliceO2/pull/16362) 2026-12-16: DCAFitter: collinear modes for massless parent decays (penalty and constrained fit) by [@shahor02](https://github.com/shahor02)
+- [\#16369](https://github.com/AliceO2Group/AliceO2/pull/16369) 2026-12-16: ALICE3: take IOTOF chip ranges from geometry in check macros by [@iulianflorinandreicovici-144](https://github.com/iulianflorinandreicovici-144)
 ## Recent developments in O2 - Framework
 - [\#16045](https://github.com/AliceO2Group/AliceO2/pull/16045) 2026-12-07: Framework: key HIST() names by a fixed-string template argument by [@ktf](https://github.com/ktf)
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
@@ -65,7 +68,10 @@
 - [\#16353](https://github.com/AliceO2Group/AliceO2/pull/16353) 2026-12-14: DPL: route incoming messages with a lookup instead of a scan by [@ktf](https://github.com/ktf)
 - [\#16354](https://github.com/AliceO2Group/AliceO2/pull/16354) 2026-12-14: DPL: validate multipart layouts where they enter a device by [@ktf](https://github.com/ktf)
 - [\#16359](https://github.com/AliceO2Group/AliceO2/pull/16359) 2026-12-14: DPL: route completions through a per-processor queue by [@ktf](https://github.com/ktf)
+- [\#16360](https://github.com/AliceO2Group/AliceO2/pull/16360) 2026-12-16: DPL: honour negation in DataSpecUtils::includes by [@ktf](https://github.com/ktf)
 - [\#16363](https://github.com/AliceO2Group/AliceO2/pull/16363) 2026-12-15: DPL: add an ordered hand-off for outbound work by [@ktf](https://github.com/ktf)
+- [\#16365](https://github.com/AliceO2Group/AliceO2/pull/16365) 2026-12-16: DPL: send what is dispatched early through the outbound queue by [@ktf](https://github.com/ktf)
+- [\#16370](https://github.com/AliceO2Group/AliceO2/pull/16370) 2026-12-16: DPL: reject inputs shadowed by an earlier input of the same device by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Generators
 - [\#16303](https://github.com/AliceO2Group/AliceO2/pull/16303) 2026-12-07: Improve CPU accounting of external generators by [@sawenzel](https://github.com/sawenzel)
 ## Recent developments in O2 - Steer
