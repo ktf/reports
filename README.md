@@ -15,7 +15,6 @@
 ## Recent developments in O2 - Detectors
 - [\#16178](https://github.com/AliceO2Group/AliceO2/pull/16178) 2026-12-09: ITS: GPU: minor change in vertex candidate finding and fixes to deterministic output by [@cima22](https://github.com/cima22)
 - [\#16242](https://github.com/AliceO2Group/AliceO2/pull/16242) 2026-12-11: TPC_MC: dEdx transfer function correction in the simulation by [@tubagundem](https://github.com/tubagundem)
-- [\#16288](https://github.com/AliceO2Group/AliceO2/pull/16288) 2026-12-07: Serve CCDB headers from the local snapshot and keep the validity of redirect entries by [@sawenzel](https://github.com/sawenzel)
 - [\#16291](https://github.com/AliceO2Group/AliceO2/pull/16291) 2026-12-10: CTF Entropy Encoders: Move pipelines out of headers and place them in a separate cxx file, to compile only once, and in parallel by [@davidrohr](https://github.com/davidrohr)
 - [\#16297](https://github.com/AliceO2Group/AliceO2/pull/16297) 2026-12-09: TOF: let the clusterizer process several TFs at once by [@ktf](https://github.com/ktf)
 - [\#16300](https://github.com/AliceO2Group/AliceO2/pull/16300) 2026-12-09: Align: GBL scattering with the log term of the whole trajectory; q/p as the GBL curvature parameter by [@matthias-kleiner](https://github.com/matthias-kleiner)

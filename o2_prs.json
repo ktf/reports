@@ -5,81 +5,6 @@
         {
           "node": {
             "state": "MERGED",
-            "mergedAt": "2026-12-07T15:15:11Z",
-            "title": "Serve CCDB headers from the local snapshot and keep the validity of redirect entries",
-            "number": 16288,
-            "author": {
-              "login": "sawenzel"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "CCDB/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "CCDB/include/CCDB/CCDBDownloader.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "CCDB/include/CCDB/CcdbApi.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "CCDB/src/CCDBDownloader.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "CCDB/src/CcdbApi.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "CCDB/test/testCcdbApiHeadersSnapshot.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/TPC/baserecsim/src/DeadChannelMapCreator.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "CLOSED",
-            "mergedAt": null,
-            "title": "Reap the whole process group of generator commands",
-            "number": 16284,
-            "author": {
-              "login": "autumn-mck"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Generators/include/Generators/GeneratorFileOrCmd.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Generators/src/GeneratorFileOrCmd.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
             "mergedAt": "2026-12-07T19:38:23Z",
             "title": "GPU / TPC Workflow: Add option --tpc-compressed-clusters-subspec to route CompressedClustersFlat via different subspec for encoding",
             "number": 16301,
@@ -1796,46 +1721,6 @@
                 {
                   "node": {
                     "path": "GPU/TPCFastTransformation/CorrectionMapsHelper.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "TPC_MC: Add common mode per pad saturation",
-            "number": 16102,
-            "author": {
-              "login": "tubagundem"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Detectors/TPC/base/include/TPCBase/ParameterElectronics.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/TPC/simulation/include/TPCSimulation/DigitContainer.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/TPC/simulation/include/TPCSimulation/DigitGlobalPad.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/TPC/simulation/include/TPCSimulation/DigitTime.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/TPC/simulation/src/DigitContainer.cxx"
                   }
                 }
               ]
@@ -4666,521 +4551,6 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "GPU Restructuring: Move directories around",
-            "number": 16364,
-            "author": {
-              "login": "davidrohr"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "GPU/TPCCompression/TPCClusterDecompressor.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCCompression/TPCClusterDecompressor.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMBorderTrack.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMMergedTrack.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMMerger.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMMerger.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMMergerDump.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMMergerGPU.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMMergerGPU.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMMergerRebuildInternal.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMMergerTypes.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMO2Output.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMO2Output.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMPhysicalTrackModel.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMPhysicalTrackModel.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMPolynomialFieldManager.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMPolynomialFieldManager.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMPropagator.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMPropagator.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMPropagator.inc"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMSectorTrack.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMSectorTrack.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMTrackParam.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGMTrackParam.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGlobalDebugSortKernels.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/GPUTPCGlobalDebugSortKernels.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCMerger/macros/checkPropagation.C"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCRefit/GPUTrackParamConvert.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCRefit/GPUTrackingRefit.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCRefit/GPUTrackingRefit.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCRefit/GPUTrackingRefitKernel.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCRefit/GPUTrackingRefitKernel.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCBaseTrackParam.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCClusterData.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCCreateOccupancyMap.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCCreateOccupancyMap.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCCreateTrackingData.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCCreateTrackingData.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCDef.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCExtrapolationCandidate.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCExtrapolationTracking.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCExtrapolationTracking.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCGrid.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCGrid.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCHit.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCHitId.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCMCInfo.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCNeighboursCleaner.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCNeighboursCleaner.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCNeighboursFinder.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCNeighboursFinder.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCRow.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCSectorDebugSortKernels.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCSectorDebugSortKernels.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCStartHitsFinder.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCStartHitsFinder.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCStartHitsSorter.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCStartHitsSorter.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTrack.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTrack.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTrackLinearisation.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTrackParam.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTrackParam.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTracker.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTracker.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTrackerDump.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTrackingData.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTrackingData.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTracklet.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTrackletConstructor.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTrackletSelector.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TPCSectorTracker/GPUTPCTrackletSelector.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TRDTracking/GPUTRDGeometry.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TRDTracking/GPUTRDInterfaces.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TRDTracking/GPUTRDSpacePoint.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TRDTracking/GPUTRDTracker.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TRDTracking/GPUTRDTracker.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TRDTracking/GPUTRDTrackerDebug.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TRDTracking/GPUTRDTrackerKernels.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TRDTracking/GPUTRDTrackerKernels.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TRDTracking/GPUTRDTrackletLabels.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TRDTracking/GPUTRDTrackletWord.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TRDTracking/GPUTRDTrackletWord.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TRDTracking/macros/checkDbgOutput.C"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/TRDTracking/macros/run_trd_tracker.C"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/documentation/GPUSettings.md"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/documentation/NNClusterizer.md"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/documentation/benchmarkScripts.md"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/documentation/build-standalone.md"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/documentation/deterministic-mode.md"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/documentation/run-time-compilation.md"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/documentation/tpc-tracking-qa.md"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/test/sofie-inference/run-ci-sofie-inference-test.sh"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/test/sofie-inference/run-sofie-all-backends.sh"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/test/sofie-inference/run-sofie-cuda.sh"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/test/sofie-inference/run-sofie-hip.sh"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/test/sofie-inference/sofie_gpu_inference.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "cmake/O2RootMacroExclusionList.cmake"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "doc/CMakeMigration.md"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
             "title": "GTRK: generalised pixel tracking",
             "number": 16336,
             "author": {
@@ -5696,6 +5066,741 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
+            "title": "AFIT-11 - Implementation of common code for FEE configuration parsing and refactor of DCS task",
+            "number": 16140,
+            "author": {
+              "login": "wpierozak"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "DataFormats/Detectors/FIT/common/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DataFormats/Detectors/FIT/common/include/DataFormatsFIT/Configuration.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DataFormats/Detectors/FIT/common/src/DataFormatsFITLinkDef.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FDD/dcsmonitoring/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FDD/dcsmonitoring/include/FDDDCSMonitoring/FDDDCSConfigProcessor.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FDD/dcsmonitoring/src/FDDDCSConfigProcessor.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FDD/dcsmonitoring/workflow/FDDDCSConfigProcessorSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FT0/dcsmonitoring/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FT0/dcsmonitoring/include/FT0DCSMonitoring/FT0DCSConfigProcessor.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FT0/dcsmonitoring/include/FT0DCSMonitoring/FT0DCSConfigReader.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FT0/dcsmonitoring/src/FT0DCSConfigProcessor.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FT0/dcsmonitoring/src/FT0DCSMonitoringLinkDef.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FT0/dcsmonitoring/workflow/FT0DCSConfigProcessorSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FV0/dcsmonitoring/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FV0/dcsmonitoring/include/FV0DCSMonitoring/FV0DCSConfigProcessor.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FV0/dcsmonitoring/src/FV0DCSConfigProcessor.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/FV0/dcsmonitoring/workflow/FV0DCSConfigProcessorSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/dcsmonitoring/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/dcsmonitoring/README.md"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/dcsmonitoring/include/FITDCSMonitoring/DcsCcdbInfo.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/dcsmonitoring/include/FITDCSMonitoring/FITDCSBaseConfigReader.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/dcsmonitoring/include/FITDCSMonitoring/FITDCSConfigProcessor.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/dcsmonitoring/include/FITDCSMonitoring/FITDCSConfigProcessorSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/dcsmonitoring/include/FITDCSMonitoring/FITDeadChannelMapReader.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/dcsmonitoring/include/FITDCSMonitoring/FITFEEConfigurationReader.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/dcsmonitoring/src/FITDCSBaseConfigReader.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/dcsmonitoring/src/FITDCSConfigProcessor.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/dcsmonitoring/src/FITDCSConfigReader.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/dcsmonitoring/src/FITDCSMonitoringLinkDef.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/dcsmonitoring/src/FITDeadChannelMapReader.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/tests/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/FIT/common/tests/dcsmonitoring/FITFEEConfigurationReaderTest.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "CLOSED",
+            "mergedAt": null,
+            "title": "TPC_MC: Add common mode per pad saturation",
+            "number": 16102,
+            "author": {
+              "login": "tubagundem"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "Detectors/TPC/base/include/TPCBase/ParameterElectronics.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/simulation/include/TPCSimulation/DigitContainer.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/simulation/include/TPCSimulation/DigitGlobalPad.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/simulation/include/TPCSimulation/DigitTime.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/simulation/src/DigitContainer.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-17T07:14:08Z",
+            "title": "GPU Restructuring: Move directories around",
+            "number": 16364,
+            "author": {
+              "login": "davidrohr"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "GPU/TPCCompression/TPCClusterDecompressor.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCCompression/TPCClusterDecompressor.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMBorderTrack.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMMergedTrack.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMMerger.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMMerger.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMMergerDump.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMMergerGPU.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMMergerGPU.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMMergerRebuildInternal.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMMergerTypes.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMO2Output.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMO2Output.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMPhysicalTrackModel.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMPhysicalTrackModel.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMPolynomialFieldManager.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMPolynomialFieldManager.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMPropagator.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMPropagator.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMPropagator.inc"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMSectorTrack.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMSectorTrack.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMTrackParam.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGMTrackParam.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGlobalDebugSortKernels.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/GPUTPCGlobalDebugSortKernels.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCMerger/macros/checkPropagation.C"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCRefit/GPUTrackParamConvert.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCRefit/GPUTrackingRefit.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCRefit/GPUTrackingRefit.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCRefit/GPUTrackingRefitKernel.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCRefit/GPUTrackingRefitKernel.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCBaseTrackParam.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCClusterData.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCCreateOccupancyMap.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCCreateOccupancyMap.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCCreateTrackingData.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCCreateTrackingData.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCDef.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCExtrapolationCandidate.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCExtrapolationTracking.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCExtrapolationTracking.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCGrid.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCGrid.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCHit.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCHitId.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCMCInfo.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCNeighboursCleaner.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCNeighboursCleaner.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCNeighboursFinder.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCNeighboursFinder.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCRow.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCSectorDebugSortKernels.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCSectorDebugSortKernels.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCStartHitsFinder.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCStartHitsFinder.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCStartHitsSorter.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCStartHitsSorter.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTrack.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTrack.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTrackLinearisation.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTrackParam.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTrackParam.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTracker.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTracker.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTrackerDump.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTrackingData.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTrackingData.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTracklet.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTrackletConstructor.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTrackletConstructor.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTrackletSelector.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCSectorTracker/GPUTPCTrackletSelector.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TRDTracking/GPUTRDGeometry.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TRDTracking/GPUTRDInterfaces.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TRDTracking/GPUTRDSpacePoint.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TRDTracking/GPUTRDTracker.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TRDTracking/GPUTRDTracker.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TRDTracking/GPUTRDTrackerDebug.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TRDTracking/GPUTRDTrackerKernels.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TRDTracking/GPUTRDTrackerKernels.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TRDTracking/GPUTRDTrackletLabels.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TRDTracking/GPUTRDTrackletWord.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TRDTracking/GPUTRDTrackletWord.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TRDTracking/macros/checkDbgOutput.C"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TRDTracking/macros/run_trd_tracker.C"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/documentation/GPUSettings.md"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/documentation/NNClusterizer.md"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/documentation/benchmarkScripts.md"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/documentation/build-standalone.md"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/documentation/deterministic-mode.md"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/documentation/run-time-compilation.md"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/documentation/tpc-tracking-qa.md"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/test/sofie-inference/run-ci-sofie-inference-test.sh"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/test/sofie-inference/run-sofie-all-backends.sh"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/test/sofie-inference/run-sofie-cuda.sh"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/test/sofie-inference/run-sofie-hip.sh"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/test/sofie-inference/sofie_gpu_inference.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "cmake/O2RootMacroExclusionList.cmake"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "doc/CMakeMigration.md"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
             "title": "Auto-generated changelog",
             "number": 16372,
             "author": {
@@ -5716,6 +5821,31 @@
                 {
                   "node": {
                     "path": "doc/data/2026-12-o2_releases.json"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "Fix lost TPC hits and simplify the hit grouping",
+            "number": 16251,
+            "author": {
+              "login": "sawenzel"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "Detectors/TPC/simulation/include/TPCSimulation/Detector.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/simulation/src/Detector.cxx"
                   }
                 }
               ]
