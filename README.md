@@ -12,6 +12,7 @@
 - [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
 - [\#16331](https://github.com/AliceO2Group/AliceO2/pull/16331) 2026-12-11: MemoryResources: drop the unused Boost.Container pmr includes by [@ktf](https://github.com/ktf)
 - [\#16349](https://github.com/AliceO2Group/AliceO2/pull/16349) 2026-12-14: ITSMFT: TimeDeadMap can return the dead chips at a given orbit by [@fchinu](https://github.com/fchinu)
+- [\#16350](https://github.com/AliceO2Group/AliceO2/pull/16350) 2026-12-17: Headers: bound the header stack walk by the buffer by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Detectors
 - [\#16178](https://github.com/AliceO2Group/AliceO2/pull/16178) 2026-12-09: ITS: GPU: minor change in vertex candidate finding and fixes to deterministic output by [@cima22](https://github.com/cima22)
 - [\#16242](https://github.com/AliceO2Group/AliceO2/pull/16242) 2026-12-11: TPC_MC: dEdx transfer function correction in the simulation by [@tubagundem](https://github.com/tubagundem)
@@ -37,7 +38,6 @@
 - [\#16369](https://github.com/AliceO2Group/AliceO2/pull/16369) 2026-12-16: ALICE3: take IOTOF chip ranges from geometry in check macros by [@iulianflorinandreicovici-144](https://github.com/iulianflorinandreicovici-144)
 - [\#16371](https://github.com/AliceO2Group/AliceO2/pull/16371) 2026-12-16: Update history of MFT alignment (B0 2026 tune) by [@shahor02](https://github.com/shahor02)
 ## Recent developments in O2 - Framework
-- [\#16045](https://github.com/AliceO2Group/AliceO2/pull/16045) 2026-12-07: Framework: key HIST() names by a fixed-string template argument by [@ktf](https://github.com/ktf)
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16274](https://github.com/AliceO2Group/AliceO2/pull/16274) 2026-12-09: DPL: do not report the timeslices of an ended source lane as dropped by [@ktf](https://github.com/ktf)
 - [\#16282](https://github.com/AliceO2Group/AliceO2/pull/16282) 2026-12-09: DPL: keep the run loop going until in-flight streams finish by [@ktf](https://github.com/ktf)
@@ -56,9 +56,11 @@
 - [\#16335](https://github.com/AliceO2Group/AliceO2/pull/16335) 2026-12-12: DPL: consume timeslice offers at reader start by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16338](https://github.com/AliceO2Group/AliceO2/pull/16338) 2026-12-12: DPL: forget the user of an expired offer by [@ktf](https://github.com/ktf)
 - [\#16339](https://github.com/AliceO2Group/AliceO2/pull/16339) 2026-12-12: DPL: only negate a subspec when the '!' belongs to it by [@ktf](https://github.com/ktf)
+- [\#16340](https://github.com/AliceO2Group/AliceO2/pull/16340) 2026-12-17: DPL: walk the parts of a message span once by [@ktf](https://github.com/ktf)
 - [\#16342](https://github.com/AliceO2Group/AliceO2/pull/16342) 2026-12-12: DPL: route every slot completion through one call by [@ktf](https://github.com/ktf)
 - [\#16343](https://github.com/AliceO2Group/AliceO2/pull/16343) 2026-12-13: DPL: AND the origins of a matcher, wildcards included by [@ktf](https://github.com/ktf)
 - [\#16346](https://github.com/AliceO2Group/AliceO2/pull/16346) 2026-12-13: DPL: hand out one repetition of an enumeration at a time by [@ktf](https://github.com/ktf)
+- [\#16350](https://github.com/AliceO2Group/AliceO2/pull/16350) 2026-12-17: Headers: bound the header stack walk by the buffer by [@ktf](https://github.com/ktf)
 - [\#16351](https://github.com/AliceO2Group/AliceO2/pull/16351) 2026-12-14: DPL: sort topology edges deterministically by [@ktf](https://github.com/ktf)
 - [\#16352](https://github.com/AliceO2Group/AliceO2/pull/16352) 2026-12-13: DPL: throw on a missing header in the right child of a matcher by [@ktf](https://github.com/ktf)
 - [\#16353](https://github.com/AliceO2Group/AliceO2/pull/16353) 2026-12-14: DPL: route incoming messages with a lookup instead of a scan by [@ktf](https://github.com/ktf)
@@ -69,8 +71,6 @@
 - [\#16365](https://github.com/AliceO2Group/AliceO2/pull/16365) 2026-12-16: DPL: send what is dispatched early through the outbound queue by [@ktf](https://github.com/ktf)
 - [\#16370](https://github.com/AliceO2Group/AliceO2/pull/16370) 2026-12-16: DPL: reject inputs shadowed by an earlier input of the same device by [@ktf](https://github.com/ktf)
 - [\#16374](https://github.com/AliceO2Group/AliceO2/pull/16374) 2026-12-17: AODNative: do not keep directory records of a failed read by [@autumn-mck](https://github.com/autumn-mck)
-## Recent developments in O2 - Generators
-- [\#16303](https://github.com/AliceO2Group/AliceO2/pull/16303) 2026-12-07: Improve CPU accounting of external generators by [@sawenzel](https://github.com/sawenzel)
 ## Recent developments in O2 - Steer
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
 - [\#16345](https://github.com/AliceO2Group/AliceO2/pull/16345) 2026-12-15: Align: add the MFT to the alignment by [@shahor02](https://github.com/shahor02)
