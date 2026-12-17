@@ -3789,71 +3789,6 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[Infrastructure,Common,DPG,Tutorial,PWGCF,PWGLF] Complete the default TrackTuner parameter strings",
-            "number": 18933,
-            "author": {
-              "login": "ktf"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Common/TableProducer/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Common/TableProducer/Converters/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Common/TableProducer/PID/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Common/Tools/TrackPropagationModule.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/V0Cascades/perfK0sResolution.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "DPG/Tasks/AOTTrack/V0Cascades/qaLamMomResolution.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/Tasks/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Nuspex/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Tutorials/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "cmake/O2PhysicsAddWorkflow.cmake"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "MERGED",
             "mergedAt": "2026-12-16T04:44:10Z",
             "title": "[PWGHF] Remove unnecessary MC centrality dependencies and optimize UPC histogram initialization in D0 task",
@@ -4833,6 +4768,56 @@
         },
         {
           "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-16T21:15:21Z",
+            "title": "[PWGHF] Add more column related to vertex and ITS info into cd task",
+            "number": 19332,
+            "author": {
+              "login": "zhangbiao-phy"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGHF/D2H/Tasks/taskCd.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGLF] Add variables to suppress omega + omega background",
+            "number": 19329,
+            "author": {
+              "login": "fmazzasc"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/DataModel/LFDoubleOmegaTables.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/TableProducer/Nuspex/doubleOmegaTreeCreator.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/Utils/doubleOmegaBuilderHelper.h"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
             "state": "OPEN",
             "mergedAt": null,
             "title": "[PWGDQ] update x3872 analysis",
@@ -4890,6 +4875,71 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
+            "title": "[Infrastructure,Common,DPG,Tutorial,PWGCF,PWGLF] Complete the default TrackTuner parameter strings",
+            "number": 18933,
+            "author": {
+              "login": "ktf"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "Common/TableProducer/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Common/TableProducer/Converters/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Common/TableProducer/PID/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Common/Tools/TrackPropagationModule.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/V0Cascades/perfK0sResolution.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DPG/Tasks/AOTTrack/V0Cascades/qaLamMomResolution.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGCF/Tasks/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Nuspex/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Tutorials/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "cmake/O2PhysicsAddWorkflow.cmake"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
             "title": "[DPG] Resolve issue with the order in THnSparse in TagAndProbe",
             "number": 19323,
             "author": {
@@ -4908,73 +4958,43 @@
         },
         {
           "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-16T21:15:21Z",
-            "title": "[PWGHF] Add more column related to vertex and ITS info into cd task",
-            "number": 19332,
-            "author": {
-              "login": "zhangbiao-phy"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGHF/D2H/Tasks/taskCd.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGLF] Add variables to suppress omega + omega background",
-            "number": 19329,
+            "title": "[PWGDQ] Chic dilepton photon",
+            "number": 19187,
             "author": {
-              "login": "fmazzasc"
+              "login": "amaringarcia"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGLF/DataModel/LFDoubleOmegaTables.h"
+                    "path": "PWGDQ/DataModel/ReducedInfoTables.h"
                   }
                 },
                 {
                   "node": {
-                    "path": "PWGLF/TableProducer/Nuspex/doubleOmegaTreeCreator.cxx"
+                    "path": "PWGDQ/TableProducer/CMakeLists.txt"
                   }
                 },
                 {
                   "node": {
-                    "path": "PWGLF/Utils/doubleOmegaBuilderHelper.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGCF] Add flow CME task",
-            "number": 19298,
-            "author": {
-              "login": "alicamarie"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/Flow/Tasks/CMakeLists.txt"
+                    "path": "PWGDQ/TableProducer/dqPhotonSkimmer.cxx"
                   }
                 },
                 {
                   "node": {
-                    "path": "PWGCF/Flow/Tasks/flowCme.cxx"
+                    "path": "PWGDQ/TableProducer/tableMakerMC_withAssoc.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/tableReader_withAssoc_DileptonPhotonPairing_workflowSpec.cxx"
                   }
                 }
               ]
@@ -5045,41 +5065,21 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGDQ] Chic dilepton photon",
-            "number": 19187,
+            "title": "[PWGCF] Add flow CME task",
+            "number": 19298,
             "author": {
-              "login": "amaringarcia"
+              "login": "alicamarie"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGDQ/DataModel/ReducedInfoTables.h"
+                    "path": "PWGCF/Flow/Tasks/CMakeLists.txt"
                   }
                 },
                 {
                   "node": {
-                    "path": "PWGDQ/TableProducer/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/TableProducer/dqPhotonSkimmer.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/TableProducer/tableMakerMC_withAssoc.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/tableReader_withAssoc_DileptonPhotonPairing_workflowSpec.cxx"
+                    "path": "PWGCF/Flow/Tasks/flowCme.cxx"
                   }
                 }
               ]
