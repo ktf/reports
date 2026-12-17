@@ -68,6 +68,7 @@
 - [\#16363](https://github.com/AliceO2Group/AliceO2/pull/16363) 2026-12-15: DPL: add an ordered hand-off for outbound work by [@ktf](https://github.com/ktf)
 - [\#16365](https://github.com/AliceO2Group/AliceO2/pull/16365) 2026-12-16: DPL: send what is dispatched early through the outbound queue by [@ktf](https://github.com/ktf)
 - [\#16370](https://github.com/AliceO2Group/AliceO2/pull/16370) 2026-12-16: DPL: reject inputs shadowed by an earlier input of the same device by [@ktf](https://github.com/ktf)
+- [\#16374](https://github.com/AliceO2Group/AliceO2/pull/16374) 2026-12-17: AODNative: do not keep directory records of a failed read by [@autumn-mck](https://github.com/autumn-mck)
 ## Recent developments in O2 - Generators
 - [\#16303](https://github.com/AliceO2Group/AliceO2/pull/16303) 2026-12-07: Improve CPU accounting of external generators by [@sawenzel](https://github.com/sawenzel)
 ## Recent developments in O2 - Steer
