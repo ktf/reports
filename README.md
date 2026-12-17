@@ -18,7 +18,6 @@
 - [\#16291](https://github.com/AliceO2Group/AliceO2/pull/16291) 2026-12-10: CTF Entropy Encoders: Move pipelines out of headers and place them in a separate cxx file, to compile only once, and in parallel by [@davidrohr](https://github.com/davidrohr)
 - [\#16297](https://github.com/AliceO2Group/AliceO2/pull/16297) 2026-12-09: TOF: let the clusterizer process several TFs at once by [@ktf](https://github.com/ktf)
 - [\#16300](https://github.com/AliceO2Group/AliceO2/pull/16300) 2026-12-09: Align: GBL scattering with the log term of the whole trajectory; q/p as the GBL curvature parameter by [@matthias-kleiner](https://github.com/matthias-kleiner)
-- [\#16301](https://github.com/AliceO2Group/AliceO2/pull/16301) 2026-12-07: GPU / TPC Workflow: Add option --tpc-compressed-clusters-subspec to route CompressedClustersFlat via different subspec for encoding by [@davidrohr](https://github.com/davidrohr)
 - [\#16302](https://github.com/AliceO2Group/AliceO2/pull/16302) 2026-12-15: [ALICE3] ACTS: Remove root dictionary target from CMakeLists.txt by [@njacazio](https://github.com/njacazio)
 - [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
 - [\#16313](https://github.com/AliceO2Group/AliceO2/pull/16313) 2026-12-11: TPC: sector edge fluctuation correction with two maps per sector by [@matthias-kleiner](https://github.com/matthias-kleiner)

@@ -5,96 +5,6 @@
         {
           "node": {
             "state": "MERGED",
-            "mergedAt": "2026-12-07T19:38:23Z",
-            "title": "GPU / TPC Workflow: Add option --tpc-compressed-clusters-subspec to route CompressedClustersFlat via different subspec for encoding",
-            "number": 16301,
-            "author": {
-              "login": "davidrohr"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Detectors/TPC/workflow/include/TPCWorkflow/EntropyEncoderSpec.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/TPC/workflow/include/TPCWorkflow/RecoWorkflow.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/TPC/workflow/src/EntropyEncoderSpec.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/TPC/workflow/src/RecoWorkflow.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/TPC/workflow/src/entropy-encoder-workflow.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/TPC/workflow/src/tpc-reco-workflow.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/DataCompression/TPCClusterDecompressionFilter.inc"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/Global/GPUChainTracking.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/Standalone/scripts/benchmarkAnalyze.py"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/Standalone/scripts/benchmarkCommits.py"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/Workflow/src/GPUWorkflowRun.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/Workflow/src/GPUWorkflowSpec.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/Workflow/src/gpu-reco-workflow.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/documentation/benchmarkScripts.md"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
             "mergedAt": "2026-12-07T19:45:48Z",
             "title": "TPC: PadBitMap should be sized in bits not bytes",
             "number": 16263,
@@ -4551,521 +4461,6 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "GTRK: generalised pixel tracking",
-            "number": 16336,
-            "author": {
-              "login": "f3sch"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow-trk/src/PrimaryVertexerTRKFT3.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow-trk/src/PrimaryVertexerTRKFT3TOF.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow-trk/src/SecondaryVertexerTRKFT3.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow-trk/src/SecondaryVertexerTRKFT3TOF.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow-trk/src/TRK.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow-trk/src/TRKTOF.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow-trk/src/TrackerTRKFT3.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow-trk/src/TrackerTRKFT3TOF.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow-trk/src/TrkClusterConverter.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow-trk/src/gtrk-trk-reco-workflow.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow-trk/test/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow-trk/test/testTrkChainPulls.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow-trk/test/testTrkTof.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Alice/Clusters.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Alice/Placement.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Clustering/Cluster.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/BeamLine.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/ClusterConverterSpec.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/ClusterShapeBand.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/Conditions.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/DataSpecs.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/FrameSelection.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/GPURecoTracking.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/GeometryProvider.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/GridConfig.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/MaterialLUT.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/MeasurementProducer.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/MeasurementProducerSpec.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/O2Parameters.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/PVertexParam.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/PrimaryVertexerDevice.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/PrimaryVertexerSpec.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/RecoParam.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/RecoWorkflow.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/SVertexParam.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/SecondaryVertexerDevice.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/SecondaryVertexerSpec.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/TrackModel.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/TrackerDevice.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/TrackerSpec.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/TrackingInterface.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/src/GTrkWorkflowLinkDef.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/src/PVertexParam.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/src/Placement.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/src/RecoParam.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/src/SVertexParam.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/test/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/test/testClusterShapeBand.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/test/testGridConfig.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/test/testO2Parameters.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/GenericTracking/workflow/test/testTrackerMemoryPool.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineVertexerHelpers.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/common/simulation/include/ITSMFTSimulation/AlpideSimResponse.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/common/tracking/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/BoundedAllocator.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/include/TRKBase/AlmiraSignal.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/macros/CheckTopologyDictionary.C"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/include/TRKReconstruction/BuildTopologyDictionary.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/include/TRKReconstruction/Clusterer.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/include/TRKReconstruction/TopologyDictionary.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/BuildTopologyDictionary.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/Clusterer.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/DigiParams.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/ClustererSpec.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/Upgrades/ITS3/workflow/src/DigitWriterSpec.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/Common/GPUCommonDefAPI.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/Base/GPUReconstruction.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/Base/GPUReconstruction.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/Base/GPUReconstructionDeviceBase.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/Base/cuda/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.cu"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/Base/cuda/GPUReconstructionCUDA.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/Base/hip/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/DataTypes/GPUDataTypesConfig.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/Interface/GPUO2Interface.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/GPUTracking/Interface/GPUO2Interface.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/Workflow/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/Workflow/src/GPUWorkflowGenericTracking.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/Workflow/src/GPUWorkflowRun.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/Workflow/src/GPUWorkflowSpec.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "GPU/Workflow/src/gpu-reco-workflow.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
             "title": "AFIT-11 - Implementation of common code for FEE configuration parsing and refactor of DCS task",
             "number": 16140,
             "author": {
@@ -5801,36 +5196,6 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "Auto-generated changelog",
-            "number": 16372,
-            "author": {
-              "login": "github-actions"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "CHANGELOG.md"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "doc/data/2026-12-o2_prs.json"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "doc/data/2026-12-o2_releases.json"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
             "title": "Fix lost TPC hits and simplify the hit grouping",
             "number": 16251,
             "author": {
@@ -5846,6 +5211,1066 @@
                 {
                   "node": {
                     "path": "Detectors/TPC/simulation/src/Detector.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "GTRK: generalised pixel tracking",
+            "number": 16336,
+            "author": {
+              "login": "f3sch"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow-trk/src/PrimaryVertexerTRKFT3.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow-trk/src/PrimaryVertexerTRKFT3TOF.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow-trk/src/SecondaryVertexerTRKFT3.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow-trk/src/SecondaryVertexerTRKFT3TOF.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow-trk/src/TRK.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow-trk/src/TRKTOF.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow-trk/src/TrackerTRKFT3.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow-trk/src/TrackerTRKFT3TOF.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow-trk/src/TrkClusterConverter.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow-trk/src/gtrk-trk-reco-workflow.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow-trk/test/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow-trk/test/testTrkChainPulls.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow-trk/test/testTrkTof.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Alice/Clusters.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Alice/Placement.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Clustering/Cluster.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/BeamLine.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/ClusterConverterSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/ClusterShapeBand.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/Conditions.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/DataSpecs.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/FrameSelection.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/GPURecoTracking.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/GeometryProvider.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/GridConfig.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/MaterialLUT.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/MeasurementProducer.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/MeasurementProducerSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/O2Parameters.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/PVertexParam.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/PrimaryVertexerDevice.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/PrimaryVertexerSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/RecoParam.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/RecoWorkflow.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/SVertexParam.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/SecondaryVertexerDevice.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/SecondaryVertexerSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/TrackModel.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/TrackerDevice.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/TrackerSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/include/GenericTracking/Workflow/TrackingInterface.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/src/GTrkWorkflowLinkDef.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/src/PVertexParam.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/src/Placement.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/src/RecoParam.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/src/SVertexParam.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/test/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/test/testClusterShapeBand.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/test/testGridConfig.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/test/testO2Parameters.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GenericTracking/workflow/test/testTrackerMemoryPool.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TimeFrameGPU.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/GPU/ITStrackingGPU/TrackingKernels.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/GPU/cuda/TimeFrameGPU.cu"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/LineVertexerHelpers.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/TimeFrame.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/Tracker.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackerTraits.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingInterface.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/Vertexer.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/VertexerTraits.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/src/TimeFrame.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/src/Tracker.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/src/TrackerTraits.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/src/Vertexer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/src/VertexerTraits.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/common/simulation/include/ITSMFTSimulation/AlpideSimResponse.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/common/tracking/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/common/tracking/include/ITSMFTTracking/BoundedAllocator.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/TRK/base/include/TRKBase/AlmiraSignal.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/macros/CheckTopologyDictionary.C"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/include/TRKReconstruction/BuildTopologyDictionary.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/include/TRKReconstruction/Clusterer.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/include/TRKReconstruction/TopologyDictionary.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/BuildTopologyDictionary.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/reconstruction/src/Clusterer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/simulation/include/TRKFT3Simulation/DigiParams.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Upgrades/ALICE3/TRKFT3/common/workflow/src/ClustererSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Upgrades/ITS3/workflow/src/DigitWriterSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/Common/GPUCommonDefAPI.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUDataTypes/GPUDataTypesConfig.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUInterface/GPUO2Interface.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUInterface/GPUO2Interface.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUReconstruction/GPUReconstruction.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUReconstruction/GPUReconstruction.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUReconstruction/GPUReconstructionDeviceBase.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUReconstruction/cuda/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUReconstruction/cuda/GPUReconstructionCUDA.cu"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUReconstruction/cuda/GPUReconstructionCUDA.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUReconstruction/hip/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/Workflow/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/Workflow/src/GPUWorkflowGenericTracking.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/Workflow/src/GPUWorkflowRun.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/Workflow/src/GPUWorkflowSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/Workflow/src/gpu-reco-workflow.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Steer/DigitizerWorkflow/src/IOTOFDigitizerSpec.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[WIP] add TOF cluster mult in AO2D",
+            "number": 16373,
+            "author": {
+              "login": "noferini"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "Detectors/AOD/src/AODProducerWorkflowSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TOF/workflow/include/TOFWorkflowUtils/DataModel.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TOF/workflow/src/TOFClusterizerSpec.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "CLOSED",
+            "mergedAt": null,
+            "title": "Auto-generated changelog",
+            "number": 16372,
+            "author": {
+              "login": "github-actions"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "DataFormats/Calibration/src/DataFormatsCalibrationLinkDef.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DataFormats/Calibration/src/MeanVertexBiasParam.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DataFormats/Calibration/src/MeanVertexObject.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DataFormats/Detectors/GlobalTracking/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DataFormats/Detectors/GlobalTracking/include/DataFormatsGlobalTracking/TrackCosmicsExtended.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DataFormats/Detectors/GlobalTracking/src/DataFormatsGlobalTrackingLinkDef.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DataFormats/Detectors/GlobalTracking/src/RecoContainer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "DataFormats/Reconstruction/include/ReconstructionDataFormats/TrackCosmics.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/AOD/include/AODProducerWorkflow/AODProducerWorkflowSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/AOD/src/AODProducerWorkflowSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Align/Workflow/src/BarrelAlignmentSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Calibration/include/DetectorsCalibration/IntegratedClusterCalibrator.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTracking/include/GlobalTracking/MatchCosmics.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTracking/include/GlobalTracking/MatchCosmicsParams.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTracking/src/MatchCosmics.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTracking/src/MatchCosmicsParams.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/include/GlobalTrackingWorkflow/CosmicsClusterCollectorSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/include/GlobalTrackingWorkflow/CosmicsMatchingSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/include/GlobalTrackingWorkflow/StrangenessTrackingSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/include/GlobalTrackingWorkflow/TrackCosmicsWriterSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/src/CosmicsClusterCollectorSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/src/CosmicsMatchingSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/src/PrimaryVertexingSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/src/SecondaryVertexingSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/src/StrangenessTrackingSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/src/TOFMatcherSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/src/TPCITSMatchingSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/src/TrackCosmicsWriterSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/src/cosmics-match-workflow.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/TPCInterpolationSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/GlobalTrackingWorkflow/tpcinterpolationworkflow/src/TPCResidualWriterSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/ROFLookupTables.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/include/ITStracking/TrackingConfigParam.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/src/Configuration.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/tracking/src/TrackingInterface.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/workflow/include/ITSWorkflow/TrackerSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/ITS/workflow/src/TrackerSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/MFT/workflow/include/MFTWorkflow/TrackerSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/ITSMFT/MFT/workflow/src/TrackerSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/MUON/MCH/Tracking/src/TrackFinderSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/MUON/MID/Workflow/src/TrackerSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/baserecsim/include/TPCBaseRecSim/CDBTypes.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/SpacePoints/include/SpacePoints/SpacePointsCalibConfParam.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackInterpolation.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/SpacePoints/include/SpacePoints/TrackResiduals.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/SpacePoints/src/SpacePointCalibLinkDef.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/SpacePoints/src/TrackInterpolation.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/SpacePoints/src/TrackResiduals.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/include/TPCCalibration/CorrectionMapsLoader.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/include/TPCCalibration/SectorEdgeFluctuations.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/include/TPCCalibration/TPCFastSpaceChargeCorrectionHelper.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/src/CorrectionMapsLoader.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/src/CorrectionMapsOptions.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/src/SectorEdgeFluctuations.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/src/TPCCalibrationLinkDef.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/calibration/src/TPCFastSpaceChargeCorrectionHelper.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/workflow/src/TPCScalerSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/workflow/src/TPCTimeSeriesSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TPC/workflow/src/tpc-time-series.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/base/src/TrackletTransformer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/calibration/src/TrackBasedCalib.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/qc/include/TRDQC/Tracking.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/qc/src/Tracking.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/simulation/include/TRDSimulation/Digitizer.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/simulation/include/TRDSimulation/SimParam.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/simulation/include/TRDSimulation/TRDSimParams.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/simulation/src/Digitizer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/simulation/src/SimParam.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingQCSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/workflow/include/TRDWorkflow/TRDGlobalTrackingSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/workflow/src/TRDDigitizerSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/workflow/src/TRDGlobalTrackingSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/TRD/workflow/src/TRDTrackletTransformerSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Vertexing/include/DetectorsVertexing/PVertexer.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Detectors/Vertexing/src/PVertexer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUTracking/DataTypes/GPUTRDRecoParam.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUTracking/DataTypes/GPUTRDRecoParam.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUTracking/Definitions/GPUSettingsList.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUTracking/Global/GPUChainTrackingClusterizer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUTracking/Interface/GPUO2InterfaceRefit.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUTracking/Interface/GPUO2InterfaceRefit.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUTracking/Refit/GPUTrackingRefit.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUTracking/Refit/GPUTrackingRefit.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUTracking/TPCClusterFinder/GPUTPCCFCheckPadBaseline.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUTracking/TRDTracking/GPUTRDTracker.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUTracking/TRDTracking/GPUTRDTracker.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/GPUTracking/TRDTracking/GPUTRDTrackletWord.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCFastTransformation/CorrectionMapsHelper.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCFastTransformation/CorrectionMapsHelper.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/TPCFastTransformation/CorrectionMapsTypes.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/Workflow/include/GPUWorkflow/GPUWorkflowSpec.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/Workflow/src/GPUWorkflowITS.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "GPU/Workflow/src/GPUWorkflowSpec.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "doc/data/2026-12-o2_prs.json"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "doc/data/2026-12-o2_releases.json"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "prodtests/full-system-test/calib-workflow.sh"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "prodtests/full-system-test/dpl-workflow.sh"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "prodtests/sim_challenge.sh"
                   }
                 }
               ]
