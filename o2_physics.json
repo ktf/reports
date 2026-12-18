@@ -2266,26 +2266,6 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[Common] fix custom centrality calibration for mc case in centralityQa",
-            "number": 19320,
-            "author": {
-              "login": "jesgum"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Common/Tasks/centralityQa.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
             "title": "[PWGDQ] Add eventStandardSel8multAnalysis2 cut",
             "number": 19312,
             "author": {
@@ -2798,26 +2778,6 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[Common] Update LPMProductionTag to generator map in metadata helper",
-            "number": 19334,
-            "author": {
-              "login": "jesgum"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Common/Core/MetadataHelper.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "MERGED",
             "mergedAt": "2026-12-17T08:43:13Z",
             "title": "[PWGLF] Add variables to suppress omega + omega background",
@@ -2840,26 +2800,6 @@
                 {
                   "node": {
                     "path": "PWGLF/Utils/doubleOmegaBuilderHelper.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[Common] remove fixed size arrays in multCalibrator for finer binning",
-            "number": 19333,
-            "author": {
-              "login": "jesgum"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Common/Tools/Multiplicity/multCalibrator.cxx"
                   }
                 }
               ]
@@ -3983,28 +3923,78 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGDQ] Fix invalid dereferencing of MC collisions table",
-            "number": 19349,
+            "state": "MERGED",
+            "mergedAt": "2026-12-18T00:17:53Z",
+            "title": "[Common] remove fixed size arrays in multCalibrator for finer binning",
+            "number": 19333,
             "author": {
-              "login": "axti98"
+              "login": "jesgum"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGDQ/Core/VarManager.h"
+                    "path": "Common/Tools/Multiplicity/multCalibrator.cxx"
                   }
-                },
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-18T00:18:28Z",
+            "title": "[Common] fix custom centrality calibration for mc case in centralityQa",
+            "number": 19320,
+            "author": {
+              "login": "jesgum"
+            },
+            "files": {
+              "edges": [
                 {
                   "node": {
-                    "path": "PWGDQ/Tasks/dqEfficiency_withAssoc.cxx"
+                    "path": "Common/Tasks/centralityQa.cxx"
                   }
-                },
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-18T00:18:58Z",
+            "title": "[Common] Update LPMProductionTag to generator map in metadata helper",
+            "number": 19334,
+            "author": {
+              "login": "jesgum"
+            },
+            "files": {
+              "edges": [
                 {
                   "node": {
-                    "path": "PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx"
+                    "path": "Common/Core/MetadataHelper.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGDQ] fix JSON configuration for DiLeptonTrackTrack task",
+            "number": 19182,
+            "author": {
+              "login": "aakermoen-lab"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/tableReader_withAssoc.h"
                   }
                 }
               ]
@@ -4070,26 +4060,6 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGDQ] fix JSON configuration for DiLeptonTrackTrack task",
-            "number": 19182,
-            "author": {
-              "login": "aakermoen-lab"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/tableReader_withAssoc.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
             "title": "[PWGDQ] Added support for MFT-MUON ML matching using two matching planes",
             "number": 19063,
             "author": {
@@ -4105,6 +4075,36 @@
                 {
                   "node": {
                     "path": "PWGDQ/Tasks/qaMatching.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGDQ] Fix invalid dereferencing of MC collisions table",
+            "number": 19349,
+            "author": {
+              "login": "axti98"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/VarManager.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/dqEfficiency_withAssoc.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx"
                   }
                 }
               ]
