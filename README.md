@@ -2,7 +2,6 @@
 ## Recent O2 releases
 ## Recent developments in O2 - Common
 - [\#16274](https://github.com/AliceO2Group/AliceO2/pull/16274) 2026-12-09: DPL: do not report the timeslices of an ended source lane as dropped by [@ktf](https://github.com/ktf)
-- [\#16290](https://github.com/AliceO2Group/AliceO2/pull/16290) 2026-12-08: ConfigurableParam: containers through ROOT's collection proxy by [@f3sch](https://github.com/f3sch)
 - [\#16291](https://github.com/AliceO2Group/AliceO2/pull/16291) 2026-12-10: CTF Entropy Encoders: Move pipelines out of headers and place them in a separate cxx file, to compile only once, and in parallel by [@davidrohr](https://github.com/davidrohr)
 - [\#16362](https://github.com/AliceO2Group/AliceO2/pull/16362) 2026-12-16: DCAFitter: collinear modes for massless parent decays (penalty and constrained fit) by [@shahor02](https://github.com/shahor02)
 - [\#16365](https://github.com/AliceO2Group/AliceO2/pull/16365) 2026-12-16: DPL: send what is dispatched early through the outbound queue by [@ktf](https://github.com/ktf)
