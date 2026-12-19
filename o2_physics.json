@@ -3278,51 +3278,6 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGLF] Add EPOS MC process function and header for spectraTOFLight",
-            "number": 19287,
-            "author": {
-              "login": "fpvolpe"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Nuspex/spectraTOFLight.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGDQ] Added support for MFT-MUON ML matching using two matching planes",
-            "number": 19063,
-            "author": {
-              "login": "CJ-de-V"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGDQ/Core/MuonMatchingMlResponse.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/qaMatching.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "MERGED",
             "mergedAt": "2026-12-19T10:34:52Z",
             "title": "[PWGCF] Adding subsample histograms for reconstructed level",
@@ -3335,6 +3290,116 @@
                 {
                   "node": {
                     "path": "PWGCF/EbyEFluctuations/Tasks/netchargeFluctuations.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-19T12:09:06Z",
+            "title": "[PWGCF] update mult corr for FT0C and NGlobal",
+            "number": 19362,
+            "author": {
+              "login": "Luzhiyongg"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGCF/Flow/Tasks/flowTask.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-19T12:09:17Z",
+            "title": "[PWGCF/TwoParticleCorrelations/Tasks] pidDihadron: Addition of RCT flags, bad runs removal and removal of processMCPID. In MC processes added charged particle selection based on primary/secondary charged hadrons(+leptons)",
+            "number": 19350,
+            "author": {
+              "login": "Preet-Bhanjan"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGCF/TwoParticleCorrelations/Tasks/pidDiHadron.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-19T12:38:42Z",
+            "title": "[PWGLF] Add baryonic resonance table for spin alignment and flow studies",
+            "number": 19366,
+            "author": {
+              "login": "dmallick2"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/DataModel/LFSpinAlignFlowBaryonTables.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/TableProducer/Resonances/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/TableProducer/Resonances/spinAlignFlowBaryonTable.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-19T15:22:54Z",
+            "title": "[PWGEM/Dilepton] update eventSelection for ZDC",
+            "number": 19368,
+            "author": {
+              "login": "dsekihat"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGEM/Dilepton/TableProducer/eventSelection.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGLF] Extending f0phiproxy with three pion correlations and MC studies",
+            "number": 19367,
+            "author": {
+              "login": "sustripathy"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Resonances/f0phiproxy.cxx"
                   }
                 }
               ]
@@ -3423,116 +3488,6 @@
         },
         {
           "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-19T12:09:06Z",
-            "title": "[PWGCF] update mult corr for FT0C and NGlobal",
-            "number": 19362,
-            "author": {
-              "login": "Luzhiyongg"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/Flow/Tasks/flowTask.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-19T12:09:17Z",
-            "title": "[PWGCF/TwoParticleCorrelations/Tasks] pidDihadron: Addition of RCT flags, bad runs removal and removal of processMCPID. In MC processes added charged particle selection based on primary/secondary charged hadrons(+leptons)",
-            "number": 19350,
-            "author": {
-              "login": "Preet-Bhanjan"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/TwoParticleCorrelations/Tasks/pidDiHadron.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGLF] Extending f0phiproxy with three pion correlations and MC studies",
-            "number": 19367,
-            "author": {
-              "login": "sustripathy"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Resonances/f0phiproxy.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGEM/Dilepton] update eventSelection for ZDC",
-            "number": 19368,
-            "author": {
-              "login": "dsekihat"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGEM/Dilepton/TableProducer/eventSelection.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-19T12:38:42Z",
-            "title": "[PWGLF] Add baryonic resonance table for spin alignment and flow studies",
-            "number": 19366,
-            "author": {
-              "login": "dmallick2"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/DataModel/LFSpinAlignFlowBaryonTables.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/TableProducer/Resonances/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/TableProducer/Resonances/spinAlignFlowBaryonTable.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "OPEN",
             "mergedAt": null,
             "title": "[PWGCF/JCorran] Add 2-subevent SPC with eta-gap Q-vectors",
@@ -3555,6 +3510,51 @@
                 {
                   "node": {
                     "path": "PWGCF/JCorran/Tasks/flowJSPCAnalysis.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGLF] Add EPOS MC process function and header for spectraTOFLight",
+            "number": 19287,
+            "author": {
+              "login": "fpvolpe"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Nuspex/spectraTOFLight.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGDQ] Added support for MFT-MUON ML matching using two matching planes",
+            "number": 19063,
+            "author": {
+              "login": "CJ-de-V"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/MuonMatchingMlResponse.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/qaMatching.cxx"
                   }
                 }
               ]
