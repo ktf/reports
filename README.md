@@ -36,6 +36,7 @@
 - [\#16362](https://github.com/AliceO2Group/AliceO2/pull/16362) 2026-12-16: DCAFitter: collinear modes for massless parent decays (penalty and constrained fit) by [@shahor02](https://github.com/shahor02)
 - [\#16369](https://github.com/AliceO2Group/AliceO2/pull/16369) 2026-12-16: ALICE3: take IOTOF chip ranges from geometry in check macros by [@iulianflorinandreicovici-144](https://github.com/iulianflorinandreicovici-144)
 - [\#16371](https://github.com/AliceO2Group/AliceO2/pull/16371) 2026-12-16: Update history of MFT alignment (B0 2026 tune) by [@shahor02](https://github.com/shahor02)
+- [\#16379](https://github.com/AliceO2Group/AliceO2/pull/16379) 2026-12-18: ITS-TPC matching: fix time-related inconsistencies by [@shahor02](https://github.com/shahor02)
 ## Recent developments in O2 - Framework
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16274](https://github.com/AliceO2Group/AliceO2/pull/16274) 2026-12-09: DPL: do not report the timeslices of an ended source lane as dropped by [@ktf](https://github.com/ktf)
