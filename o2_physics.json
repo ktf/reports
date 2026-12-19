@@ -4,51 +4,6 @@
       "edges": [
         {
           "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-16T09:51:02Z",
-            "title": "[PWGEM] Store TOF NSigma only for selected tracks",
-            "number": 19303,
-            "author": {
-              "login": "jokonig"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGEM/PhotonMeson/TableProducer/skimmerPrimaryElectronFromDalitzEE.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-16T10:36:09Z",
-            "title": "[PWGEM,PWGLF] added LF photon cuts and histograms for purity calculations in compconvbuilder.cxx",
-            "number": 19289,
-            "author": {
-              "login": "Oussama3030"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGEM/PhotonMeson/Tasks/compconvbuilder.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Strangeness/sigmaanalysis.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "OPEN",
             "mergedAt": null,
             "title": "[Infrastructure,Common,Tutorial,PWGCF,PWGLF] Build the Run 2 integration test tasks as workflow plugins",
@@ -3410,6 +3365,26 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
+            "title": "[PWGLF] Add EPOS MC process function and header for spectraTOFLight",
+            "number": 19287,
+            "author": {
+              "login": "fpvolpe"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Nuspex/spectraTOFLight.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
             "title": "[PWGJE] Add source track index column to event-wise constituent subtracted JTrackSubs",
             "number": 19358,
             "author": {
@@ -3490,46 +3465,21 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGCF/JCorran] Add 2-subevent SPC with eta-gap Q-vectors",
-            "number": 19239,
+            "title": "[PWGCF/GenericFramework] GfwDerived: Added tble structure for FT0 information. flowGfwDerivedProducer: Addition of RCT flags, FT0 table information filling, switch for ITS layers flag, paths for FT0 gain correction",
+            "number": 19370,
             "author": {
-              "login": "aslamuzair"
+              "login": "Preet-Bhanjan"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGCF/JCorran/Core/FlowJSPCAnalysis.cxx"
+                    "path": "PWGCF/GenericFramework/DataModel/GfwDerived.h"
                   }
                 },
                 {
                   "node": {
-                    "path": "PWGCF/JCorran/Core/FlowJSPCAnalysis.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/JCorran/Tasks/flowJSPCAnalysis.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGLF] Add EPOS MC process function and header for spectraTOFLight",
-            "number": 19287,
-            "author": {
-              "login": "fpvolpe"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Nuspex/spectraTOFLight.cxx"
+                    "path": "PWGCF/GenericFramework/TableProducer/flowGfwDerivedProducer.cxx"
                   }
                 }
               ]
@@ -3555,6 +3505,61 @@
                 {
                   "node": {
                     "path": "PWGDQ/Tasks/qaMatching.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-19T20:27:13Z",
+            "title": "[PWGLF] Add non linear term for phi mass shift correction",
+            "number": 19369,
+            "author": {
+              "login": "skundu692"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Resonances/doublephimeson.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Resonances/phimassshiftstudy.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGCF/JCorran] Add 2-subevent SPC with eta-gap Q-vectors",
+            "number": 19239,
+            "author": {
+              "login": "aslamuzair"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGCF/JCorran/Core/FlowJSPCAnalysis.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGCF/JCorran/Core/FlowJSPCAnalysis.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGCF/JCorran/Tasks/flowJSPCAnalysis.cxx"
                   }
                 }
               ]
