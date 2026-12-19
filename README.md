@@ -40,6 +40,7 @@
 - [\#16375](https://github.com/AliceO2Group/AliceO2/pull/16375) 2026-12-19: PHASE_0_7_dEdxAI: geometrical selection: TrackTools TrackGeometry crossings and row masks; Propagator::propagateToR: final step with the field, nearer crossing by [@miranov25](https://github.com/miranov25)
 - [\#16378](https://github.com/AliceO2Group/AliceO2/pull/16378) 2026-12-19: Do not apply TPC drift time offset to TPC track time0 by [@shahor02](https://github.com/shahor02)
 - [\#16379](https://github.com/AliceO2Group/AliceO2/pull/16379) 2026-12-18: ITS-TPC matching: fix time-related inconsistencies by [@shahor02](https://github.com/shahor02)
+- [\#16380](https://github.com/AliceO2Group/AliceO2/pull/16380) 2026-12-19: MUON ctests: Use deterministic random number generation by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - Framework
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16274](https://github.com/AliceO2Group/AliceO2/pull/16274) 2026-12-09: DPL: do not report the timeslices of an ended source lane as dropped by [@ktf](https://github.com/ktf)
@@ -76,3 +77,5 @@
 ## Recent developments in O2 - Steer
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
 - [\#16345](https://github.com/AliceO2Group/AliceO2/pull/16345) 2026-12-15: Align: add the MFT to the alignment by [@shahor02](https://github.com/shahor02)
+## Recent developments in O2 - Testing
+- [\#16380](https://github.com/AliceO2Group/AliceO2/pull/16380) 2026-12-19: MUON ctests: Use deterministic random number generation by [@davidrohr](https://github.com/davidrohr)
