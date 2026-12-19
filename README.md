@@ -5,6 +5,7 @@
 - [\#16291](https://github.com/AliceO2Group/AliceO2/pull/16291) 2026-12-10: CTF Entropy Encoders: Move pipelines out of headers and place them in a separate cxx file, to compile only once, and in parallel by [@davidrohr](https://github.com/davidrohr)
 - [\#16362](https://github.com/AliceO2Group/AliceO2/pull/16362) 2026-12-16: DCAFitter: collinear modes for massless parent decays (penalty and constrained fit) by [@shahor02](https://github.com/shahor02)
 - [\#16365](https://github.com/AliceO2Group/AliceO2/pull/16365) 2026-12-16: DPL: send what is dispatched early through the outbound queue by [@ktf](https://github.com/ktf)
+- [\#16375](https://github.com/AliceO2Group/AliceO2/pull/16375) 2026-12-19: PHASE_0_7_dEdxAI: geometrical selection: TrackTools TrackGeometry crossings and row masks; Propagator::propagateToR: final step with the field, nearer crossing by [@miranov25](https://github.com/miranov25)
 ## Recent developments in O2 - DataFormats
 - [\#16178](https://github.com/AliceO2Group/AliceO2/pull/16178) 2026-12-09: ITS: GPU: minor change in vertex candidate finding and fixes to deterministic output by [@cima22](https://github.com/cima22)
 - [\#16291](https://github.com/AliceO2Group/AliceO2/pull/16291) 2026-12-10: CTF Entropy Encoders: Move pipelines out of headers and place them in a separate cxx file, to compile only once, and in parallel by [@davidrohr](https://github.com/davidrohr)
@@ -36,12 +37,13 @@
 - [\#16362](https://github.com/AliceO2Group/AliceO2/pull/16362) 2026-12-16: DCAFitter: collinear modes for massless parent decays (penalty and constrained fit) by [@shahor02](https://github.com/shahor02)
 - [\#16369](https://github.com/AliceO2Group/AliceO2/pull/16369) 2026-12-16: ALICE3: take IOTOF chip ranges from geometry in check macros by [@iulianflorinandreicovici-144](https://github.com/iulianflorinandreicovici-144)
 - [\#16371](https://github.com/AliceO2Group/AliceO2/pull/16371) 2026-12-16: Update history of MFT alignment (B0 2026 tune) by [@shahor02](https://github.com/shahor02)
+- [\#16375](https://github.com/AliceO2Group/AliceO2/pull/16375) 2026-12-19: PHASE_0_7_dEdxAI: geometrical selection: TrackTools TrackGeometry crossings and row masks; Propagator::propagateToR: final step with the field, nearer crossing by [@miranov25](https://github.com/miranov25)
+- [\#16378](https://github.com/AliceO2Group/AliceO2/pull/16378) 2026-12-19: Do not apply TPC drift time offset to TPC track time0 by [@shahor02](https://github.com/shahor02)
 - [\#16379](https://github.com/AliceO2Group/AliceO2/pull/16379) 2026-12-18: ITS-TPC matching: fix time-related inconsistencies by [@shahor02](https://github.com/shahor02)
 ## Recent developments in O2 - Framework
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16274](https://github.com/AliceO2Group/AliceO2/pull/16274) 2026-12-09: DPL: do not report the timeslices of an ended source lane as dropped by [@ktf](https://github.com/ktf)
 - [\#16282](https://github.com/AliceO2Group/AliceO2/pull/16282) 2026-12-09: DPL: keep the run loop going until in-flight streams finish by [@ktf](https://github.com/ktf)
-- [\#16310](https://github.com/AliceO2Group/AliceO2/pull/16310) 2026-12-08: DPL MCP: add compare_trains and fix the hyperloop per-device metrics by [@ktf](https://github.com/ktf)
 - [\#16311](https://github.com/AliceO2Group/AliceO2/pull/16311) 2026-12-08: DPL MCP: optional tools over a local database of AliEn per-job data by [@ktf](https://github.com/ktf)
 - [\#16312](https://github.com/AliceO2Group/AliceO2/pull/16312) 2026-12-10: DPL: dump the rate limiting and drop metrics to performanceMetrics.json by [@ktf](https://github.com/ktf)
 - [\#16320](https://github.com/AliceO2Group/AliceO2/pull/16320) 2026-12-10: DPL: do not relay past a message of a channel which waits by [@ktf](https://github.com/ktf)
