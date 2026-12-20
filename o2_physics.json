@@ -4,56 +4,6 @@
       "edges": [
         {
           "node": {
-            "state": "CLOSED",
-            "mergedAt": null,
-            "title": "[PWGLF] Add derived-table variables and configurable selections for Lambda spin correlations",
-            "number": 19314,
-            "author": {
-              "login": "15071832337"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/DataModel/LFSpincorrelationTables.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/TableProducer/Strangeness/lambdaspincorrelation.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Strangeness/lambdaspincorrderived.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-16T12:57:41Z",
-            "title": "[PWGCF] EbyE task partNumFluc.cxx: update selections and tiny table encoding",
-            "number": 19309,
-            "author": {
-              "login": "fsii"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/EbyEFluctuations/Tasks/partNumFluc.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "MERGED",
             "mergedAt": "2026-12-16T13:21:14Z",
             "title": "[PWGCF/TwoParticleCorrelations/Tasks] corrReso: Addition of switches for resonance selection. pidLongRange: Addition of TPC no. of clusters of PID to PID selection function. pidDiHadron, corrReso, pidLongRange: Addition of prefixes to configurable groups",
@@ -420,26 +370,6 @@
                 {
                   "node": {
                     "path": "PWGHF/D2H/Tasks/taskCd.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGCF] flowSmallSystems: Fix FT0 gain equalization, Add config. axis for QA plots",
-            "number": 19304,
-            "author": {
-              "login": "vojmach"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/Flow/Tasks/flowSmallSystems.cxx"
                   }
                 }
               ]
@@ -1550,26 +1480,6 @@
                 {
                   "node": {
                     "path": "PWGJE/Tasks/statPromptPhoton.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGDQ] fix JSON configuration for DiLeptonTrackTrack task",
-            "number": 19182,
-            "author": {
-              "login": "aakermoen-lab"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/tableReader_withAssoc.h"
                   }
                 }
               ]
@@ -3303,26 +3213,6 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGCF] Add Vz, eta, pT histograms for MC Gen and Rec",
-            "number": 19371,
-            "author": {
-              "login": "S10GPhysics"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/TwoParticleCorrelations/Tasks/longrangecorrDerived.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "MERGED",
             "mergedAt": "2026-12-14T08:45:36Z",
             "title": "[PWGLF] Updated Xi1820 Task with labeling conflicts and MC feeddown rejection",
@@ -3498,8 +3388,8 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
+            "state": "MERGED",
+            "mergedAt": "2026-12-20T10:17:36Z",
             "title": "[PWGCF] Require FT0C centrality for mult-cent correlation cuts",
             "number": 19373,
             "author": {
@@ -3510,6 +3400,116 @@
                 {
                   "node": {
                     "path": "PWGCF/Flow/Tasks/flowTask.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-20T10:22:26Z",
+            "title": "[PWGCF] flowSmallSystems: Fix FT0 gain equalization, Add config. axis for QA plots",
+            "number": 19304,
+            "author": {
+              "login": "vojmach"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGCF/Flow/Tasks/flowSmallSystems.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGCF] Updated DCAxy and DCAz selections for V02 analysis derived data",
+            "number": 19374,
+            "author": {
+              "login": "MaximVirta"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGCF/GenericFramework/Tasks/flowGfwV02.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGHF] Fix D0 gamma reconstruction and V0 DCA, add photon cut flow",
+            "number": 19375,
+            "author": {
+              "login": "zhangbiao-phy"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGHF/D2H/Core/DataCreationCharmReso.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/D2H/TableProducer/dataCreatorCharmResoToD0Reduced.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGCF] Add Vz, eta, pT histograms for MC Gen and Rec",
+            "number": 19371,
+            "author": {
+              "login": "S10GPhysics"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGCF/TwoParticleCorrelations/Tasks/longrangecorrDerived.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGDQ] fix JSON configuration for DiLeptonTrackTrack task",
+            "number": 19182,
+            "author": {
+              "login": "aakermoen-lab"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/CutsLibrary.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/tableReader_withAssoc.h"
                   }
                 }
               ]
