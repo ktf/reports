@@ -4,101 +4,6 @@
       "edges": [
         {
           "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-15T15:26:04Z",
-            "title": "[PWGLF] doubleOmega: faster MC candidate building, remove unphysical background",
-            "number": 19252,
-            "author": {
-              "login": "GiorgioAlbertoLucia"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/TableProducer/Nuspex/doubleOmegaTreeCreator.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/Utils/doubleOmegaBuilderHelper.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[Common] Fix: EventPlaneHelper: DoTwist to use non updated qx for qy",
-            "number": 19313,
-            "author": {
-              "login": "mhemmer-cern"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Common/Core/EventPlaneHelper.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGLF] Adding dE/dx histogram plotting and Anit-Li6 search",
-            "number": 18519,
-            "author": {
-              "login": "ChSonnabend"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Nuspex/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Nuspex/macros/plotTpcDedx.C"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Nuspex/tpcDedxAntiLi6Search.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[Common] Changes to enable NNv6 and NNv7",
-            "number": 19299,
-            "author": {
-              "login": "amaringarcia"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Common/Tools/PID/pidTPCModule.h"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "CLOSED",
             "mergedAt": null,
             "title": "[PWGLF] Add derived-table variables and configurable selections for Lambda spin correlations",
@@ -3153,36 +3058,6 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGJE] Implement a new tracking efficiency calculation",
-            "number": 19356,
-            "author": {
-              "login": "mhwang285"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/monteCarloTrackingQa.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/trackEfficiency.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "MERGED",
             "mergedAt": "2026-12-19T10:34:52Z",
             "title": "[PWGCF] Adding subsample histograms for reconstructed level",
@@ -3365,16 +3240,101 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGLF] Add EPOS MC process function and header for spectraTOFLight",
-            "number": 19287,
+            "title": "[PWGJE] Fix bug in derived data writer Join",
+            "number": 19372,
             "author": {
-              "login": "fpvolpe"
+              "login": "mhwang285"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGLF/Tasks/Nuspex/spectraTOFLight.cxx"
+                    "path": "PWGJE/TableProducer/derivedDataWriter.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGDQ] Adding a configurable to mute histograms from ambiguous tracks",
+            "number": 18733,
+            "author": {
+              "login": "JonathanWitte"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/dqEfficiency_withAssoc.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/tableReader_withAssoc.h"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGJE] Implement a new tracking efficiency calculation",
+            "number": 19356,
+            "author": {
+              "login": "mhwang285"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGJE/Tasks/trackEfficiency.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGCF] Add Vz, eta, pT histograms for MC Gen and Rec",
+            "number": 19371,
+            "author": {
+              "login": "S10GPhysics"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGCF/TwoParticleCorrelations/Tasks/longrangecorrDerived.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-14T08:45:36Z",
+            "title": "[PWGLF] Updated Xi1820 Task with labeling conflicts and MC feeddown rejection",
+            "number": 19078,
+            "author": {
+              "login": "Adilou3322"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Resonances/xi1820Analysis.cxx"
                   }
                 }
               ]
@@ -3465,6 +3425,31 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
+            "title": "[PWGDQ] Added support for MFT-MUON ML matching using two matching planes",
+            "number": 19063,
+            "author": {
+              "login": "CJ-de-V"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/MuonMatchingMlResponse.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/qaMatching.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
             "title": "[PWGCF/JCorran] Add 2-subevent SPC with eta-gap Q-vectors",
             "number": 19239,
             "author": {
@@ -3495,16 +3480,16 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGCF] Add Vz, eta, pT histograms for MC Gen and Rec",
-            "number": 19371,
+            "title": "[PWGLF] Add EPOS MC process function and header for spectraTOFLight",
+            "number": 19287,
             "author": {
-              "login": "S10GPhysics"
+              "login": "fpvolpe"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGCF/TwoParticleCorrelations/Tasks/longrangecorrDerived.cxx"
+                    "path": "PWGLF/Tasks/Nuspex/spectraTOFLight.cxx"
                   }
                 }
               ]
@@ -3515,21 +3500,16 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGDQ] Added support for MFT-MUON ML matching using two matching planes",
-            "number": 19063,
+            "title": "[PWGCF] Require FT0C centrality for mult-cent correlation cuts",
+            "number": 19373,
             "author": {
-              "login": "CJ-de-V"
+              "login": "Luzhiyongg"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGDQ/Core/MuonMatchingMlResponse.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGDQ/Tasks/qaMatching.cxx"
+                    "path": "PWGCF/Flow/Tasks/flowTask.cxx"
                   }
                 }
               ]

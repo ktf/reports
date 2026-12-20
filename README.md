@@ -46,7 +46,6 @@
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16274](https://github.com/AliceO2Group/AliceO2/pull/16274) 2026-12-09: DPL: do not report the timeslices of an ended source lane as dropped by [@ktf](https://github.com/ktf)
 - [\#16282](https://github.com/AliceO2Group/AliceO2/pull/16282) 2026-12-09: DPL: keep the run loop going until in-flight streams finish by [@ktf](https://github.com/ktf)
-- [\#16311](https://github.com/AliceO2Group/AliceO2/pull/16311) 2026-12-08: DPL MCP: optional tools over a local database of AliEn per-job data by [@ktf](https://github.com/ktf)
 - [\#16312](https://github.com/AliceO2Group/AliceO2/pull/16312) 2026-12-10: DPL: dump the rate limiting and drop metrics to performanceMetrics.json by [@ktf](https://github.com/ktf)
 - [\#16320](https://github.com/AliceO2Group/AliceO2/pull/16320) 2026-12-10: DPL: do not relay past a message of a channel which waits by [@ktf](https://github.com/ktf)
 - [\#16321](https://github.com/AliceO2Group/AliceO2/pull/16321) 2026-12-10: DPL: lock the relayer where the loop prunes and moves the oldest input by [@ktf](https://github.com/ktf)
