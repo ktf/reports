@@ -5,26 +5,6 @@
         {
           "node": {
             "state": "MERGED",
-            "mergedAt": "2026-12-16T15:34:51Z",
-            "title": "[PWGHF] task-flow-charm-hadrons: Add D0 Mass axis to Sparse",
-            "number": 19311,
-            "author": {
-              "login": "Mingze129"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGHF/D2H/Tasks/taskFlowCharmHadrons.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
             "mergedAt": "2026-12-16T16:11:44Z",
             "title": "[ALICE3] add option to cut on eta for weak decay daughters in otf tracker",
             "number": 19327,
@@ -3123,36 +3103,6 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGCF/JCorran] Add 2-subevent SPC with eta-gap Q-vectors",
-            "number": 19239,
-            "author": {
-              "login": "aslamuzair"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/JCorran/Core/FlowJSPCAnalysis.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/JCorran/Core/FlowJSPCAnalysis.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/JCorran/Tasks/flowJSPCAnalysis.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "MERGED",
             "mergedAt": "2026-12-20T10:17:36Z",
             "title": "[PWGCF] Require FT0C centrality for mult-cent correlation cuts",
@@ -3205,26 +3155,6 @@
                 {
                   "node": {
                     "path": "PWGJE/Tasks/trackEfficiency.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGCF] Updated DCAxy and DCAz selections for V02 analysis derived data",
-            "number": 19374,
-            "author": {
-              "login": "MaximVirta"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/GenericFramework/Tasks/flowGfwV02.cxx"
                   }
                 }
               ]
@@ -3323,23 +3253,53 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGDQ] fix JSON configuration for DiLeptonTrackTrack task",
-            "number": 19182,
+            "state": "MERGED",
+            "mergedAt": "2026-12-20T22:07:51Z",
+            "title": "[PWGCF] Updated DCAxy and DCAz selections for V02 analysis derived data",
+            "number": 19374,
             "author": {
-              "login": "aakermoen-lab"
+              "login": "MaximVirta"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGDQ/Core/CutsLibrary.cxx"
+                    "path": "PWGCF/GenericFramework/Tasks/flowGfwV02.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-20T22:23:00Z",
+            "title": "[PWGEM] PhotonMeson: Add task dedicated to dir gamma + Dalitz analysis",
+            "number": 19379,
+            "author": {
+              "login": "jokonig"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/DataModel/gammaTables.h"
                   }
                 },
                 {
                   "node": {
-                    "path": "PWGDQ/Tasks/tableReader_withAssoc.h"
+                    "path": "PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/Tasks/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGEM/PhotonMeson/Tasks/gammaDalitzTask.cxx"
                   }
                 }
               ]
@@ -3350,21 +3310,36 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGDQ] Added support for MFT-MUON ML matching using two matching planes",
-            "number": 19063,
+            "title": "[PWGLF] Add EPOS MC process function and header for spectraTOFLight",
+            "number": 19287,
             "author": {
-              "login": "CJ-de-V"
+              "login": "fpvolpe"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGDQ/Core/MuonMatchingMlResponse.h"
+                    "path": "PWGLF/Tasks/Nuspex/spectraTOFLight.cxx"
                   }
-                },
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGHF] D-h: minor fix in ME gen lev",
+            "number": 19378,
+            "author": {
+              "login": "apalasciano"
+            },
+            "files": {
+              "edges": [
                 {
                   "node": {
-                    "path": "PWGDQ/Tasks/qaMatching.cxx"
+                    "path": "PWGHF/HFC/TableProducer/correlatorDplusHadrons.cxx"
                   }
                 }
               ]
@@ -3455,16 +3430,31 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGHF] D-h: minor fix in ME gen lev",
-            "number": 19378,
+            "title": "[PWGLF] Added Rho calculation and column in jet table and added downscaling for event-mixing",
+            "number": 19380,
             "author": {
-              "login": "apalasciano"
+              "login": "singhra1994"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGHF/HFC/TableProducer/correlatorDplusHadrons.cxx"
+                    "path": "PWGLF/DataModel/LFSpincorrelationTables.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/TableProducer/Strangeness/lambdaSpinCorrJetUpcProducer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Strangeness/lambdaSpinCorrJetDerived.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Strangeness/taskLambdaSpinCorrJet.cxx"
                   }
                 }
               ]
@@ -3475,31 +3465,26 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGEM] PhotonMeson: Add task dedicated to dir gamma + Dalitz analysis",
-            "number": 19379,
+            "title": "[PWGCF/JCorran] Add 2-subevent SPC with eta-gap Q-vectors",
+            "number": 19239,
             "author": {
-              "login": "jokonig"
+              "login": "aslamuzair"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGEM/PhotonMeson/DataModel/gammaTables.h"
+                    "path": "PWGCF/JCorran/Core/FlowJSPCAnalysis.cxx"
                   }
                 },
                 {
                   "node": {
-                    "path": "PWGEM/PhotonMeson/TableProducer/associateMCinfoPhoton.cxx"
+                    "path": "PWGCF/JCorran/Core/FlowJSPCAnalysis.h"
                   }
                 },
                 {
                   "node": {
-                    "path": "PWGEM/PhotonMeson/Tasks/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGEM/PhotonMeson/Tasks/gammaDalitzTask.cxx"
+                    "path": "PWGCF/JCorran/Tasks/flowJSPCAnalysis.cxx"
                   }
                 }
               ]
@@ -3510,16 +3495,46 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGLF] Add EPOS MC process function and header for spectraTOFLight",
-            "number": 19287,
+            "title": "[PWGDQ] Added support for MFT-MUON ML matching using two matching planes",
+            "number": 19063,
             "author": {
-              "login": "fpvolpe"
+              "login": "CJ-de-V"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGLF/Tasks/Nuspex/spectraTOFLight.cxx"
+                    "path": "PWGDQ/Core/MuonMatchingMlResponse.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/qaMatching.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGDQ] fix JSON configuration for DiLeptonTrackTrack task",
+            "number": 19182,
+            "author": {
+              "login": "aakermoen-lab"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGDQ/Core/CutsLibrary.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/tableReader_withAssoc.h"
                   }
                 }
               ]
