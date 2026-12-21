@@ -1,30 +1,25 @@
 ## Recent AliPhysics releases
 ## Recent O2 releases
 ## Recent developments in O2 - Common
-- [\#16274](https://github.com/AliceO2Group/AliceO2/pull/16274) 2026-12-09: DPL: do not report the timeslices of an ended source lane as dropped by [@ktf](https://github.com/ktf)
 - [\#16291](https://github.com/AliceO2Group/AliceO2/pull/16291) 2026-12-10: CTF Entropy Encoders: Move pipelines out of headers and place them in a separate cxx file, to compile only once, and in parallel by [@davidrohr](https://github.com/davidrohr)
 - [\#16362](https://github.com/AliceO2Group/AliceO2/pull/16362) 2026-12-16: DCAFitter: collinear modes for massless parent decays (penalty and constrained fit) by [@shahor02](https://github.com/shahor02)
 - [\#16365](https://github.com/AliceO2Group/AliceO2/pull/16365) 2026-12-16: DPL: send what is dispatched early through the outbound queue by [@ktf](https://github.com/ktf)
 - [\#16375](https://github.com/AliceO2Group/AliceO2/pull/16375) 2026-12-19: PHASE_0_7_dEdxAI: geometrical selection: TrackTools TrackGeometry crossings and row masks; Propagator::propagateToR: final step with the field, nearer crossing by [@miranov25](https://github.com/miranov25)
 ## Recent developments in O2 - DataFormats
-- [\#16178](https://github.com/AliceO2Group/AliceO2/pull/16178) 2026-12-09: ITS: GPU: minor change in vertex candidate finding and fixes to deterministic output by [@cima22](https://github.com/cima22)
 - [\#16291](https://github.com/AliceO2Group/AliceO2/pull/16291) 2026-12-10: CTF Entropy Encoders: Move pipelines out of headers and place them in a separate cxx file, to compile only once, and in parallel by [@davidrohr](https://github.com/davidrohr)
 - [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
 - [\#16331](https://github.com/AliceO2Group/AliceO2/pull/16331) 2026-12-11: MemoryResources: drop the unused Boost.Container pmr includes by [@ktf](https://github.com/ktf)
 - [\#16349](https://github.com/AliceO2Group/AliceO2/pull/16349) 2026-12-14: ITSMFT: TimeDeadMap can return the dead chips at a given orbit by [@fchinu](https://github.com/fchinu)
 - [\#16350](https://github.com/AliceO2Group/AliceO2/pull/16350) 2026-12-17: Headers: bound the header stack walk by the buffer by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Detectors
-- [\#16178](https://github.com/AliceO2Group/AliceO2/pull/16178) 2026-12-09: ITS: GPU: minor change in vertex candidate finding and fixes to deterministic output by [@cima22](https://github.com/cima22)
 - [\#16242](https://github.com/AliceO2Group/AliceO2/pull/16242) 2026-12-11: TPC_MC: dEdx transfer function correction in the simulation by [@tubagundem](https://github.com/tubagundem)
+- [\#16251](https://github.com/AliceO2Group/AliceO2/pull/16251) 2026-12-21: Fix lost TPC hits and simplify the hit grouping by [@sawenzel](https://github.com/sawenzel)
 - [\#16291](https://github.com/AliceO2Group/AliceO2/pull/16291) 2026-12-10: CTF Entropy Encoders: Move pipelines out of headers and place them in a separate cxx file, to compile only once, and in parallel by [@davidrohr](https://github.com/davidrohr)
-- [\#16297](https://github.com/AliceO2Group/AliceO2/pull/16297) 2026-12-09: TOF: let the clusterizer process several TFs at once by [@ktf](https://github.com/ktf)
-- [\#16300](https://github.com/AliceO2Group/AliceO2/pull/16300) 2026-12-09: Align: GBL scattering with the log term of the whole trajectory; q/p as the GBL curvature parameter by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16302](https://github.com/AliceO2Group/AliceO2/pull/16302) 2026-12-15: [ALICE3] ACTS: Remove root dictionary target from CMakeLists.txt by [@njacazio](https://github.com/njacazio)
 - [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
 - [\#16313](https://github.com/AliceO2Group/AliceO2/pull/16313) 2026-12-11: TPC: sector edge fluctuation correction with two maps per sector by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16315](https://github.com/AliceO2Group/AliceO2/pull/16315) 2026-12-10: TPC: give each DPL stream its own entropy decoder by [@ktf](https://github.com/ktf)
 - [\#16316](https://github.com/AliceO2Group/AliceO2/pull/16316) 2026-12-10: TPC: keep the mean map when the linear lumi scale is 0 by [@matthias-kleiner](https://github.com/matthias-kleiner)
-- [\#16317](https://github.com/AliceO2Group/AliceO2/pull/16317) 2026-12-10: ITS/MFT: fix connected cluster being split in two by the clusterer by [@shahor02](https://github.com/shahor02)
 - [\#16319](https://github.com/AliceO2Group/AliceO2/pull/16319) 2026-12-10: [ALICE3] IOTOF: Add time update in hit propagation by [@maciacco](https://github.com/maciacco)
 - [\#16322](https://github.com/AliceO2Group/AliceO2/pull/16322) 2026-12-10: ITS: GPU: fix slow CUDA compilation of TrackingKernels.cu by [@cima22](https://github.com/cima22)
 - [\#16325](https://github.com/AliceO2Group/AliceO2/pull/16325) 2026-12-13: [MFT] add new CA tracking method in reco workflow by [@aferrero2707](https://github.com/aferrero2707)
@@ -42,10 +37,10 @@
 - [\#16379](https://github.com/AliceO2Group/AliceO2/pull/16379) 2026-12-18: ITS-TPC matching: fix time-related inconsistencies by [@shahor02](https://github.com/shahor02)
 - [\#16380](https://github.com/AliceO2Group/AliceO2/pull/16380) 2026-12-19: MUON ctests: Use deterministic random number generation by [@davidrohr](https://github.com/davidrohr)
 - [\#16381](https://github.com/AliceO2Group/AliceO2/pull/16381) 2026-12-19: ITS clusterer speedup: column-tag cache and circular pixel lists by [@shahor02](https://github.com/shahor02)
+- [\#16382](https://github.com/AliceO2Group/AliceO2/pull/16382) 2026-12-21: [ALICE3] TF3: fix iTOF stave positioning + add transceiver volumes by [@maciacco](https://github.com/maciacco)
+- [\#16385](https://github.com/AliceO2Group/AliceO2/pull/16385) 2026-12-21: [ITSMFT] Remove legacy triplet fitting tests by [@mpuccio](https://github.com/mpuccio)
 ## Recent developments in O2 - Framework
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
-- [\#16274](https://github.com/AliceO2Group/AliceO2/pull/16274) 2026-12-09: DPL: do not report the timeslices of an ended source lane as dropped by [@ktf](https://github.com/ktf)
-- [\#16282](https://github.com/AliceO2Group/AliceO2/pull/16282) 2026-12-09: DPL: keep the run loop going until in-flight streams finish by [@ktf](https://github.com/ktf)
 - [\#16312](https://github.com/AliceO2Group/AliceO2/pull/16312) 2026-12-10: DPL: dump the rate limiting and drop metrics to performanceMetrics.json by [@ktf](https://github.com/ktf)
 - [\#16320](https://github.com/AliceO2Group/AliceO2/pull/16320) 2026-12-10: DPL: do not relay past a message of a channel which waits by [@ktf](https://github.com/ktf)
 - [\#16321](https://github.com/AliceO2Group/AliceO2/pull/16321) 2026-12-10: DPL: lock the relayer where the loop prunes and moves the oldest input by [@ktf](https://github.com/ktf)
@@ -74,6 +69,7 @@
 - [\#16365](https://github.com/AliceO2Group/AliceO2/pull/16365) 2026-12-16: DPL: send what is dispatched early through the outbound queue by [@ktf](https://github.com/ktf)
 - [\#16370](https://github.com/AliceO2Group/AliceO2/pull/16370) 2026-12-16: DPL: reject inputs shadowed by an earlier input of the same device by [@ktf](https://github.com/ktf)
 - [\#16374](https://github.com/AliceO2Group/AliceO2/pull/16374) 2026-12-17: AODNative: do not keep directory records of a failed read by [@autumn-mck](https://github.com/autumn-mck)
+- [\#16386](https://github.com/AliceO2Group/AliceO2/pull/16386) 2026-12-21: Suppress bogus GCC warning from GCC bug 122197 by [@davidrohr](https://github.com/davidrohr)
 ## Recent developments in O2 - Steer
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
 - [\#16345](https://github.com/AliceO2Group/AliceO2/pull/16345) 2026-12-15: Align: add the MFT to the alignment by [@shahor02](https://github.com/shahor02)
