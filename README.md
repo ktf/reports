@@ -11,13 +11,13 @@
 - [\#16331](https://github.com/AliceO2Group/AliceO2/pull/16331) 2026-12-11: MemoryResources: drop the unused Boost.Container pmr includes by [@ktf](https://github.com/ktf)
 - [\#16349](https://github.com/AliceO2Group/AliceO2/pull/16349) 2026-12-14: ITSMFT: TimeDeadMap can return the dead chips at a given orbit by [@fchinu](https://github.com/fchinu)
 - [\#16350](https://github.com/AliceO2Group/AliceO2/pull/16350) 2026-12-17: Headers: bound the header stack walk by the buffer by [@ktf](https://github.com/ktf)
+- [\#16392](https://github.com/AliceO2Group/AliceO2/pull/16392) 2026-12-22: Track propagation with a linearisation reference: fixes for q/pt sign, dZ/dsnp, zero curvature and rotation; scattering covariance by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Detectors
 - [\#16242](https://github.com/AliceO2Group/AliceO2/pull/16242) 2026-12-11: TPC_MC: dEdx transfer function correction in the simulation by [@tubagundem](https://github.com/tubagundem)
 - [\#16251](https://github.com/AliceO2Group/AliceO2/pull/16251) 2026-12-21: Fix lost TPC hits and simplify the hit grouping by [@sawenzel](https://github.com/sawenzel)
 - [\#16302](https://github.com/AliceO2Group/AliceO2/pull/16302) 2026-12-15: [ALICE3] ACTS: Remove root dictionary target from CMakeLists.txt by [@njacazio](https://github.com/njacazio)
 - [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
 - [\#16313](https://github.com/AliceO2Group/AliceO2/pull/16313) 2026-12-11: TPC: sector edge fluctuation correction with two maps per sector by [@matthias-kleiner](https://github.com/matthias-kleiner)
-- [\#16315](https://github.com/AliceO2Group/AliceO2/pull/16315) 2026-12-10: TPC: give each DPL stream its own entropy decoder by [@ktf](https://github.com/ktf)
 - [\#16319](https://github.com/AliceO2Group/AliceO2/pull/16319) 2026-12-10: [ALICE3] IOTOF: Add time update in hit propagation by [@maciacco](https://github.com/maciacco)
 - [\#16322](https://github.com/AliceO2Group/AliceO2/pull/16322) 2026-12-10: ITS: GPU: fix slow CUDA compilation of TrackingKernels.cu by [@cima22](https://github.com/cima22)
 - [\#16325](https://github.com/AliceO2Group/AliceO2/pull/16325) 2026-12-13: [MFT] add new CA tracking method in reco workflow by [@aferrero2707](https://github.com/aferrero2707)
@@ -38,6 +38,7 @@
 - [\#16382](https://github.com/AliceO2Group/AliceO2/pull/16382) 2026-12-21: [ALICE3] TF3: fix iTOF stave positioning + add transceiver volumes by [@maciacco](https://github.com/maciacco)
 - [\#16385](https://github.com/AliceO2Group/AliceO2/pull/16385) 2026-12-21: [ITSMFT] Remove legacy triplet fitting tests by [@mpuccio](https://github.com/mpuccio)
 - [\#16387](https://github.com/AliceO2Group/AliceO2/pull/16387) 2026-12-22: [ALICE3] TRK: middle layers from a CAD model (TRKBase.layoutML=kCAD) by [@lorber98](https://github.com/lorber98)
+- [\#16392](https://github.com/AliceO2Group/AliceO2/pull/16392) 2026-12-22: Track propagation with a linearisation reference: fixes for q/pt sign, dZ/dsnp, zero curvature and rotation; scattering covariance by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Framework
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16320](https://github.com/AliceO2Group/AliceO2/pull/16320) 2026-12-10: DPL: do not relay past a message of a channel which waits by [@ktf](https://github.com/ktf)
