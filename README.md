@@ -1,8 +1,11 @@
 ## Recent AliPhysics releases
 ## Recent O2 releases
+## Recent developments in O2 - Algorithm
+- [\#16336](https://github.com/AliceO2Group/AliceO2/pull/16336) 2026-12-23: GTRK: generalised pixel tracking by [@f3sch](https://github.com/f3sch)
 ## Recent developments in O2 - Analysis
 - [\#16391](https://github.com/AliceO2Group/AliceO2/pull/16391) 2026-12-22: DPL Analysis: fix lookahead race in native AOD reader by [@autumn-mck](https://github.com/autumn-mck)
 ## Recent developments in O2 - Common
+- [\#16336](https://github.com/AliceO2Group/AliceO2/pull/16336) 2026-12-23: GTRK: generalised pixel tracking by [@f3sch](https://github.com/f3sch)
 - [\#16362](https://github.com/AliceO2Group/AliceO2/pull/16362) 2026-12-16: DCAFitter: collinear modes for massless parent decays (penalty and constrained fit) by [@shahor02](https://github.com/shahor02)
 - [\#16365](https://github.com/AliceO2Group/AliceO2/pull/16365) 2026-12-16: DPL: send what is dispatched early through the outbound queue by [@ktf](https://github.com/ktf)
 - [\#16375](https://github.com/AliceO2Group/AliceO2/pull/16375) 2026-12-19: PHASE_0_7_dEdxAI: geometrical selection: TrackTools TrackGeometry crossings and row masks; Propagator::propagateToR: final step with the field, nearer crossing by [@miranov25](https://github.com/miranov25)
@@ -22,6 +25,7 @@
 - [\#16322](https://github.com/AliceO2Group/AliceO2/pull/16322) 2026-12-10: ITS: GPU: fix slow CUDA compilation of TrackingKernels.cu by [@cima22](https://github.com/cima22)
 - [\#16325](https://github.com/AliceO2Group/AliceO2/pull/16325) 2026-12-13: [MFT] add new CA tracking method in reco workflow by [@aferrero2707](https://github.com/aferrero2707)
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
+- [\#16336](https://github.com/AliceO2Group/AliceO2/pull/16336) 2026-12-23: GTRK: generalised pixel tracking by [@f3sch](https://github.com/f3sch)
 - [\#16344](https://github.com/AliceO2Group/AliceO2/pull/16344) 2026-12-13: IOTOF: match each digit to the hit closest to its pixel by [@iulianflorinandreicovici-144](https://github.com/iulianflorinandreicovici-144)
 - [\#16345](https://github.com/AliceO2Group/AliceO2/pull/16345) 2026-12-15: Align: add the MFT to the alignment by [@shahor02](https://github.com/shahor02)
 - [\#16349](https://github.com/AliceO2Group/AliceO2/pull/16349) 2026-12-14: ITSMFT: TimeDeadMap can return the dead chips at a given orbit by [@fchinu](https://github.com/fchinu)
@@ -38,6 +42,7 @@
 - [\#16382](https://github.com/AliceO2Group/AliceO2/pull/16382) 2026-12-21: [ALICE3] TF3: fix iTOF stave positioning + add transceiver volumes by [@maciacco](https://github.com/maciacco)
 - [\#16385](https://github.com/AliceO2Group/AliceO2/pull/16385) 2026-12-21: [ITSMFT] Remove legacy triplet fitting tests by [@mpuccio](https://github.com/mpuccio)
 - [\#16387](https://github.com/AliceO2Group/AliceO2/pull/16387) 2026-12-22: [ALICE3] TRK: middle layers from a CAD model (TRKBase.layoutML=kCAD) by [@lorber98](https://github.com/lorber98)
+- [\#16389](https://github.com/AliceO2Group/AliceO2/pull/16389) 2026-12-23: ITS: new seeding vertexer cuts for the UPC seeding pass by [@cima22](https://github.com/cima22)
 - [\#16392](https://github.com/AliceO2Group/AliceO2/pull/16392) 2026-12-22: Track propagation with a linearisation reference: fixes for q/pt sign, dZ/dsnp, zero curvature and rotation; scattering covariance by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16393](https://github.com/AliceO2Group/AliceO2/pull/16393) 2026-12-23: TPC: do not keep the M-shape correction of a previous TF by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Framework
@@ -73,6 +78,7 @@
 - [\#16391](https://github.com/AliceO2Group/AliceO2/pull/16391) 2026-12-22: DPL Analysis: fix lookahead race in native AOD reader by [@autumn-mck](https://github.com/autumn-mck)
 ## Recent developments in O2 - Steer
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
+- [\#16336](https://github.com/AliceO2Group/AliceO2/pull/16336) 2026-12-23: GTRK: generalised pixel tracking by [@f3sch](https://github.com/f3sch)
 - [\#16345](https://github.com/AliceO2Group/AliceO2/pull/16345) 2026-12-15: Align: add the MFT to the alignment by [@shahor02](https://github.com/shahor02)
 ## Recent developments in O2 - Testing
 - [\#16380](https://github.com/AliceO2Group/AliceO2/pull/16380) 2026-12-19: MUON ctests: Use deterministic random number generation by [@davidrohr](https://github.com/davidrohr)
