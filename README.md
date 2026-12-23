@@ -39,6 +39,7 @@
 - [\#16385](https://github.com/AliceO2Group/AliceO2/pull/16385) 2026-12-21: [ITSMFT] Remove legacy triplet fitting tests by [@mpuccio](https://github.com/mpuccio)
 - [\#16387](https://github.com/AliceO2Group/AliceO2/pull/16387) 2026-12-22: [ALICE3] TRK: middle layers from a CAD model (TRKBase.layoutML=kCAD) by [@lorber98](https://github.com/lorber98)
 - [\#16392](https://github.com/AliceO2Group/AliceO2/pull/16392) 2026-12-22: Track propagation with a linearisation reference: fixes for q/pt sign, dZ/dsnp, zero curvature and rotation; scattering covariance by [@matthias-kleiner](https://github.com/matthias-kleiner)
+- [\#16393](https://github.com/AliceO2Group/AliceO2/pull/16393) 2026-12-23: TPC: do not keep the M-shape correction of a previous TF by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Framework
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16320](https://github.com/AliceO2Group/AliceO2/pull/16320) 2026-12-10: DPL: do not relay past a message of a channel which waits by [@ktf](https://github.com/ktf)
