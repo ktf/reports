@@ -9,6 +9,7 @@
 - [\#16362](https://github.com/AliceO2Group/AliceO2/pull/16362) 2026-12-16: DCAFitter: collinear modes for massless parent decays (penalty and constrained fit) by [@shahor02](https://github.com/shahor02)
 - [\#16365](https://github.com/AliceO2Group/AliceO2/pull/16365) 2026-12-16: DPL: send what is dispatched early through the outbound queue by [@ktf](https://github.com/ktf)
 - [\#16375](https://github.com/AliceO2Group/AliceO2/pull/16375) 2026-12-19: PHASE_0_7_dEdxAI: geometrical selection: TrackTools TrackGeometry crossings and row masks; Propagator::propagateToR: final step with the field, nearer crossing by [@miranov25](https://github.com/miranov25)
+- [\#16376](https://github.com/AliceO2Group/AliceO2/pull/16376) 2026-12-24: DPL: make DPL_THREADPOOL_SIZE>0 correct by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - DataFormats
 - [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
 - [\#16331](https://github.com/AliceO2Group/AliceO2/pull/16331) 2026-12-11: MemoryResources: drop the unused Boost.Container pmr includes by [@ktf](https://github.com/ktf)
@@ -21,8 +22,6 @@
 - [\#16302](https://github.com/AliceO2Group/AliceO2/pull/16302) 2026-12-15: [ALICE3] ACTS: Remove root dictionary target from CMakeLists.txt by [@njacazio](https://github.com/njacazio)
 - [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
 - [\#16313](https://github.com/AliceO2Group/AliceO2/pull/16313) 2026-12-11: TPC: sector edge fluctuation correction with two maps per sector by [@matthias-kleiner](https://github.com/matthias-kleiner)
-- [\#16319](https://github.com/AliceO2Group/AliceO2/pull/16319) 2026-12-10: [ALICE3] IOTOF: Add time update in hit propagation by [@maciacco](https://github.com/maciacco)
-- [\#16322](https://github.com/AliceO2Group/AliceO2/pull/16322) 2026-12-10: ITS: GPU: fix slow CUDA compilation of TrackingKernels.cu by [@cima22](https://github.com/cima22)
 - [\#16325](https://github.com/AliceO2Group/AliceO2/pull/16325) 2026-12-13: [MFT] add new CA tracking method in reco workflow by [@aferrero2707](https://github.com/aferrero2707)
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
 - [\#16336](https://github.com/AliceO2Group/AliceO2/pull/16336) 2026-12-23: GTRK: generalised pixel tracking by [@f3sch](https://github.com/f3sch)
@@ -74,6 +73,7 @@
 - [\#16365](https://github.com/AliceO2Group/AliceO2/pull/16365) 2026-12-16: DPL: send what is dispatched early through the outbound queue by [@ktf](https://github.com/ktf)
 - [\#16370](https://github.com/AliceO2Group/AliceO2/pull/16370) 2026-12-16: DPL: reject inputs shadowed by an earlier input of the same device by [@ktf](https://github.com/ktf)
 - [\#16374](https://github.com/AliceO2Group/AliceO2/pull/16374) 2026-12-17: AODNative: do not keep directory records of a failed read by [@autumn-mck](https://github.com/autumn-mck)
+- [\#16376](https://github.com/AliceO2Group/AliceO2/pull/16376) 2026-12-24: DPL: make DPL_THREADPOOL_SIZE>0 correct by [@ktf](https://github.com/ktf)
 - [\#16386](https://github.com/AliceO2Group/AliceO2/pull/16386) 2026-12-21: Suppress bogus GCC warning from GCC bug 122197 by [@davidrohr](https://github.com/davidrohr)
 - [\#16391](https://github.com/AliceO2Group/AliceO2/pull/16391) 2026-12-22: DPL Analysis: fix lookahead race in native AOD reader by [@autumn-mck](https://github.com/autumn-mck)
 ## Recent developments in O2 - Steer
