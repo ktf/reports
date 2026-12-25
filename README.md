@@ -48,7 +48,6 @@
 ## Recent developments in O2 - Framework
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16320](https://github.com/AliceO2Group/AliceO2/pull/16320) 2026-12-10: DPL: do not relay past a message of a channel which waits by [@ktf](https://github.com/ktf)
-- [\#16321](https://github.com/AliceO2Group/AliceO2/pull/16321) 2026-12-10: DPL: lock the relayer where the loop prunes and moves the oldest input by [@ktf](https://github.com/ktf)
 - [\#16324](https://github.com/AliceO2Group/AliceO2/pull/16324) 2026-12-10: DPL: offer resources based on the metrics just received by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16327](https://github.com/AliceO2Group/AliceO2/pull/16327) 2026-12-10: DPL: run only the dispatch on a worker thread by [@ktf](https://github.com/ktf)
 - [\#16328](https://github.com/AliceO2Group/AliceO2/pull/16328) 2026-12-10: DPL: add a SlotArena by [@ktf](https://github.com/ktf)
