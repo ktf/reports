@@ -47,7 +47,6 @@
 - [\#16393](https://github.com/AliceO2Group/AliceO2/pull/16393) 2026-12-23: TPC: do not keep the M-shape correction of a previous TF by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Framework
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
-- [\#16320](https://github.com/AliceO2Group/AliceO2/pull/16320) 2026-12-10: DPL: do not relay past a message of a channel which waits by [@ktf](https://github.com/ktf)
 - [\#16324](https://github.com/AliceO2Group/AliceO2/pull/16324) 2026-12-10: DPL: offer resources based on the metrics just received by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16327](https://github.com/AliceO2Group/AliceO2/pull/16327) 2026-12-10: DPL: run only the dispatch on a worker thread by [@ktf](https://github.com/ktf)
 - [\#16328](https://github.com/AliceO2Group/AliceO2/pull/16328) 2026-12-10: DPL: add a SlotArena by [@ktf](https://github.com/ktf)
@@ -74,6 +73,7 @@
 - [\#16370](https://github.com/AliceO2Group/AliceO2/pull/16370) 2026-12-16: DPL: reject inputs shadowed by an earlier input of the same device by [@ktf](https://github.com/ktf)
 - [\#16374](https://github.com/AliceO2Group/AliceO2/pull/16374) 2026-12-17: AODNative: do not keep directory records of a failed read by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16376](https://github.com/AliceO2Group/AliceO2/pull/16376) 2026-12-24: DPL: make DPL_THREADPOOL_SIZE>0 correct by [@ktf](https://github.com/ktf)
+- [\#16384](https://github.com/AliceO2Group/AliceO2/pull/16384) 2026-12-25: DPL: flush metrics on every iteration of the run loop by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16386](https://github.com/AliceO2Group/AliceO2/pull/16386) 2026-12-21: Suppress bogus GCC warning from GCC bug 122197 by [@davidrohr](https://github.com/davidrohr)
 - [\#16391](https://github.com/AliceO2Group/AliceO2/pull/16391) 2026-12-22: DPL Analysis: fix lookahead race in native AOD reader by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16394](https://github.com/AliceO2Group/AliceO2/pull/16394) 2026-12-25: DPL: claim resource offers only when a select succeeds by [@ktf](https://github.com/ktf)

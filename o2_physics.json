@@ -5,81 +5,6 @@
         {
           "node": {
             "state": "MERGED",
-            "mergedAt": "2026-12-19T12:38:42Z",
-            "title": "[PWGLF] Add baryonic resonance table for spin alignment and flow studies",
-            "number": 19366,
-            "author": {
-              "login": "dmallick2"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/DataModel/LFSpinAlignFlowBaryonTables.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/TableProducer/Resonances/CMakeLists.txt"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/TableProducer/Resonances/spinAlignFlowBaryonTable.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-19T15:22:54Z",
-            "title": "[PWGEM/Dilepton] update eventSelection for ZDC",
-            "number": 19368,
-            "author": {
-              "login": "dsekihat"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGEM/Dilepton/TableProducer/eventSelection.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGCF/GenericFramework] GfwDerived: Added tble structure for FT0 information. flowGfwDerivedProducer: Addition of RCT flags, FT0 table information filling, switch for ITS layers flag, paths for FT0 gain correction",
-            "number": 19370,
-            "author": {
-              "login": "Preet-Bhanjan"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/GenericFramework/DataModel/GfwDerived.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGCF/GenericFramework/TableProducer/flowGfwDerivedProducer.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
             "mergedAt": "2026-12-19T20:27:13Z",
             "title": "[PWGLF] Add non linear term for phi mass shift correction",
             "number": 19369,
@@ -2586,26 +2511,6 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGLF] Add mass veto to V0 selections",
-            "number": 19427,
-            "author": {
-              "login": "PaolaVT"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
             "title": "[PWGJE] Add GJ conversion to BerkeleyTree",
             "number": 19428,
             "author": {
@@ -2616,26 +2521,6 @@
                 {
                   "node": {
                     "path": "PWGJE/TableProducer/berkeleyTreeProducer.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGCF] Add ITS cluster and vertex studies for FB correlations",
-            "number": 18957,
-            "author": {
-              "login": "mbarlou"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/EbyEFluctuations/Tasks/stronglyIntensiveCorr.cxx"
                   }
                 }
               ]
@@ -2689,8 +2574,108 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
+            "state": "MERGED",
+            "mergedAt": "2026-12-25T15:05:20Z",
+            "title": "[PWGLF] Add mass veto to V0 selections",
+            "number": 19427,
+            "author": {
+              "login": "PaolaVT"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Nuspex/dedxPidAnalysis.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-25T15:11:05Z",
+            "title": "[PWGUD] Removed UDROF table to simplify the structure",
+            "number": 19431,
+            "author": {
+              "login": "ekryshen"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGUD/DataModel/UDLumi.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGUD/TableProducer/lumiProducer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGUD/Tasks/lumiTask.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-25T15:53:57Z",
+            "title": "[PWGLF] Added massshiftspeciesdep task for species-dependent mass shift study",
+            "number": 19432,
+            "author": {
+              "login": "sawankumawat"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Resonances/CMakeLists.txt"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Resonances/massshiftspeciesdep.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-25T16:55:21Z",
+            "title": "[PWGUD] Avoid foundBC in UPC analyses. Use fixed range for vetoes",
+            "number": 19433,
+            "author": {
+              "login": "ekryshen"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGUD/Core/SGSelector.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGUD/TableProducer/SGCandProducer.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-25T17:30:19Z",
             "title": "[PWGLF] kstarpbpb: add MC reflection template for K*0",
             "number": 19430,
             "author": {
@@ -2736,8 +2721,8 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGUD] Removed UDROF table to simplify the structure",
-            "number": 19431,
+            "title": "[PWGUD] Renamed recoFlags to selFlags",
+            "number": 19434,
             "author": {
               "login": "ekryshen"
             },
@@ -2745,17 +2730,27 @@
               "edges": [
                 {
                   "node": {
-                    "path": "PWGUD/DataModel/UDLumi.h"
+                    "path": "PWGUD/DataModel/UDTables.h"
                   }
-                },
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGCF] Add ITS cluster and vertex studies for FB correlations",
+            "number": 18957,
+            "author": {
+              "login": "mbarlou"
+            },
+            "files": {
+              "edges": [
                 {
                   "node": {
-                    "path": "PWGUD/TableProducer/lumiProducer.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGUD/Tasks/lumiTask.cxx"
+                    "path": "PWGCF/EbyEFluctuations/Tasks/stronglyIntensiveCorr.cxx"
                   }
                 }
               ]
