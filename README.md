@@ -76,6 +76,7 @@
 - [\#16376](https://github.com/AliceO2Group/AliceO2/pull/16376) 2026-12-24: DPL: make DPL_THREADPOOL_SIZE>0 correct by [@ktf](https://github.com/ktf)
 - [\#16386](https://github.com/AliceO2Group/AliceO2/pull/16386) 2026-12-21: Suppress bogus GCC warning from GCC bug 122197 by [@davidrohr](https://github.com/davidrohr)
 - [\#16391](https://github.com/AliceO2Group/AliceO2/pull/16391) 2026-12-22: DPL Analysis: fix lookahead race in native AOD reader by [@autumn-mck](https://github.com/autumn-mck)
+- [\#16394](https://github.com/AliceO2Group/AliceO2/pull/16394) 2026-12-25: DPL: claim resource offers only when a select succeeds by [@ktf](https://github.com/ktf)
 - [\#16395](https://github.com/AliceO2Group/AliceO2/pull/16395) 2026-12-24: DPL: bound the header lookups of split parts by the part size by [@ktf](https://github.com/ktf)
 - [\#16396](https://github.com/AliceO2Group/AliceO2/pull/16396) 2026-12-24: DPL Analysis: close writer output files also on Stop by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Steer
