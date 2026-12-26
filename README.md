@@ -49,7 +49,6 @@
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16324](https://github.com/AliceO2Group/AliceO2/pull/16324) 2026-12-10: DPL: offer resources based on the metrics just received by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16327](https://github.com/AliceO2Group/AliceO2/pull/16327) 2026-12-10: DPL: run only the dispatch on a worker thread by [@ktf](https://github.com/ktf)
-- [\#16328](https://github.com/AliceO2Group/AliceO2/pull/16328) 2026-12-10: DPL: add a SlotArena by [@ktf](https://github.com/ktf)
 - [\#16330](https://github.com/AliceO2Group/AliceO2/pull/16330) 2026-12-12: DPL: store relayed messages in a SlotArena by [@ktf](https://github.com/ktf)
 - [\#16332](https://github.com/AliceO2Group/AliceO2/pull/16332) 2026-12-11: DPL Analysis: do not wrap the metadata bounds check in the native AOD reader by [@ktf](https://github.com/ktf)
 - [\#16333](https://github.com/AliceO2Group/AliceO2/pull/16333) 2026-12-11: DPL: keep every payload when consuming existing inputs by [@ktf](https://github.com/ktf)
