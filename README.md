@@ -45,9 +45,9 @@
 - [\#16389](https://github.com/AliceO2Group/AliceO2/pull/16389) 2026-12-23: ITS: new seeding vertexer cuts for the UPC seeding pass by [@cima22](https://github.com/cima22)
 - [\#16392](https://github.com/AliceO2Group/AliceO2/pull/16392) 2026-12-22: Track propagation with a linearisation reference: fixes for q/pt sign, dZ/dsnp, zero curvature and rotation; scattering covariance by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16393](https://github.com/AliceO2Group/AliceO2/pull/16393) 2026-12-23: TPC: do not keep the M-shape correction of a previous TF by [@matthias-kleiner](https://github.com/matthias-kleiner)
+- [\#16398](https://github.com/AliceO2Group/AliceO2/pull/16398) 2026-12-27: Multiple changes in ITS-TPC matching by [@shahor02](https://github.com/shahor02)
 ## Recent developments in O2 - Framework
 - [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
-- [\#16324](https://github.com/AliceO2Group/AliceO2/pull/16324) 2026-12-10: DPL: offer resources based on the metrics just received by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16330](https://github.com/AliceO2Group/AliceO2/pull/16330) 2026-12-12: DPL: store relayed messages in a SlotArena by [@ktf](https://github.com/ktf)
 - [\#16332](https://github.com/AliceO2Group/AliceO2/pull/16332) 2026-12-11: DPL Analysis: do not wrap the metadata bounds check in the native AOD reader by [@ktf](https://github.com/ktf)
 - [\#16333](https://github.com/AliceO2Group/AliceO2/pull/16333) 2026-12-11: DPL: keep every payload when consuming existing inputs by [@ktf](https://github.com/ktf)
