@@ -13,7 +13,6 @@
 - [\#16376](https://github.com/AliceO2Group/AliceO2/pull/16376) 2026-12-24: DPL: make DPL_THREADPOOL_SIZE>0 correct by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - DataFormats
 - [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
-- [\#16331](https://github.com/AliceO2Group/AliceO2/pull/16331) 2026-12-11: MemoryResources: drop the unused Boost.Container pmr includes by [@ktf](https://github.com/ktf)
 - [\#16349](https://github.com/AliceO2Group/AliceO2/pull/16349) 2026-12-14: ITSMFT: TimeDeadMap can return the dead chips at a given orbit by [@fchinu](https://github.com/fchinu)
 - [\#16350](https://github.com/AliceO2Group/AliceO2/pull/16350) 2026-12-17: Headers: bound the header stack walk by the buffer by [@ktf](https://github.com/ktf)
 - [\#16392](https://github.com/AliceO2Group/AliceO2/pull/16392) 2026-12-22: Track propagation with a linearisation reference: fixes for q/pt sign, dZ/dsnp, zero curvature and rotation; scattering covariance by [@matthias-kleiner](https://github.com/matthias-kleiner)
@@ -22,7 +21,6 @@
 - [\#16251](https://github.com/AliceO2Group/AliceO2/pull/16251) 2026-12-21: Fix lost TPC hits and simplify the hit grouping by [@sawenzel](https://github.com/sawenzel)
 - [\#16302](https://github.com/AliceO2Group/AliceO2/pull/16302) 2026-12-15: [ALICE3] ACTS: Remove root dictionary target from CMakeLists.txt by [@njacazio](https://github.com/njacazio)
 - [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
-- [\#16313](https://github.com/AliceO2Group/AliceO2/pull/16313) 2026-12-11: TPC: sector edge fluctuation correction with two maps per sector by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16325](https://github.com/AliceO2Group/AliceO2/pull/16325) 2026-12-13: [MFT] add new CA tracking method in reco workflow by [@aferrero2707](https://github.com/aferrero2707)
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
 - [\#16336](https://github.com/AliceO2Group/AliceO2/pull/16336) 2026-12-23: GTRK: generalised pixel tracking by [@f3sch](https://github.com/f3sch)
@@ -46,11 +44,9 @@
 - [\#16392](https://github.com/AliceO2Group/AliceO2/pull/16392) 2026-12-22: Track propagation with a linearisation reference: fixes for q/pt sign, dZ/dsnp, zero curvature and rotation; scattering covariance by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16393](https://github.com/AliceO2Group/AliceO2/pull/16393) 2026-12-23: TPC: do not keep the M-shape correction of a previous TF by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16398](https://github.com/AliceO2Group/AliceO2/pull/16398) 2026-12-27: Multiple changes in ITS-TPC matching by [@shahor02](https://github.com/shahor02)
+- [\#16400](https://github.com/AliceO2Group/AliceO2/pull/16400) 2026-12-28: TPC MIP track filter: fix --use-global-tracks for runs without TRD by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Framework
-- [\#16097](https://github.com/AliceO2Group/AliceO2/pull/16097) 2026-12-11: Remove dead remote files from gROOT's list of files by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16330](https://github.com/AliceO2Group/AliceO2/pull/16330) 2026-12-12: DPL: store relayed messages in a SlotArena by [@ktf](https://github.com/ktf)
-- [\#16332](https://github.com/AliceO2Group/AliceO2/pull/16332) 2026-12-11: DPL Analysis: do not wrap the metadata bounds check in the native AOD reader by [@ktf](https://github.com/ktf)
-- [\#16333](https://github.com/AliceO2Group/AliceO2/pull/16333) 2026-12-11: DPL: keep every payload when consuming existing inputs by [@ktf](https://github.com/ktf)
 - [\#16334](https://github.com/AliceO2Group/AliceO2/pull/16334) 2026-12-12: DPL: do not drop the timeslices left in a disposed offer by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16335](https://github.com/AliceO2Group/AliceO2/pull/16335) 2026-12-12: DPL: consume timeslice offers at reader start by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16338](https://github.com/AliceO2Group/AliceO2/pull/16338) 2026-12-12: DPL: forget the user of an expired offer by [@ktf](https://github.com/ktf)
@@ -77,6 +73,7 @@
 - [\#16394](https://github.com/AliceO2Group/AliceO2/pull/16394) 2026-12-25: DPL: claim resource offers only when a select succeeds by [@ktf](https://github.com/ktf)
 - [\#16395](https://github.com/AliceO2Group/AliceO2/pull/16395) 2026-12-24: DPL: bound the header lookups of split parts by the part size by [@ktf](https://github.com/ktf)
 - [\#16396](https://github.com/AliceO2Group/AliceO2/pull/16396) 2026-12-24: DPL Analysis: close writer output files also on Stop by [@ktf](https://github.com/ktf)
+- [\#16399](https://github.com/AliceO2Group/AliceO2/pull/16399) 2026-12-28: DPL: avoid std::regex simply to match prefixes by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Steer
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
 - [\#16336](https://github.com/AliceO2Group/AliceO2/pull/16336) 2026-12-23: GTRK: generalised pixel tracking by [@f3sch](https://github.com/f3sch)
