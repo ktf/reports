@@ -5,136 +5,6 @@
         {
           "node": {
             "state": "MERGED",
-            "mergedAt": "2026-12-22T09:02:02Z",
-            "title": "[ALICE3] Add hit number probability",
-            "number": 19395,
-            "author": {
-              "login": "njacazio"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "ALICE3/Core/ALICE3CoreLinkDef.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/Core/SecondaryLut.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/Core/SecondaryLut.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/Core/SecondaryTrackSmearer.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/Core/SecondaryTrackSmearer.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "ALICE3/TableProducer/OTF/onTheFlyTracker.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-22T09:05:34Z",
-            "title": "[ALICE3] Add hit selection in efficiency, fix axes",
-            "number": 19396,
-            "author": {
-              "login": "njacazio"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "ALICE3/Tasks/alice3Efficiency.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-22T09:38:24Z",
-            "title": "[PWGCF] Fix a small bug to eliminate negative numerical issues",
-            "number": 19397,
-            "author": {
-              "login": "meiALICE"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/MultiparticleCorrelations/Tasks/multiparticleCorrelationsMei.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "[PWGJE] HadronPhotonCorrelation: Fix derived table naming",
-            "number": 19390,
-            "author": {
-              "login": "jkinner2"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGJE/DataModel/HadronPhotonCorrelation.h"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGJE/Tasks/hadronPhotonAngularCorrelation.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "CLOSED",
-            "mergedAt": null,
-            "title": "[PWGLF] Fixed number of axes in MEMassUnlike_AllVars histogram",
-            "number": 19400,
-            "author": {
-              "login": "sawankumawat"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGLF/Tasks/Resonances/doublephimeson.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
             "mergedAt": "2026-12-22T12:42:06Z",
             "title": "[DPG] Use const ref instead of copy: more efficient and avoids a false GCC 16 warning",
             "number": 19399,
@@ -2606,31 +2476,131 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGDQ] Make global track multiplicity available in track-selection",
-            "number": 19462,
+            "title": "[Common] RecoDecay: optimize MC-match functions",
+            "number": 19464,
             "author": {
-              "login": "axti98"
+              "login": "lubynets"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGDQ/Tasks/dqEfficiency_withAssoc.cxx"
+                    "path": "Common/Core/RecoDecay.h"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-29T00:21:05Z",
+            "title": "[PWGLF] Preselect direct kaon DCA and default DCAFitter to no MatLUT",
+            "number": 19460,
+            "author": {
+              "login": "fmazzasc"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/TableProducer/Nuspex/doubleOmegaBuilder.cxx"
                   }
                 },
                 {
                   "node": {
-                    "path": "PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx"
+                    "path": "PWGLF/TableProducer/Nuspex/doubleOmegaTreeCreator.cxx"
                   }
                 },
                 {
                   "node": {
-                    "path": "PWGDQ/Tasks/tableReader_withAssoc.h"
+                    "path": "PWGLF/Utils/doubleOmegaBuilderHelper.h"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGHF] HF femto: set the magnetic field and use it in the close-pair rejection",
+            "number": 19465,
+            "author": {
+              "login": "FDUEnrich"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGHF/HFC/TableProducer/producerCharmHadronsTrackFemtoDream.cxx"
                   }
                 },
                 {
                   "node": {
-                    "path": "PWGDQ/Tasks/tableReader_withAssoc_direct.cxx"
+                    "path": "PWGHF/HFC/TableProducer/producerCharmHadronsV0FemtoDream.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/HFC/Tasks/taskCharmHadronsTrackFemtoDream.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGHF] HF-track femto: MC truth and generated pairs for Xic",
+            "number": 19466,
+            "author": {
+              "login": "FDUEnrich"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGHF/HFC/DataModel/CharmHadronsTrackFemtoTables.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/HFC/TableProducer/producerCharmHadronsTrackFemtoDream.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/HFC/Tasks/taskCharmHadronsTrackFemtoDream.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGHF] Xic to Xi pi pi: fix MC matching for rejected collisions and MC histograms",
+            "number": 19467,
+            "author": {
+              "login": "FDUEnrich"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGHF/D2H/Tasks/taskXicToXiPiPi.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGHF/TableProducer/candidateCreatorXicToXiPiPi.cxx"
                   }
                 }
               ]
@@ -2666,26 +2636,6 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[PWGCF] Add ITS cluster and vertex studies for FB correlations",
-            "number": 18957,
-            "author": {
-              "login": "mbarlou"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "PWGCF/EbyEFluctuations/Tasks/stronglyIntensiveCorr.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "OPEN",
-            "mergedAt": null,
             "title": "[PWGJE] Add cuts and QA histograms to jetDrift",
             "number": 19456,
             "author": {
@@ -2706,16 +2656,26 @@
           "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "[Common] RecoDecay: optimize MC-match functions",
-            "number": 19464,
+            "title": "[PWGLF] strangederivedbuilder: StraCollisionLink for other tasks of a derivation; fix of the RCT requirement",
+            "number": 18970,
             "author": {
-              "login": "lubynets"
+              "login": "scannito"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "Common/Core/RecoDecay.h"
+                    "path": "PWGLF/DataModel/LFStrangenessTables.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/TableProducer/Strangeness/strangederivedbuilder.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGLF/Utils/strangenessBuilderModule.h"
                   }
                 }
               ]
@@ -2724,8 +2684,28 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
+            "state": "MERGED",
+            "mergedAt": "2026-12-29T07:28:33Z",
+            "title": "[PWGLF] Implement nSigma shift for PID configuration",
+            "number": 19468,
+            "author": {
+              "login": "hkoley"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGLF/Tasks/Resonances/lambda1520analysisinpp.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2026-12-29T07:28:57Z",
             "title": "[PWGLF,PWGMM] Add pT corrections and data spectra to flattenicity task",
             "number": 19463,
             "author": {
@@ -2744,28 +2724,18 @@
         },
         {
           "node": {
-            "state": "MERGED",
-            "mergedAt": "2026-12-29T00:21:05Z",
-            "title": "[PWGLF] Preselect direct kaon DCA and default DCAFitter to no MatLUT",
-            "number": 19460,
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGCF] Add ITS cluster and vertex studies for FB correlations",
+            "number": 18957,
             "author": {
-              "login": "fmazzasc"
+              "login": "mbarlou"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "PWGLF/TableProducer/Nuspex/doubleOmegaBuilder.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/TableProducer/Nuspex/doubleOmegaTreeCreator.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "PWGLF/Utils/doubleOmegaBuilderHelper.h"
+                    "path": "PWGCF/EbyEFluctuations/Tasks/stronglyIntensiveCorr.cxx"
                   }
                 }
               ]
@@ -2881,6 +2851,41 @@
                 {
                   "node": {
                     "path": "cmake/O2PhysicsAddWorkflow.cmake"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "[PWGDQ] Make global track multiplicity available in track-selection",
+            "number": 19462,
+            "author": {
+              "login": "axti98"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/dqEfficiency_withAssoc.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/dqEfficiency_withAssoc_direct.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/tableReader_withAssoc.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "PWGDQ/Tasks/tableReader_withAssoc_direct.cxx"
                   }
                 }
               ]
