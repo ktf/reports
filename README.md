@@ -47,8 +47,6 @@
 - [\#16400](https://github.com/AliceO2Group/AliceO2/pull/16400) 2026-12-28: TPC MIP track filter: fix --use-global-tracks for runs without TRD by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Framework
 - [\#16330](https://github.com/AliceO2Group/AliceO2/pull/16330) 2026-12-12: DPL: store relayed messages in a SlotArena by [@ktf](https://github.com/ktf)
-- [\#16334](https://github.com/AliceO2Group/AliceO2/pull/16334) 2026-12-12: DPL: do not drop the timeslices left in a disposed offer by [@autumn-mck](https://github.com/autumn-mck)
-- [\#16335](https://github.com/AliceO2Group/AliceO2/pull/16335) 2026-12-12: DPL: consume timeslice offers at reader start by [@autumn-mck](https://github.com/autumn-mck)
 - [\#16338](https://github.com/AliceO2Group/AliceO2/pull/16338) 2026-12-12: DPL: forget the user of an expired offer by [@ktf](https://github.com/ktf)
 - [\#16339](https://github.com/AliceO2Group/AliceO2/pull/16339) 2026-12-12: DPL: only negate a subspec when the '!' belongs to it by [@ktf](https://github.com/ktf)
 - [\#16340](https://github.com/AliceO2Group/AliceO2/pull/16340) 2026-12-17: DPL: walk the parts of a message span once by [@ktf](https://github.com/ktf)
