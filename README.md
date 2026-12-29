@@ -11,6 +11,8 @@
 - [\#16365](https://github.com/AliceO2Group/AliceO2/pull/16365) 2026-12-16: DPL: send what is dispatched early through the outbound queue by [@ktf](https://github.com/ktf)
 - [\#16375](https://github.com/AliceO2Group/AliceO2/pull/16375) 2026-12-19: PHASE_0_7_dEdxAI: geometrical selection: TrackTools TrackGeometry crossings and row masks; Propagator::propagateToR: final step with the field, nearer crossing by [@miranov25](https://github.com/miranov25)
 - [\#16376](https://github.com/AliceO2Group/AliceO2/pull/16376) 2026-12-24: DPL: make DPL_THREADPOOL_SIZE>0 correct by [@ktf](https://github.com/ktf)
+- [\#16403](https://github.com/AliceO2Group/AliceO2/pull/16403) 2026-12-29: Common/ML: OrtModel gives access to its session by [@f3sch](https://github.com/f3sch)
+- [\#16408](https://github.com/AliceO2Group/AliceO2/pull/16408) 2026-12-29: DPL: fix replacing objects in the CCDB object cache by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - DataFormats
 - [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
 - [\#16349](https://github.com/AliceO2Group/AliceO2/pull/16349) 2026-12-14: ITSMFT: TimeDeadMap can return the dead chips at a given orbit by [@fchinu](https://github.com/fchinu)
@@ -72,6 +74,8 @@
 - [\#16395](https://github.com/AliceO2Group/AliceO2/pull/16395) 2026-12-24: DPL: bound the header lookups of split parts by the part size by [@ktf](https://github.com/ktf)
 - [\#16396](https://github.com/AliceO2Group/AliceO2/pull/16396) 2026-12-24: DPL Analysis: close writer output files also on Stop by [@ktf](https://github.com/ktf)
 - [\#16399](https://github.com/AliceO2Group/AliceO2/pull/16399) 2026-12-28: DPL: avoid std::regex simply to match prefixes by [@ktf](https://github.com/ktf)
+- [\#16408](https://github.com/AliceO2Group/AliceO2/pull/16408) 2026-12-29: DPL: fix replacing objects in the CCDB object cache by [@ktf](https://github.com/ktf)
+- [\#16410](https://github.com/AliceO2Group/AliceO2/pull/16410) 2026-12-29: DPL: fix workflows which stop with --timeframes-rate-limit by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Steer
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
 - [\#16336](https://github.com/AliceO2Group/AliceO2/pull/16336) 2026-12-23: GTRK: generalised pixel tracking by [@f3sch](https://github.com/f3sch)
