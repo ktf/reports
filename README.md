@@ -49,8 +49,6 @@
 - [\#16400](https://github.com/AliceO2Group/AliceO2/pull/16400) 2026-12-28: TPC MIP track filter: fix --use-global-tracks for runs without TRD by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Framework
 - [\#16330](https://github.com/AliceO2Group/AliceO2/pull/16330) 2026-12-12: DPL: store relayed messages in a SlotArena by [@ktf](https://github.com/ktf)
-- [\#16338](https://github.com/AliceO2Group/AliceO2/pull/16338) 2026-12-12: DPL: forget the user of an expired offer by [@ktf](https://github.com/ktf)
-- [\#16339](https://github.com/AliceO2Group/AliceO2/pull/16339) 2026-12-12: DPL: only negate a subspec when the '!' belongs to it by [@ktf](https://github.com/ktf)
 - [\#16340](https://github.com/AliceO2Group/AliceO2/pull/16340) 2026-12-17: DPL: walk the parts of a message span once by [@ktf](https://github.com/ktf)
 - [\#16342](https://github.com/AliceO2Group/AliceO2/pull/16342) 2026-12-12: DPL: route every slot completion through one call by [@ktf](https://github.com/ktf)
 - [\#16343](https://github.com/AliceO2Group/AliceO2/pull/16343) 2026-12-13: DPL: AND the origins of a matcher, wildcards included by [@ktf](https://github.com/ktf)
@@ -77,6 +75,8 @@
 - [\#16408](https://github.com/AliceO2Group/AliceO2/pull/16408) 2026-12-29: DPL: fix replacing objects in the CCDB object cache by [@ktf](https://github.com/ktf)
 - [\#16409](https://github.com/AliceO2Group/AliceO2/pull/16409) 2026-12-30: DPL: make the CCDB object cache safe for concurrent dispatches by [@ktf](https://github.com/ktf)
 - [\#16410](https://github.com/AliceO2Group/AliceO2/pull/16410) 2026-12-29: DPL: fix workflows which stop with --timeframes-rate-limit by [@matthias-kleiner](https://github.com/matthias-kleiner)
+- [\#16411](https://github.com/AliceO2Group/AliceO2/pull/16411) 2026-12-30: DPL: report the consumed timeframes also when an input channel ends by [@ktf](https://github.com/ktf)
+- [\#16412](https://github.com/AliceO2Group/AliceO2/pull/16412) 2026-12-30: DPL: do not kill a device which gets SIGTERM while it starts by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - Steer
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
 - [\#16336](https://github.com/AliceO2Group/AliceO2/pull/16336) 2026-12-23: GTRK: generalised pixel tracking by [@f3sch](https://github.com/f3sch)
