@@ -75,6 +75,7 @@
 - [\#16396](https://github.com/AliceO2Group/AliceO2/pull/16396) 2026-12-24: DPL Analysis: close writer output files also on Stop by [@ktf](https://github.com/ktf)
 - [\#16399](https://github.com/AliceO2Group/AliceO2/pull/16399) 2026-12-28: DPL: avoid std::regex simply to match prefixes by [@ktf](https://github.com/ktf)
 - [\#16408](https://github.com/AliceO2Group/AliceO2/pull/16408) 2026-12-29: DPL: fix replacing objects in the CCDB object cache by [@ktf](https://github.com/ktf)
+- [\#16409](https://github.com/AliceO2Group/AliceO2/pull/16409) 2026-12-30: DPL: make the CCDB object cache safe for concurrent dispatches by [@ktf](https://github.com/ktf)
 - [\#16410](https://github.com/AliceO2Group/AliceO2/pull/16410) 2026-12-29: DPL: fix workflows which stop with --timeframes-rate-limit by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Steer
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
