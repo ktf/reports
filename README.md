@@ -48,9 +48,7 @@
 - [\#16398](https://github.com/AliceO2Group/AliceO2/pull/16398) 2026-12-27: Multiple changes in ITS-TPC matching by [@shahor02](https://github.com/shahor02)
 - [\#16400](https://github.com/AliceO2Group/AliceO2/pull/16400) 2026-12-28: TPC MIP track filter: fix --use-global-tracks for runs without TRD by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Framework
-- [\#16330](https://github.com/AliceO2Group/AliceO2/pull/16330) 2026-12-12: DPL: store relayed messages in a SlotArena by [@ktf](https://github.com/ktf)
 - [\#16340](https://github.com/AliceO2Group/AliceO2/pull/16340) 2026-12-17: DPL: walk the parts of a message span once by [@ktf](https://github.com/ktf)
-- [\#16342](https://github.com/AliceO2Group/AliceO2/pull/16342) 2026-12-12: DPL: route every slot completion through one call by [@ktf](https://github.com/ktf)
 - [\#16343](https://github.com/AliceO2Group/AliceO2/pull/16343) 2026-12-13: DPL: AND the origins of a matcher, wildcards included by [@ktf](https://github.com/ktf)
 - [\#16346](https://github.com/AliceO2Group/AliceO2/pull/16346) 2026-12-13: DPL: hand out one repetition of an enumeration at a time by [@ktf](https://github.com/ktf)
 - [\#16350](https://github.com/AliceO2Group/AliceO2/pull/16350) 2026-12-17: Headers: bound the header stack walk by the buffer by [@ktf](https://github.com/ktf)
