@@ -23,7 +23,6 @@
 - [\#16251](https://github.com/AliceO2Group/AliceO2/pull/16251) 2026-12-21: Fix lost TPC hits and simplify the hit grouping by [@sawenzel](https://github.com/sawenzel)
 - [\#16302](https://github.com/AliceO2Group/AliceO2/pull/16302) 2026-12-15: [ALICE3] ACTS: Remove root dictionary target from CMakeLists.txt by [@njacazio](https://github.com/njacazio)
 - [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
-- [\#16325](https://github.com/AliceO2Group/AliceO2/pull/16325) 2026-12-13: [MFT] add new CA tracking method in reco workflow by [@aferrero2707](https://github.com/aferrero2707)
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
 - [\#16336](https://github.com/AliceO2Group/AliceO2/pull/16336) 2026-12-23: GTRK: generalised pixel tracking by [@f3sch](https://github.com/f3sch)
 - [\#16344](https://github.com/AliceO2Group/AliceO2/pull/16344) 2026-12-13: IOTOF: match each digit to the hit closest to its pixel by [@iulianflorinandreicovici-144](https://github.com/iulianflorinandreicovici-144)
@@ -49,7 +48,6 @@
 - [\#16400](https://github.com/AliceO2Group/AliceO2/pull/16400) 2026-12-28: TPC MIP track filter: fix --use-global-tracks for runs without TRD by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Framework
 - [\#16340](https://github.com/AliceO2Group/AliceO2/pull/16340) 2026-12-17: DPL: walk the parts of a message span once by [@ktf](https://github.com/ktf)
-- [\#16343](https://github.com/AliceO2Group/AliceO2/pull/16343) 2026-12-13: DPL: AND the origins of a matcher, wildcards included by [@ktf](https://github.com/ktf)
 - [\#16346](https://github.com/AliceO2Group/AliceO2/pull/16346) 2026-12-13: DPL: hand out one repetition of an enumeration at a time by [@ktf](https://github.com/ktf)
 - [\#16350](https://github.com/AliceO2Group/AliceO2/pull/16350) 2026-12-17: Headers: bound the header stack walk by the buffer by [@ktf](https://github.com/ktf)
 - [\#16351](https://github.com/AliceO2Group/AliceO2/pull/16351) 2026-12-14: DPL: sort topology edges deterministically by [@ktf](https://github.com/ktf)
