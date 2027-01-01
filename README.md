@@ -25,7 +25,6 @@
 - [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
 - [\#16336](https://github.com/AliceO2Group/AliceO2/pull/16336) 2026-12-23: GTRK: generalised pixel tracking by [@f3sch](https://github.com/f3sch)
-- [\#16344](https://github.com/AliceO2Group/AliceO2/pull/16344) 2026-12-13: IOTOF: match each digit to the hit closest to its pixel by [@iulianflorinandreicovici-144](https://github.com/iulianflorinandreicovici-144)
 - [\#16345](https://github.com/AliceO2Group/AliceO2/pull/16345) 2026-12-15: Align: add the MFT to the alignment by [@shahor02](https://github.com/shahor02)
 - [\#16349](https://github.com/AliceO2Group/AliceO2/pull/16349) 2026-12-14: ITSMFT: TimeDeadMap can return the dead chips at a given orbit by [@fchinu](https://github.com/fchinu)
 - [\#16356](https://github.com/AliceO2Group/AliceO2/pull/16356) 2026-12-14: TPC SCD: keepClustersOnPropFail: clusters beyond the packing range stored position-only by [@matthias-kleiner](https://github.com/matthias-kleiner)
@@ -48,7 +47,6 @@
 - [\#16400](https://github.com/AliceO2Group/AliceO2/pull/16400) 2026-12-28: TPC MIP track filter: fix --use-global-tracks for runs without TRD by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Framework
 - [\#16340](https://github.com/AliceO2Group/AliceO2/pull/16340) 2026-12-17: DPL: walk the parts of a message span once by [@ktf](https://github.com/ktf)
-- [\#16346](https://github.com/AliceO2Group/AliceO2/pull/16346) 2026-12-13: DPL: hand out one repetition of an enumeration at a time by [@ktf](https://github.com/ktf)
 - [\#16350](https://github.com/AliceO2Group/AliceO2/pull/16350) 2026-12-17: Headers: bound the header stack walk by the buffer by [@ktf](https://github.com/ktf)
 - [\#16351](https://github.com/AliceO2Group/AliceO2/pull/16351) 2026-12-14: DPL: sort topology edges deterministically by [@ktf](https://github.com/ktf)
 - [\#16352](https://github.com/AliceO2Group/AliceO2/pull/16352) 2026-12-13: DPL: throw on a missing header in the right child of a matcher by [@ktf](https://github.com/ktf)
@@ -73,6 +71,7 @@
 - [\#16410](https://github.com/AliceO2Group/AliceO2/pull/16410) 2026-12-29: DPL: fix workflows which stop with --timeframes-rate-limit by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16411](https://github.com/AliceO2Group/AliceO2/pull/16411) 2026-12-30: DPL: report the consumed timeframes also when an input channel ends by [@ktf](https://github.com/ktf)
 - [\#16412](https://github.com/AliceO2Group/AliceO2/pull/16412) 2026-12-30: DPL: do not kill a device which gets SIGTERM while it starts by [@ktf](https://github.com/ktf)
+- [\#16417](https://github.com/AliceO2Group/AliceO2/pull/16417) 2027-01-01: DPL: do not take a replaced condition object of another path for the current one by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Steer
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
 - [\#16336](https://github.com/AliceO2Group/AliceO2/pull/16336) 2026-12-23: GTRK: generalised pixel tracking by [@f3sch](https://github.com/f3sch)
