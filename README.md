@@ -15,7 +15,6 @@
 - [\#16408](https://github.com/AliceO2Group/AliceO2/pull/16408) 2026-12-29: DPL: fix replacing objects in the CCDB object cache by [@ktf](https://github.com/ktf)
 ## Recent developments in O2 - DataFormats
 - [\#16304](https://github.com/AliceO2Group/AliceO2/pull/16304) 2026-12-16: ALICE 3 RICH: digits, clusters, reconsturction, PID by [@NNicassio99](https://github.com/NNicassio99)
-- [\#16349](https://github.com/AliceO2Group/AliceO2/pull/16349) 2026-12-14: ITSMFT: TimeDeadMap can return the dead chips at a given orbit by [@fchinu](https://github.com/fchinu)
 - [\#16350](https://github.com/AliceO2Group/AliceO2/pull/16350) 2026-12-17: Headers: bound the header stack walk by the buffer by [@ktf](https://github.com/ktf)
 - [\#16392](https://github.com/AliceO2Group/AliceO2/pull/16392) 2026-12-22: Track propagation with a linearisation reference: fixes for q/pt sign, dZ/dsnp, zero curvature and rotation; scattering covariance by [@matthias-kleiner](https://github.com/matthias-kleiner)
 ## Recent developments in O2 - Detectors
@@ -26,7 +25,6 @@
 - [\#16329](https://github.com/AliceO2Group/AliceO2/pull/16329) 2026-12-15: [ALICE3] TRK/FT3 digitizer: ALMIRA Pixel Macro implementation (spatial grouping+logic) + MC truth of the digit time by [@atriolo](https://github.com/atriolo)
 - [\#16336](https://github.com/AliceO2Group/AliceO2/pull/16336) 2026-12-23: GTRK: generalised pixel tracking by [@f3sch](https://github.com/f3sch)
 - [\#16345](https://github.com/AliceO2Group/AliceO2/pull/16345) 2026-12-15: Align: add the MFT to the alignment by [@shahor02](https://github.com/shahor02)
-- [\#16349](https://github.com/AliceO2Group/AliceO2/pull/16349) 2026-12-14: ITSMFT: TimeDeadMap can return the dead chips at a given orbit by [@fchinu](https://github.com/fchinu)
 - [\#16356](https://github.com/AliceO2Group/AliceO2/pull/16356) 2026-12-14: TPC SCD: keepClustersOnPropFail: clusters beyond the packing range stored position-only by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16357](https://github.com/AliceO2Group/AliceO2/pull/16357) 2026-12-15: TPC: avoid reading past the last cluster when storing TRD residuals by [@matthias-kleiner](https://github.com/matthias-kleiner)
 - [\#16362](https://github.com/AliceO2Group/AliceO2/pull/16362) 2026-12-16: DCAFitter: collinear modes for massless parent decays (penalty and constrained fit) by [@shahor02](https://github.com/shahor02)
