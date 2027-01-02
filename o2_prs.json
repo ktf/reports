@@ -5,31 +5,6 @@
         {
           "node": {
             "state": "MERGED",
-            "mergedAt": "2026-12-13T22:51:33Z",
-            "title": "DPL: throw on a missing header in the right child of a matcher",
-            "number": 16352,
-            "author": {
-              "login": "ktf"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Framework/Core/src/DataDescriptorMatcher.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Framework/Core/test/test_DataDescriptorMatcher.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
-            "state": "MERGED",
             "mergedAt": "2026-12-14T05:37:27Z",
             "title": "ITSMFT: TimeDeadMap can return the dead chips at a given orbit",
             "number": 16349,
@@ -3534,26 +3509,6 @@
         },
         {
           "node": {
-            "state": "OPEN",
-            "mergedAt": null,
-            "title": "aodMerger: fail when the input or a copied tree is incomplete",
-            "number": 16187,
-            "author": {
-              "login": "ktf"
-            },
-            "files": {
-              "edges": [
-                {
-                  "node": {
-                    "path": "Framework/AODMerger/src/aodMerger.cxx"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "node": {
             "state": "MERGED",
             "mergedAt": "2026-12-21T17:19:16Z",
             "title": "Suppress bogus GCC warning from GCC bug 122197",
@@ -7029,9 +6984,64 @@
         },
         {
           "node": {
+            "state": "MERGED",
+            "mergedAt": "2027-01-01T19:58:40Z",
+            "title": "DPL: do not take a replaced condition object of another path for the current one",
+            "number": 16417,
+            "author": {
+              "login": "matthias-kleiner"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "Framework/Core/include/Framework/InputRecord.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Framework/Core/include/Framework/ObjectCache.h"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Framework/Core/test/test_InputRecord.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Framework/Core/test/test_ObjectCache.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
+            "state": "MERGED",
+            "mergedAt": "2027-01-01T21:33:52Z",
+            "title": "aodMerger: fail when the input or a copied tree is incomplete",
+            "number": 16187,
+            "author": {
+              "login": "ktf"
+            },
+            "files": {
+              "edges": [
+                {
+                  "node": {
+                    "path": "Framework/AODMerger/src/aodMerger.cxx"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "node": {
             "state": "OPEN",
             "mergedAt": null,
-            "title": "TPC: drift velocity of a run as a function of time, one CCDB object per run",
+            "title": "TPC: drift velocity as a function of time in VDriftCorrFact",
             "number": 16418,
             "author": {
               "login": "matthias-kleiner"
@@ -7045,7 +7055,7 @@
                 },
                 {
                   "node": {
-                    "path": "DataFormats/Detectors/TPC/include/DataFormatsTPC/VDriftRun.h"
+                    "path": "DataFormats/Detectors/TPC/include/DataFormatsTPC/VDriftCorrFact.h"
                   }
                 },
                 {
@@ -7055,17 +7065,12 @@
                 },
                 {
                   "node": {
-                    "path": "DataFormats/Detectors/TPC/src/VDriftRun.cxx"
+                    "path": "DataFormats/Detectors/TPC/src/VDriftCorrFact.cxx"
                   }
                 },
                 {
                   "node": {
-                    "path": "DataFormats/Detectors/TPC/test/testVDriftRun.cxx"
-                  }
-                },
-                {
-                  "node": {
-                    "path": "Detectors/TPC/baserecsim/include/TPCBaseRecSim/CDBTypes.h"
+                    "path": "DataFormats/Detectors/TPC/test/testVDriftCorrFact.cxx"
                   }
                 },
                 {
@@ -7094,33 +7099,38 @@
         },
         {
           "node": {
-            "state": "MERGED",
-            "mergedAt": "2027-01-01T19:58:40Z",
-            "title": "DPL: do not take a replaced condition object of another path for the current one",
-            "number": 16417,
+            "state": "OPEN",
+            "mergedAt": null,
+            "title": "DPL Analysis: fix two cases in which a task gets the wrong rows",
+            "number": 16419,
             "author": {
-              "login": "matthias-kleiner"
+              "login": "ktf"
             },
             "files": {
               "edges": [
                 {
                   "node": {
-                    "path": "Framework/Core/include/Framework/InputRecord.h"
+                    "path": "Framework/Core/include/Framework/ASoA.h"
                   }
                 },
                 {
                   "node": {
-                    "path": "Framework/Core/include/Framework/ObjectCache.h"
+                    "path": "Framework/Core/include/Framework/GroupSlicer.h"
                   }
                 },
                 {
                   "node": {
-                    "path": "Framework/Core/test/test_InputRecord.cxx"
+                    "path": "Framework/Core/src/IndexBuilderHelpers.cxx"
                   }
                 },
                 {
                   "node": {
-                    "path": "Framework/Core/test/test_ObjectCache.cxx"
+                    "path": "Framework/Core/test/test_GroupSlicer.cxx"
+                  }
+                },
+                {
+                  "node": {
+                    "path": "Framework/Core/test/test_IndexBuilder.cxx"
                   }
                 }
               ]
