@@ -49,7 +49,6 @@
 - [\#16350](https://github.com/AliceO2Group/AliceO2/pull/16350) 2026-12-17: Headers: bound the header stack walk by the buffer by [@ktf](https://github.com/ktf)
 - [\#16351](https://github.com/AliceO2Group/AliceO2/pull/16351) 2026-12-14: DPL: sort topology edges deterministically by [@ktf](https://github.com/ktf)
 - [\#16353](https://github.com/AliceO2Group/AliceO2/pull/16353) 2026-12-14: DPL: route incoming messages with a lookup instead of a scan by [@ktf](https://github.com/ktf)
-- [\#16354](https://github.com/AliceO2Group/AliceO2/pull/16354) 2026-12-14: DPL: validate multipart layouts where they enter a device by [@ktf](https://github.com/ktf)
 - [\#16359](https://github.com/AliceO2Group/AliceO2/pull/16359) 2026-12-14: DPL: route completions through a per-processor queue by [@ktf](https://github.com/ktf)
 - [\#16360](https://github.com/AliceO2Group/AliceO2/pull/16360) 2026-12-16: DPL: honour negation in DataSpecUtils::includes by [@ktf](https://github.com/ktf)
 - [\#16363](https://github.com/AliceO2Group/AliceO2/pull/16363) 2026-12-15: DPL: add an ordered hand-off for outbound work by [@ktf](https://github.com/ktf)
